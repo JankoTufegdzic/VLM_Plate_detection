@@ -1,0 +1,21 @@
+models:
+  - qwen3-vl:8b
+  - gemma3:4b
+  - minicpm-v:8b
+  - llama3.2-vision:11b
+
+prompt: |
+  You are a license plate recognition system. Look at this image and read the license plate text exactly as it appears.
+  Reply with ONLY the plate text (e.g. "BG 123-AB"). Do not include any explanation or extra words.
+  If you cannot read the plate, reply with "UNREADABLE".
+
+data:
+  images_dir: data/plates
+  ground_truth: data/ground_truth.json
+
+output:
+  results_dir: results
+
+ollama:
+  host: http://localhost:11434
+  timeout: 120
