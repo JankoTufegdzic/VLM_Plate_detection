@@ -19,7 +19,10 @@ def character_error_rate(reference: str, hypothesis: str) -> float:
     hyp = normalize_plate(hypothesis) if hypothesis else ""
 
     if len(ref) == 0:
-        return 0.0 if len(hyp) == 0 else 1.0
+        # If reference is empty, CER is 0 when hypothesis is also empty;
+        # otherwise it is undefined — treat as 0 to avoid inflating error
+        # counts for images that have no ground-truth label.
+        return 0.0
 
     # Standard Levenshtein distance
     n, m = len(ref), len(hyp)

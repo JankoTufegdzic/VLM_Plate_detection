@@ -48,7 +48,9 @@ class PlateDetector:
             elapsed = time.perf_counter() - start
             result["predicted"] = response.message.content.strip()
             result["elapsed_seconds"] = round(elapsed, 3)
-        except Exception as exc:  # noqa: BLE001
+        except (ollama.ResponseError, ConnectionError, TimeoutError, OSError) as exc:
             result["error"] = str(exc)
+        except Exception as exc:  # noqa: BLE001 — catch-all so one bad image never stops the run
+            result["error"] = f"Unexpected error: {exc}"
 
         return result
