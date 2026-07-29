@@ -1,0 +1,171 @@
+DATASET IMAGE NAMING RULES
+==========================
+
+The image filename, without its extension, describes every visible license
+plate in that image.
+
+The extension is not part of the label. JPG, JPEG, and PNG images are
+supported. Two files may have the same name and different extensions:
+
+  BG123AB.jpg
+  BG123AB.png
+
+Both files mean exactly the same thing: one readable plate, BG123AB. A
+duplicate suffix is not required when the extensions are different.
+
+
+1. READABLE PLATES
+------------------
+
+Write the registration using letters and numbers without spaces or hyphens.
+Use uppercase letters. Serbian Latin letters with diacritics, including
+Č, Ć, Š, Ž, and Đ, are supported.
+
+Example:
+
+  BG123AB.jpg
+
+Meaning:
+
+  1 visible plate
+  Registration: BG123AB
+
+
+2. MULTIPLE PLATES
+------------------
+
+Use one underscore (_) to separate plate positions.
+
+Example:
+
+  BG123AB_BG777AS.jpg
+
+Meaning:
+
+  2 visible plates
+  Plate 1: BG123AB
+  Plate 2: BG777AS
+
+
+3. UNREADABLE PLATES
+--------------------
+
+An empty position represents a visible plate whose registration cannot be
+read.
+
+Examples:
+
+  BG123AB_.jpg
+
+  2 visible plates:
+  Plate 1: BG123AB
+  Plate 2: unreadable
+
+
+  _BG123AB.jpg
+
+  2 visible plates:
+  Plate 1: unreadable
+  Plate 2: BG123AB
+
+
+  BG123AB__BG777AS.jpg
+
+  3 visible plates:
+  Plate 1: BG123AB
+  Plate 2: unreadable
+  Plate 3: BG777AS
+
+
+  BG1678US__.png
+
+  3 visible plates:
+  Plate 1: BG1678US
+  Plate 2: unreadable
+  Plate 3: unreadable
+
+
+4. ONLY UNREADABLE PLATES
+-------------------------
+
+When every plate is unreadable:
+
+  --1.jpg
+
+  1 unreadable plate
+
+
+  _.jpg
+
+  2 unreadable plates
+
+
+  __.jpg
+
+  3 unreadable plates
+
+Every additional underscore adds another unreadable plate position.
+
+Unreadable registrations are not text labels. Model text for these positions
+cannot be verified, so it is excluded from text exact-match and CER metrics.
+The positions are still included in all plate-count metrics.
+
+
+5. NO VISIBLE PLATES
+--------------------
+
+Use NONE when the image contains zero visible license plates.
+
+Example:
+
+  NONE.jpg
+
+Meaning:
+
+  0 visible plates
+
+
+6. DUPLICATE IMAGE SUFFIXES
+---------------------------
+
+If multiple images have the same plate description, add --2, --3, and so on
+after the complete plate sequence.
+
+Examples:
+
+  BG123AB.jpg
+  BG123AB--2.jpg
+  BG123AB--3.png
+
+All three filenames describe one readable plate: BG123AB.
+
+
+  BG123AB__BG777AS.jpg
+  BG123AB__BG777AS--2.jpg
+
+Both filenames describe three plates:
+  Plate 1: BG123AB
+  Plate 2: unreadable
+  Plate 3: BG777AS
+
+
+  NONE.jpg
+  NONE--2.jpg
+
+Both filenames describe zero visible plates.
+
+
+QUICK REFERENCE
+---------------
+
+  NONE                         = 0 plates
+  --1                          = 1 unreadable plate
+  _                            = 2 unreadable plates
+  __                           = 3 unreadable plates
+  BG123AB                      = 1 readable plate
+  BG123AB_                     = 1 readable + 1 unreadable
+  _BG123AB                     = 1 unreadable + 1 readable
+  BG1678US__                   = 1 readable + 2 unreadable
+  BG123AB_BG777AS              = 2 readable plates
+  BG123AB__BG777AS             = readable + unreadable + readable
+  BG123AB--2                   = duplicate image; 1 readable plate

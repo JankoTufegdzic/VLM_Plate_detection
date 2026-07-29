@@ -1,17 +1,26 @@
 models:
-  - qwen3-vl:8b
+  #- llama3.2-vision:latest
   - gemma3:4b
   - minicpm-v:8b
-  - llama3.2-vision:11b
+  - qwen3-vl:8b-instruct
+  - qwen3.5:latest
+  - glm-ocr:latest
+  - ministral-3:14b
 
 prompt: |
-  You are a license plate recognition system. Look at this image and read the license plate text exactly as it appears.
-  Reply with ONLY the plate text (e.g. "BG 123-AB"). Do not include any explanation or extra words.
-  If you cannot read the plate, reply with "UNREADABLE".
+  You are a license plate recognition system. Detect every visible license plate and read every registration that is legible.
+  If a plate has text in multiple rows, read rows from top to bottom and characters within each row from left to right. Concatenate all rows into one registration without adding a separator.
+  Return a JSON object with one "plates" list. Put each detected plate in visual reading order.
+  Use the registration string for a readable plate and null for a visible plate whose registration is unreadable.
+  Example: {"plates": ["BG1300UH", null, "BG777AS"]} means three visible plates and the middle registration is unreadable.
+  Return {"plates": []} when no license plates are visible.
+  Use uppercase letters and digits without spaces or hyphens. Do not include explanations or additional fields.
 
 data:
-  images_dir: data/plates
-  ground_truth: data/ground_truth.json
+  images_dir: dataset
+  filename_delimiter: "_"
+  #max_images: 5
+  random_seed: 42
 
 output:
   results_dir: results
@@ -19,3 +28,5 @@ output:
 ollama:
   host: http://localhost:11434
   timeout: 120
+  context_size: 8192
+  max_image_dimension: 1920

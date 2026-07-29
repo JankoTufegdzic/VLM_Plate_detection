@@ -1,135 +1,215 @@
-# VLM Plate Detection — Model Comparison
+# VLM Plate Recognition - Model Comparison
 
-Compare Ollama vision-language models on Serbian license plate recognition.
+Compare Ollama vision-language models on Serbian license-plate recognition.
 
-**Models evaluated:**
-- `qwen3-vl:8b`
-- `gemma3:4b`
-- `minicpm-v:8b`
-- `llama3.2-vision:11b`
+## Dataset
 
----
+Only the `dataset/` folder is required. Put one position per visible
+plate in the filename and use `_` to separate positions. Leave a position
+empty when the plate is visible but its registration cannot be read:
 
-## Project Structure
-
-```
-VLM__Plate_detection/
-├── config.yaml              # Models, prompt, paths
-├── run_detection.py         # Run all models over all plate images
-├── run_comparison.py        # Aggregate results and print comparison table
-├── src/
-│   ├── detector.py          # Ollama VLM wrapper
-│   ├── evaluator.py         # Metrics (exact match, CER, timing)
-│   └── utils.py             # Image I/O, JSON helpers
-├── data/
-│   ├── plates/              # Put plate images here (JPEG/PNG)
-│   └── ground_truth.json    # Ground-truth plate texts
-└── results/                 # Auto-created; stores raw_results.json and summary
+```text
+dataset/BG123AB.jpg
+dataset/BG123AB_BG777AS.jpg
+dataset/BG1678US__.png
 ```
 
----
+The `.jpg`, `.jpeg`, or `.png` extension is ignored when deriving ground
+truth. Files such as `BG123AB.jpg` and `BG123AB.png` may both exist and both
+mean one readable plate with registration `BG123AB`.
+
+These filenames mean:
+
+```text
+BG123AB                       # one plate
+BG123AB_BG777AS               # two plates
+BG123AB__BG777AS              # three plates; the middle plate is unreadable
+BG1678US__                    # three plates; only the first plate is readable
+--1                           # one plate; its registration is unreadable
+NONE                          # no visible license plates
+BG123AB--2                    # duplicate image of the same plate
+BG123AB_BG777AS--2            # duplicate image containing the same two plates
+NONE--2                       # duplicate image with no visible plates
+```
+
+Spaces and hyphens are ignored by the accuracy check, so a model prediction
+such as `BG 123-AB_BG 777-AS` correctly matches
+`BG123AB_BG777AS.jpg`. Plate order is also ignored. A final duplicate suffix
+such as `--2`, `--3`, or `--4` is ignored when deriving ground truth.
+Unreadable positions do not participate in text accuracy or CER, but they do
+participate in plate-count metrics. Use `NONE` only when there are zero visible
+plates. When a filename consists only of a numeric suffix such as `--1`,
+`--2`, or `--15`, it means one unreadable plate. By contrast, `BG123AB--2`
+uses `--2` as a duplicate-image suffix because a plate sequence precedes it.
+For an image such as `--1.jpg`, text match is reported as `N/A`; any text read
+by the model cannot be verified and is not marked correct or incorrect. In a
+mixed filename such as `BG123AB__`, only `BG123AB` participates in text
+metrics, while all three positions participate in count metrics.
+
+The `dataset/labels/` folder is not used and may be removed.
+
+Validate image names before running an experiment:
+
+```bash
+python validate_dataset_naming.py
+```
+
+The default directory is `dataset_full`. A different directory can be passed
+as the first argument. The script prints every invalid filename with its
+reason and returns exit code `1` when any naming error is found.
+Uppercase Serbian Latin letters `Č`, `Ć`, `Š`, `Ž`, and `Đ` are valid
+registration characters.
+
+## Project structure
+
+```text
+CV_Plate_recognition/
+|-- config.yaml
+|-- run_detection.py
+|-- src/
+|   |-- detector.py
+|   |-- evaluator.py
+|   `-- utils.py
+|-- dataset/          # JPG/JPEG/PNG images
+`-- results/          # Created automatically
+```
 
 ## Prerequisites
 
-1. **Ollama** installed and running locally (`http://localhost:11434`).
-2. Pull the required models:
+1. Install and run Ollama at `http://localhost:11434`.
+2. Pull the configured models:
+
    ```bash
    ollama pull qwen3-vl:8b
    ollama pull gemma3:4b
    ollama pull minicpm-v:8b
    ollama pull llama3.2-vision:11b
    ```
-3. Python 3.10+ and dependencies:
+
+3. Install Python 3.10+ dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
 
----
-
-## Setup — Adding Your Dataset
-
-1. Copy Serbian plate images (JPEG or PNG) into `data/plates/`.
-2. Edit `data/ground_truth.json` to list every image and its true plate text:
-   ```json
-   {
-     "plates": [
-       { "filename": "plate_001.jpg", "text": "BG 123-AB" },
-       { "filename": "plate_002.jpg", "text": "NS 456-CD" }
-     ]
-   }
-   ```
-
----
-
-## Running
-
-### Step 1 — Detect plates with all models
+## Run detection
 
 ```bash
 python run_detection.py
 ```
 
-Options:
+The same run also creates `results/plate_recognition_report.xlsx` with a
+model summary and detailed per-image results.
+
+This runs every configured model on each image and writes
+`results/raw_results.json`. The script has no command-line arguments. It runs
+the first 10 images in sorted filename order with every model in `config.yaml`.
+Set `data.max_images` in the configuration to use a limit. When the limit is
+smaller than the dataset, images are selected randomly using
+`data.random_seed`. Keeping the same seed makes model comparisons repeatable.
+Remove `max_images` (or set it to `null`) to process every image.
+Each completed image prints a readable result block containing its expected
+filename label, raw model output, text match, plate count, elapsed time, and
+error details when applicable. Results are saved after every image. Ollama
+thinking mode is explicitly disabled (`think=False`), so models return only
+their final output rather than a reasoning trace.
+
+Models return structured JSON rather than filename syntax:
+
+```json
+{"plates": ["BG1300UH", null, "BG777AS"]}
 ```
---config      Path to config YAML (default: config.yaml)
---images-dir  Override images directory
---output      Override output JSON path
---models      Run only specific models, e.g. --models qwen3-vl:8b gemma3:4b
+
+Each list item represents one detected plate. A string is a readable
+registration, `null` is an unreadable registration, and an empty list means
+there are no visible plates. The raw JSON is stored in `raw_output`, the list
+is stored in `plates`, and a filename-style value is generated internally only
+for the existing evaluation functions.
+
+If a model cannot load or Ollama becomes unreachable, the first failure is
+saved as a fatal model error. Remaining images for that model are recorded as
+skipped, and execution continues with the next configured model. Local
+connection attempts time out after five seconds.
+
+The same command performs the entire experiment:
+
+1. Runs every configured model over the selected images.
+2. Prints structured output and metrics for every image.
+3. Prints cumulative metrics after each model.
+4. Prints the final side-by-side comparison of every model.
+5. Saves `results/raw_results.json` and
+   `results/evaluation_summary.json`.
+
+Plate-count metrics include:
+
+- `Good Output Rate`: fraction of images where the model reports the exact
+  expected plate count and finds every readable ground-truth registration.
+  The report also gives the corresponding `Good Outputs` and
+  `Not Good Outputs` counts.
+- `Count Acc`: fraction of images where the detected plate count is exact.
+- `Count MAE`: mean absolute error in the number of detected plates.
+- `Count Bias`: signed average count error; positive means over-detection and
+  negative means under-detection.
+- `GT Plates`: total ground-truth plate count, including unreadable positions.
+- `Detected`: total number of plates reported by the model.
+- `Text Img`: images containing at least one readable ground-truth
+  registration. Text Exact and Mean CER use this count as their denominator.
+
+The Excel `Per Image` sheet identifies every output as `GOOD` or `NOT GOOD`,
+lists the registrations matched correctly and those missed or misread, and
+reports `Readable Plate Success` as:
+
+```text
+exactly matched readable plates / expected readable plates
 ```
 
-Results are written to `results/raw_results.json`.
+Unreadable ground-truth registrations are excluded from that percentage
+because their text cannot be verified. They are still included in the expected
+plate count and therefore affect the `GOOD`/`NOT GOOD` classification.
 
-### Step 2 — Compare and evaluate
+The workbook also contains:
 
-```bash
-python run_comparison.py
-```
+- `Statistics`, with N, mean, sample standard deviation, and `mean ± SD` for
+  per-image readable-plate success, CER, detected plate count, absolute and
+  signed plate-count errors, and inference time;
+- `Plate Errors`, which pairs each readable ground-truth plate with the closest
+  prediction and lists substitutions, deletions, and insertions; and
+- `1-Char Details`, which includes only equal-length GT/prediction plate pairs
+  with exactly one different character; and
+- `1-Char Statistics`, the final sheet, which ranks those character confusions
+  overall and per model with counts and percentages.
 
-Prints a sorted comparison table and a per-image breakdown, and saves
-`results/evaluation_summary.json`.
+After every model finishes, detection prints a cumulative summary with:
 
----
+- Text exact accuracy and mean Character Error Rate.
+- Readable-plate recall, including matched and expected registration totals.
+- Plate-count accuracy, MAE, bias, and expected/detected totals.
+- Error count and error rate.
+- Total, mean, median, and P95 inference latency.
+- Sequential throughput in images per minute.
 
-## Metrics
+The cumulative summaries are also saved after each model to
+`results/evaluation_summary.json`, so completed model metrics survive an
+interrupted run.
 
-| Metric | Description |
-|--------|-------------|
-| **Exact Match** | Fraction of plates predicted character-for-character correctly (case-insensitive, ignoring spaces/hyphens). |
-| **Mean CER** | Mean Character Error Rate (Levenshtein distance / reference length). Lower is better. |
-| **Avg Time (s)** | Average inference time per image for each model. |
-
----
-
-## Serbian Plate Format
-
-Standard Serbian plates follow the pattern `XX NNN-LL`:
-- `XX` – two-letter city code (e.g. `BG` for Belgrade, `NS` for Novi Sad)
-- `NNN` – three digits
-- `LL` – two letters
-
-Example: `BG 123-AB`
-
----
+The comparison script also has no command-line arguments and reads the default
+raw-results path from `config.yaml`.
 
 ## Configuration
 
-Edit `config.yaml` to change the models, prompt, paths, or Ollama host/timeout:
+`config.yaml` controls model names, the recognition prompt, dataset path,
+filename delimiter, output directory, and Ollama connection. The configured
+8,192-token context accommodates image inputs that exceed Ollama's 4,096-token
+default:
 
 ```yaml
-models:
-  - qwen3-vl:8b
-  - gemma3:4b
-  - minicpm-v:8b
-  - llama3.2-vision:11b
-
-prompt: |
-  You are a license plate recognition system. Look at this image and read the
-  license plate text exactly as it appears.
-  Reply with ONLY the plate text (e.g. "BG 123-AB"). Do not include any
-  explanation or extra words.
-  If you cannot read the plate, reply with "UNREADABLE".
+data:
+  images_dir: dataset
+  filename_delimiter: "_"
+  max_images: 10
+  random_seed: 42
 
 ollama:
-  host: http://localhost:11434
-  timeout: 120
+  context_size: 8192
+  max_image_dimension: 1920
 ```

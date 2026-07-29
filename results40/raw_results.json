@@ -1,0 +1,2051 @@
+[
+  {
+    "filename": "PA107LT--4.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"PA1107LT\"]}",
+    "plates": [
+      "PA1107LT"
+    ],
+    "predicted": "PA1107LT",
+    "elapsed_seconds": 9.921,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1043KF\", null, \"POLOVNI AUTO MOBILI\"]}",
+    "plates": [
+      "BG1043KF",
+      null,
+      "POLOVNIAUTOMOBILI"
+    ],
+    "predicted": "BG1043KF__POLOVNIAUTOMOBILI",
+    "elapsed_seconds": 2.772,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--2.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\", \"BG777AS\"]}",
+    "plates": [
+      "BG1300UH",
+      "BG777AS"
+    ],
+    "predicted": "BG1300UH_BG777AS",
+    "elapsed_seconds": 2.73,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG19794TX_BG1985IV.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG19794-TX\", \"BG19851V\"]}",
+    "plates": [
+      "BG19794TX",
+      "BG19851V"
+    ],
+    "predicted": "BG19794TX_BG19851V",
+    "elapsed_seconds": 2.793,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1618US_BG1176JU.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG777AS\", \"BG1300UH\", null, \"BG777AS\"]}",
+    "plates": [
+      "BG777AS",
+      "BG1300UH",
+      null,
+      "BG777AS"
+    ],
+    "predicted": "BG777AS_BG1300UH__BG777AS",
+    "elapsed_seconds": 3.094,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS_BG817FA.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG18117-FN\", \"BG1551-KS\", null, null, null, null, null]}",
+    "plates": [
+      "BG18117FN",
+      "BG1551KS",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "predicted": "BG18117FN_BG1551KS_____",
+    "elapsed_seconds": 3.097,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1149AI.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"01A178BW\"]}",
+    "plates": [
+      "01A178BW"
+    ],
+    "predicted": "01A178BW",
+    "elapsed_seconds": 2.687,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF--4.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1043KF\"]}",
+    "plates": [
+      "BG1043KF"
+    ],
+    "predicted": "BG1043KF",
+    "elapsed_seconds": 2.514,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--4.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"RU102TM\"]}",
+    "plates": [
+      "RU102TM"
+    ],
+    "predicted": "RU102TM",
+    "elapsed_seconds": 2.537,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG935GM_.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG777AS\", \"BG1300UH\", null, null]}",
+    "plates": [
+      "BG777AS",
+      "BG1300UH",
+      null,
+      null
+    ],
+    "predicted": "BG777AS_BG1300UH__",
+    "elapsed_seconds": 2.841,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH--9.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\"]}",
+    "plates": [
+      "BG1300UH"
+    ],
+    "predicted": "BG1300UH",
+    "elapsed_seconds": 2.552,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "LO04109--2.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"LO04109\"]}",
+    "plates": [
+      "LO04109"
+    ],
+    "predicted": "LO04109",
+    "elapsed_seconds": 2.606,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--4.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 2.596,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\", \"BG777AS\", null, \"BG2422VH\"]}",
+    "plates": [
+      "BG1300UH",
+      "BG777AS",
+      null,
+      "BG2422VH"
+    ],
+    "predicted": "BG1300UH_BG777AS__BG2422VH",
+    "elapsed_seconds": 2.958,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--3.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG777AS\", \"BG13064V\", null, null]}",
+    "plates": [
+      "BG777AS",
+      "BG13064V",
+      null,
+      null
+    ],
+    "predicted": "BG777AS_BG13064V__",
+    "elapsed_seconds": 2.876,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1000UH\"]}",
+    "plates": [
+      "BG1000UH"
+    ],
+    "predicted": "BG1000UH",
+    "elapsed_seconds": 2.554,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1513ZU_BG867FZ_BG696CR.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG151370\", \"BG769CR\", null]}",
+    "plates": [
+      "BG151370",
+      "BG769CR",
+      null
+    ],
+    "predicted": "BG151370_BG769CR_",
+    "elapsed_seconds": 2.759,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1592LK.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1592LK\", \"BG1592LK\"]}",
+    "plates": [
+      "BG1592LK",
+      "BG1592LK"
+    ],
+    "predicted": "BG1592LK_BG1592LK",
+    "elapsed_seconds": 2.65,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG35211.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG35211\"]}",
+    "plates": [
+      "BG35211"
+    ],
+    "predicted": "BG35211",
+    "elapsed_seconds": 2.578,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG45123\", \"BG777AS\", null, \"BG666CD\"]}",
+    "plates": [
+      "BG45123",
+      "BG777AS",
+      null,
+      "BG666CD"
+    ],
+    "predicted": "BG45123_BG777AS__BG666CD",
+    "elapsed_seconds": 2.929,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "VA06130--3.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BI23\", \"POLOVNI\", \"AUTOMIBILI\"]}",
+    "plates": [
+      "BI23",
+      "POLOVNI",
+      "AUTOMIBILI"
+    ],
+    "predicted": "BI23_POLOVNI_AUTOMIBILI",
+    "elapsed_seconds": 2.768,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BGAIF38.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"AIF-38\"]}",
+    "plates": [
+      "AIF38"
+    ],
+    "predicted": "AIF38",
+    "elapsed_seconds": 2.578,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1476TU--5.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1476TU\"]}",
+    "plates": [
+      "BG1476TU"
+    ],
+    "predicted": "BG1476TU",
+    "elapsed_seconds": 2.564,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--5.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"RU182TM\"]}",
+    "plates": [
+      "RU182TM"
+    ],
+    "predicted": "RU182TM",
+    "elapsed_seconds": 2.548,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--3.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 2.514,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\", null, \"BG777AS\"]}",
+    "plates": [
+      "BG1300UH",
+      null,
+      "BG777AS"
+    ],
+    "predicted": "BG1300UH__BG777AS",
+    "elapsed_seconds": 2.923,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2654CM--5.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BS72454-CM\"]}",
+    "plates": [
+      "BS72454CM"
+    ],
+    "predicted": "BS72454CM",
+    "elapsed_seconds": 2.621,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "KS185IH_KS066AN_.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"K381051W\", \"BG777AS\", null]}",
+    "plates": [
+      "K381051W",
+      "BG777AS",
+      null
+    ],
+    "predicted": "K381051W_BG777AS_",
+    "elapsed_seconds": 2.818,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG21209TX_BG1123GZ.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG12345\", \"BG777AS\", \"BG12345\"]}",
+    "plates": [
+      "BG12345",
+      "BG777AS",
+      "BG12345"
+    ],
+    "predicted": "BG12345_BG777AS_BG12345",
+    "elapsed_seconds": 3.005,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "--10.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\", \"BG777AS\", null, null, null, null]}",
+    "plates": [
+      "BG1300UH",
+      "BG777AS",
+      null,
+      null,
+      null,
+      null
+    ],
+    "predicted": "BG1300UH_BG777AS____",
+    "elapsed_seconds": 3.02,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1232EF_BG931UI_BG23518TX.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1234EF\", \"BG777AS\", null, null]}",
+    "plates": [
+      "BG1234EF",
+      "BG777AS",
+      null,
+      null
+    ],
+    "predicted": "BG1234EF_BG777AS__",
+    "elapsed_seconds": 3.055,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--2.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"RU102TM\"]}",
+    "plates": [
+      "RU102TM"
+    ],
+    "predicted": "RU102TM",
+    "elapsed_seconds": 2.596,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG22878TX.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG22878-TX\"]}",
+    "plates": [
+      "BG22878TX"
+    ],
+    "predicted": "BG22878TX",
+    "elapsed_seconds": 2.641,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1300UH\", null, \"BG777AS\"]}",
+    "plates": [
+      "BG1300UH",
+      null,
+      "BG777AS"
+    ],
+    "predicted": "BG1300UH__BG777AS",
+    "elapsed_seconds": 2.931,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1179SI.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG1179SL\"]}",
+    "plates": [
+      "BG1179SL"
+    ],
+    "predicted": "BG1179SL",
+    "elapsed_seconds": 2.647,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--4.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"PA223AR\"]}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 2.542,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2233SO.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG2233S0\"]}",
+    "plates": [
+      "BG2233S0"
+    ],
+    "predicted": "BG2233S0",
+    "elapsed_seconds": 2.604,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "SU209VP--2.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"SU209VP\"]}",
+    "plates": [
+      "SU209VP"
+    ],
+    "predicted": "SU209VP",
+    "elapsed_seconds": 2.562,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--5.jpg",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"PA223AR\"]}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 2.517,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2561DR.png",
+    "model": "gemma3:4b",
+    "raw_output": "{\"plates\": [\"BG2561DR\"]}",
+    "plates": [
+      "BG2561DR"
+    ],
+    "predicted": "BG2561DR",
+    "elapsed_seconds": 2.595,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA107LT--4.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"PA107-LT\",\n        null,\n        null,\n        null,\n        null,\n        null,\n        null\n    ]\n}",
+    "plates": [
+      "PA107LT",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "predicted": "PA107LT______",
+    "elapsed_seconds": 11.243,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"BG1043KF\"\n]\n}",
+    "plates": [
+      "BG1043KF"
+    ],
+    "predicted": "BG1043KF",
+    "elapsed_seconds": 1.505,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--2.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"X8203 PE\",\n        null,\n        null,\n        \"A97E5J\"\n    ]\n}",
+    "plates": [
+      "X8203PE",
+      null,
+      null,
+      "A97E5J"
+    ],
+    "predicted": "X8203PE___A97E5J",
+    "elapsed_seconds": 3.334,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG19794TX_BG1985IV.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"B6G19734-TX\",\n    null,\n    \"BG8Y054\"\n  ]\n}",
+    "plates": [
+      "B6G19734TX",
+      null,
+      "BG8Y054"
+    ],
+    "predicted": "B6G19734TX__BG8Y054",
+    "elapsed_seconds": 2.364,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1618US_BG1176JU.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"BG1618US\",\n    null,\n    null,\n    null,\n    null,\n    null,\n    null,\n    null,\n    null,\n    null,\n    null\n  ]\n}",
+    "plates": [
+      "BG1618US",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "predicted": "BG1618US__________",
+    "elapsed_seconds": 3.665,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS_BG817FA.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"BG6817FN\",\n        null,\n        \"BG1551KS\"\n    ]\n}",
+    "plates": [
+      "BG6817FN",
+      null,
+      "BG1551KS"
+    ],
+    "predicted": "BG6817FN__BG1551KS",
+    "elapsed_seconds": 3.331,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1149AI.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"null\", null, \"null\"]}",
+    "plates": [
+      "NULL",
+      null,
+      "NULL"
+    ],
+    "predicted": "NULL__NULL",
+    "elapsed_seconds": 2.923,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF--4.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"BG1043KF\", \"BF628JH\"]}",
+    "plates": [
+      "BG1043KF",
+      "BF628JH"
+    ],
+    "predicted": "BG1043KF_BF628JH",
+    "elapsed_seconds": 1.105,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--4.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"RU102TM\", \"BAJIN\"]}",
+    "plates": [
+      "RU102TM",
+      "BAJIN"
+    ],
+    "predicted": "RU102TM_BAJIN",
+    "elapsed_seconds": 1.036,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG935GM_.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"BD935HM\",\n        null,\n        null\n    ]\n}",
+    "plates": [
+      "BD935HM",
+      null,
+      null
+    ],
+    "predicted": "BD935HM__",
+    "elapsed_seconds": 2.292,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH--9.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"BEP189GJH\"]\n}",
+    "plates": [
+      "BEP189GJH"
+    ],
+    "predicted": "BEP189GJH",
+    "elapsed_seconds": 1.01,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "LO04109--2.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\"LD 04-109\"]\n}",
+    "plates": [
+      "LD04109"
+    ],
+    "predicted": "LD04109",
+    "elapsed_seconds": 2.093,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--4.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"B6Z230HJ\", null]}",
+    "plates": [
+      "B6Z230HJ",
+      null
+    ],
+    "predicted": "B6Z230HJ_",
+    "elapsed_seconds": 1.639,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"B61920V\",\n        null,\n        \"BG7438YH\"\n    ]\n}",
+    "plates": [
+      "B61920V",
+      null,
+      "BG7438YH"
+    ],
+    "predicted": "B61920V__BG7438YH",
+    "elapsed_seconds": 2.977,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--3.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        null,\n        \"BG 1234V\",\n        \"BG5678H\"\n    ]\n}",
+    "plates": [
+      null,
+      "BG1234V",
+      "BG5678H"
+    ],
+    "predicted": "_BG1234V_BG5678H",
+    "elapsed_seconds": 2.794,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"BG1300UH\"]\n}",
+    "plates": [
+      "BG1300UH"
+    ],
+    "predicted": "BG1300UH",
+    "elapsed_seconds": 0.993,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1513ZU_BG867FZ_BG696CR.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"B6T15320\", \"BGG7827J\", \"BGG479-CR\"]}",
+    "plates": [
+      "B6T15320",
+      "BGG7827J",
+      "BGG479CR"
+    ],
+    "predicted": "B6T15320_BGG7827J_BGG479CR",
+    "elapsed_seconds": 2.742,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1592LK.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"BG1592LK\"\n  ]\n}",
+    "plates": [
+      "BG1592LK"
+    ],
+    "predicted": "BG1592LK",
+    "elapsed_seconds": 2.627,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG35211.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"3521\",\n    null,\n    null\n  ]\n}",
+    "plates": [
+      "3521",
+      null,
+      null
+    ],
+    "predicted": "3521__",
+    "elapsed_seconds": 1.181,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\"plates\": [\"null\", null, \"null\", \"null\", null]}",
+    "plates": [
+      "NULL",
+      null,
+      "NULL",
+      "NULL",
+      null
+    ],
+    "predicted": "NULL__NULL_NULL_",
+    "elapsed_seconds": 2.968,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "VA06130--3.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"45061\"\n]\n}",
+    "plates": [
+      "45061"
+    ],
+    "predicted": "45061",
+    "elapsed_seconds": 2.133,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BGAIF38.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"BG6G-AIF-38\"]\n}",
+    "plates": [
+      "BG6GAIF38"
+    ],
+    "predicted": "BG6GAIF38",
+    "elapsed_seconds": 2.088,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1476TU--5.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"BG1476TU\"\n]\n}",
+    "plates": [
+      "BG1476TU"
+    ],
+    "predicted": "BG1476TU",
+    "elapsed_seconds": 1.04,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--5.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"RU132TM\"\n  ]\n}",
+    "plates": [
+      "RU132TM"
+    ],
+    "predicted": "RU132TM",
+    "elapsed_seconds": 1.591,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--3.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"BG2632HJ\"\n    ]\n}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 1.101,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"B61359KJ\",\n\"BG7402GS\"\n]\n}",
+    "plates": [
+      "B61359KJ",
+      "BG7402GS"
+    ],
+    "predicted": "B61359KJ_BG7402GS",
+    "elapsed_seconds": 3.213,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2654CM--5.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\"82T 645-CM\"]\n}",
+    "plates": [
+      "82T645CM"
+    ],
+    "predicted": "82T645CM",
+    "elapsed_seconds": 1.576,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "KS185IH_KS066AN_.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"SV 8251H\",\n\"GJN 036X\",\n\"KU974Y\"\n]\n}",
+    "plates": [
+      "SV8251H",
+      "GJN036X",
+      "KU974Y"
+    ],
+    "predicted": "SV8251H_GJN036X_KU974Y",
+    "elapsed_seconds": 2.359,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG21209TX_BG1123GZ.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"8 G12760H\",\n    null,\n    \"BQI4Z\"\n  ]\n}",
+    "plates": [
+      "8G12760H",
+      null,
+      "BQI4Z"
+    ],
+    "predicted": "8G12760H__BQI4Z",
+    "elapsed_seconds": 3.312,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "--10.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        null,\n        \"BG1250\",\n        \"WV7364UH\"\n    ]\n}",
+    "plates": [
+      null,
+      "BG1250",
+      "WV7364UH"
+    ],
+    "predicted": "_BG1250_WV7364UH",
+    "elapsed_seconds": 3.383,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1232EF_BG931UI_BG23518TX.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"B6221EU\",\n\"BG738-BF\"\n]\n}",
+    "plates": [
+      "B6221EU",
+      "BG738BF"
+    ],
+    "predicted": "B6221EU_BG738BF",
+    "elapsed_seconds": 3.217,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--2.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"RU10 132-TM\"]\n}",
+    "plates": [
+      "RU10132TM"
+    ],
+    "predicted": "RU10132TM",
+    "elapsed_seconds": 1.026,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG22878TX.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        null,\n        \"B6G2287BTX\"\n    ]\n}",
+    "plates": [
+      null,
+      "B6G2287BTX"
+    ],
+    "predicted": "_B6G2287BTX",
+    "elapsed_seconds": 2.209,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n    \"plates\": [\n        \"1802G\",\n        null,\n        \"BG630UH\"\n    ]\n}",
+    "plates": [
+      "1802G",
+      null,
+      "BG630UH"
+    ],
+    "predicted": "1802G__BG630UH",
+    "elapsed_seconds": 2.34,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1179SI.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"BG1179-SI\"\n]\n}",
+    "plates": [
+      "BG1179SI"
+    ],
+    "predicted": "BG1179SI",
+    "elapsed_seconds": 3.092,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--4.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"PA223AR\"]\n}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 0.958,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2233SO.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n  \"plates\": [\n    \"BG2233-S0\"\n  ]\n}",
+    "plates": [
+      "BG2233S0"
+    ],
+    "predicted": "BG2233S0",
+    "elapsed_seconds": 2.179,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "SU209VP--2.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\"SU209VP\"]\n}",
+    "plates": [
+      "SU209VP"
+    ],
+    "predicted": "SU209VP",
+    "elapsed_seconds": 1.951,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--5.jpg",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"P A 223-AR\",\n\"PA\"\n]\n}",
+    "plates": [
+      "PA223AR",
+      "PA"
+    ],
+    "predicted": "PA223AR_PA",
+    "elapsed_seconds": 1.1,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2561DR.png",
+    "model": "minicpm-v:8b",
+    "raw_output": "{\n\"plates\": [\n\"BG2561DR\"\n]\n}",
+    "plates": [
+      "BG2561DR"
+    ],
+    "predicted": "BG2561DR",
+    "elapsed_seconds": 1.052,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA107LT--4.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"PA137LT\"]}",
+    "plates": [
+      "PA137LT"
+    ],
+    "predicted": "PA137LT",
+    "elapsed_seconds": 16.977,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1043KF\"]}",
+    "plates": [
+      "BG1043KF"
+    ],
+    "predicted": "BG1043KF",
+    "elapsed_seconds": 3.133,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--2.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"KB 205 PE\", \"E EMBLII\"]}",
+    "plates": [
+      "KB205PE",
+      "EEMBLII"
+    ],
+    "predicted": "KB205PE_EEMBLII",
+    "elapsed_seconds": 4.822,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG19794TX_BG1985IV.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG19794TX\", \"BGY1905IV\"]}",
+    "plates": [
+      "BG19794TX",
+      "BGY1905IV"
+    ],
+    "predicted": "BG19794TX_BGY1905IV",
+    "elapsed_seconds": 3.478,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1618US_BG1176JU.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1618US\"]}",
+    "plates": [
+      "BG1618US"
+    ],
+    "predicted": "BG1618US",
+    "elapsed_seconds": 5.318,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS_BG817FA.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG 817 FN\", \"BG 1551 KS\"]}",
+    "plates": [
+      "BG817FN",
+      "BG1551KS"
+    ],
+    "predicted": "BG817FN_BG1551KS",
+    "elapsed_seconds": 5.69,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1149AI.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"4611CL31\"]}",
+    "plates": [
+      "4611CL31"
+    ],
+    "predicted": "4611CL31",
+    "elapsed_seconds": 5.404,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF--4.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1843KF\"]}",
+    "plates": [
+      "BG1843KF"
+    ],
+    "predicted": "BG1843KF",
+    "elapsed_seconds": 3.215,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--4.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"RU102TM\"]}",
+    "plates": [
+      "RU102TM"
+    ],
+    "predicted": "RU102TM",
+    "elapsed_seconds": 3.265,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG935GM_.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG-935-HM\"]}",
+    "plates": [
+      "BG935HM"
+    ],
+    "predicted": "BG935HM",
+    "elapsed_seconds": 3.327,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH--9.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BSR1989UH\"]}",
+    "plates": [
+      "BSR1989UH"
+    ],
+    "predicted": "BSR1989UH",
+    "elapsed_seconds": 3.221,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "LO04109--2.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"LO 04-109\"]}",
+    "plates": [
+      "LO04109"
+    ],
+    "predicted": "LO04109",
+    "elapsed_seconds": 3.262,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--4.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 3.377,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1994OV\", \"BG2423VH\"]}",
+    "plates": [
+      "BG1994OV",
+      "BG2423VH"
+    ],
+    "predicted": "BG1994OV_BG2423VH",
+    "elapsed_seconds": 3.637,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--3.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG19843XW\"]}",
+    "plates": [
+      "BG19843XW"
+    ],
+    "predicted": "BG19843XW",
+    "elapsed_seconds": 3.382,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1000UH\"]}",
+    "plates": [
+      "BG1000UH"
+    ],
+    "predicted": "BG1000UH",
+    "elapsed_seconds": 3.321,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1513ZU_BG867FZ_BG696CR.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1513ZU\", \"BG697FZ\", \"BG696CR\"]}",
+    "plates": [
+      "BG1513ZU",
+      "BG697FZ",
+      "BG696CR"
+    ],
+    "predicted": "BG1513ZU_BG697FZ_BG696CR",
+    "elapsed_seconds": 3.695,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1592LK.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1592LK\", \"BG74813E\"]}",
+    "plates": [
+      "BG1592LK",
+      "BG74813E"
+    ],
+    "predicted": "BG1592LK_BG74813E",
+    "elapsed_seconds": 3.541,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG35211.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG35211\"]}",
+    "plates": [
+      "BG35211"
+    ],
+    "predicted": "BG35211",
+    "elapsed_seconds": 3.326,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": []}",
+    "plates": [],
+    "predicted": "NONE",
+    "elapsed_seconds": 5.522,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "VA06130--3.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"KR 83320\"]}",
+    "plates": [
+      "KR83320"
+    ],
+    "predicted": "KR83320",
+    "elapsed_seconds": 3.504,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BGAIF38.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG AIF-38\"]}",
+    "plates": [
+      "BGAIF38"
+    ],
+    "predicted": "BGAIF38",
+    "elapsed_seconds": 3.355,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1476TU--5.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1476TU\"]}",
+    "plates": [
+      "BG1476TU"
+    ],
+    "predicted": "BG1476TU",
+    "elapsed_seconds": 3.35,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--5.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"RU132TM\"]}",
+    "plates": [
+      "RU132TM"
+    ],
+    "predicted": "RU132TM",
+    "elapsed_seconds": 3.299,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--3.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 3.274,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1551KS\"]}",
+    "plates": [
+      "BG1551KS"
+    ],
+    "predicted": "BG1551KS",
+    "elapsed_seconds": 5.493,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2654CM--5.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BGV2654CM\"]}",
+    "plates": [
+      "BGV2654CM"
+    ],
+    "predicted": "BGV2654CM",
+    "elapsed_seconds": 3.295,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "KS185IH_KS066AN_.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"KS1851H\", \"LS072LX\"]}",
+    "plates": [
+      "KS1851H",
+      "LS072LX"
+    ],
+    "predicted": "KS1851H_LS072LX",
+    "elapsed_seconds": 3.527,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG21209TX_BG1123GZ.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1123GZ\", \"BG9720PX\"]}",
+    "plates": [
+      "BG1123GZ",
+      "BG9720PX"
+    ],
+    "predicted": "BG1123GZ_BG9720PX",
+    "elapsed_seconds": 5.436,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "--10.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"RS-2473-JX\"]}",
+    "plates": [
+      "RS2473JX"
+    ],
+    "predicted": "RS2473JX",
+    "elapsed_seconds": 5.381,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1232EF_BG931UI_BG23518TX.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1232EF\", \"BB777YV\"]}",
+    "plates": [
+      "BG1232EF",
+      "BB777YV"
+    ],
+    "predicted": "BG1232EF_BB777YV",
+    "elapsed_seconds": 5.573,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--2.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"RU102TM\"]}",
+    "plates": [
+      "RU102TM"
+    ],
+    "predicted": "RU102TM",
+    "elapsed_seconds": 3.299,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG22878TX.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BGS22878TX\"]}",
+    "plates": [
+      "BGS22878TX"
+    ],
+    "predicted": "BGS22878TX",
+    "elapsed_seconds": 3.46,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG-789-BV\"]}",
+    "plates": [
+      "BG789BV"
+    ],
+    "predicted": "BG789BV",
+    "elapsed_seconds": 3.35,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1179SI.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG1179SI\", \"VB015WA\"]}",
+    "plates": [
+      "BG1179SI",
+      "VB015WA"
+    ],
+    "predicted": "BG1179SI_VB015WA",
+    "elapsed_seconds": 5.153,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--4.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"PA223AR\"]}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 3.255,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2233SO.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG2233SO\"]}",
+    "plates": [
+      "BG2233SO"
+    ],
+    "predicted": "BG2233SO",
+    "elapsed_seconds": 3.272,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "SU209VP--2.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"SU209VP\"]}",
+    "plates": [
+      "SU209VP"
+    ],
+    "predicted": "SU209VP",
+    "elapsed_seconds": 3.27,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--5.jpg",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"PA223AR\"]}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 3.241,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2561DR.png",
+    "model": "qwen3-vl:8b-instruct",
+    "raw_output": "{\"plates\": [\"BG2561DR\"]}",
+    "plates": [
+      "BG2561DR"
+    ],
+    "predicted": "BG2561DR",
+    "elapsed_seconds": 3.31,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA107LT--4.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"PA187LT\"]}",
+    "plates": [
+      "PA187LT"
+    ],
+    "predicted": "PA187LT",
+    "elapsed_seconds": 15.258,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1943KF\"]}",
+    "plates": [
+      "BG1943KF"
+    ],
+    "predicted": "BG1943KF",
+    "elapsed_seconds": 1.553,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--2.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"E671RJI\", \"KG205RE\"]}",
+    "plates": [
+      "E671RJI",
+      "KG205RE"
+    ],
+    "predicted": "E671RJI_KG205RE",
+    "elapsed_seconds": 4.979,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG19794TX_BG1985IV.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG19794TX\", \"BG1V05TY\"]}",
+    "plates": [
+      "BG19794TX",
+      "BG1V05TY"
+    ],
+    "predicted": "BG19794TX_BG1V05TY",
+    "elapsed_seconds": 2.357,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1618US_BG1176JU.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1618US\"]}",
+    "plates": [
+      "BG1618US"
+    ],
+    "predicted": "BG1618US",
+    "elapsed_seconds": 5.385,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS_BG817FA.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1817FN\", \"BG1551KS\"]}",
+    "plates": [
+      "BG1817FN",
+      "BG1551KS"
+    ],
+    "predicted": "BG1817FN_BG1551KS",
+    "elapsed_seconds": 5.826,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1149AI.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"E-8014L93\"]}",
+    "plates": [
+      "E8014L93"
+    ],
+    "predicted": "E8014L93",
+    "elapsed_seconds": 5.622,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1043KF--4.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BGU1043KF\"]}",
+    "plates": [
+      "BGU1043KF"
+    ],
+    "predicted": "BGU1043KF",
+    "elapsed_seconds": 1.379,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--4.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\":[\"RU192TM\"]}",
+    "plates": [
+      "RU192TM"
+    ],
+    "predicted": "RU192TM",
+    "elapsed_seconds": 1.272,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG935GM_.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"B61Y35KW\", \"B092ZP\"]}",
+    "plates": [
+      "B61Y35KW",
+      "B092ZP"
+    ],
+    "predicted": "B61Y35KW_B092ZP",
+    "elapsed_seconds": 2.921,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH--9.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\n  \"plates\": [\n    \"BG1300UH\"\n  ]\n}",
+    "plates": [
+      "BG1300UH"
+    ],
+    "predicted": "BG1300UH",
+    "elapsed_seconds": 1.674,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "LO04109--2.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"LO 04-109\"]}",
+    "plates": [
+      "LO04109"
+    ],
+    "predicted": "LO04109",
+    "elapsed_seconds": 2.082,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--4.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 2.426,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\n  \"plates\": [\n    \"BG1994OY\",\n    \"BG2423VH\"\n  ]\n}",
+    "plates": [
+      "BG1994OY",
+      "BG2423VH"
+    ],
+    "predicted": "BG1994OY_BG2423VH",
+    "elapsed_seconds": 3.826,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "_--3.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG 1846 TW\"]}",
+    "plates": [
+      "BG1846TW"
+    ],
+    "predicted": "BG1846TW",
+    "elapsed_seconds": 3.182,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1000UH.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1306UH\"]}",
+    "plates": [
+      "BG1306UH"
+    ],
+    "predicted": "BG1306UH",
+    "elapsed_seconds": 1.596,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1513ZU_BG867FZ_BG696CR.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1513ZU\", \"BG697422\", null, null]}",
+    "plates": [
+      "BG1513ZU",
+      "BG697422",
+      null,
+      null
+    ],
+    "predicted": "BG1513ZU_BG697422__",
+    "elapsed_seconds": 3.518,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1592LK.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1592LK\"]}",
+    "plates": [
+      "BG1592LK"
+    ],
+    "predicted": "BG1592LK",
+    "elapsed_seconds": 3.246,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG35211.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG35211\"]}",
+    "plates": [
+      "BG35211"
+    ],
+    "predicted": "BG35211",
+    "elapsed_seconds": 1.712,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"529783\", \"14609\"]}",
+    "plates": [
+      "529783",
+      "14609"
+    ],
+    "predicted": "529783_14609",
+    "elapsed_seconds": 5.875,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "VA06130--3.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"WB 6473E\"]}",
+    "plates": [
+      "WB6473E"
+    ],
+    "predicted": "WB6473E",
+    "elapsed_seconds": 2.778,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BGAIF38.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BGA1F38\"]}",
+    "plates": [
+      "BGA1F38"
+    ],
+    "predicted": "BGA1F38",
+    "elapsed_seconds": 2.459,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1476TU--5.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\n  \"plates\": [\n    \"BG1476TU\"\n  ]\n}",
+    "plates": [
+      "BG1476TU"
+    ],
+    "predicted": "BG1476TU",
+    "elapsed_seconds": 1.632,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--5.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"RU192TM\"]}",
+    "plates": [
+      "RU192TM"
+    ],
+    "predicted": "RU192TM",
+    "elapsed_seconds": 1.934,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2632HJ--3.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG2632HJ\"]}",
+    "plates": [
+      "BG2632HJ"
+    ],
+    "predicted": "BG2632HJ",
+    "elapsed_seconds": 1.437,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1551KS.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG15S1KS\"]}",
+    "plates": [
+      "BG15S1KS"
+    ],
+    "predicted": "BG15S1KS",
+    "elapsed_seconds": 5.829,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2654CM--5.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1300UH\", null, \"BG7265GCM\"]}",
+    "plates": [
+      "BG1300UH",
+      null,
+      "BG7265GCM"
+    ],
+    "predicted": "BG1300UH__BG7265GCM",
+    "elapsed_seconds": 2.107,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "KS185IH_KS066AN_.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"C2185TH\", null, \"4697EUL\"]}",
+    "plates": [
+      "C2185TH",
+      null,
+      "4697EUL"
+    ],
+    "predicted": "C2185TH__4697EUL",
+    "elapsed_seconds": 2.717,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG21209TX_BG1123GZ.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1384HDC\", \"BG1672EJX\"]}",
+    "plates": [
+      "BG1384HDC",
+      "BG1672EJX"
+    ],
+    "predicted": "BG1384HDC_BG1672EJX",
+    "elapsed_seconds": 5.657,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "--10.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"96ZAY3JX\", null, null]}",
+    "plates": [
+      "96ZAY3JX",
+      null,
+      null
+    ],
+    "predicted": "96ZAY3JX__",
+    "elapsed_seconds": 5.629,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1232EF_BG931UI_BG23518TX.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1232EF\", \"BGG931VU\", null, \"BD07258TV\"]}",
+    "plates": [
+      "BG1232EF",
+      "BGG931VU",
+      null,
+      "BD07258TV"
+    ],
+    "predicted": "BG1232EF_BGG931VU__BD07258TV",
+    "elapsed_seconds": 5.942,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "RU102TM--2.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"RU192TM\"]}",
+    "plates": [
+      "RU192TM"
+    ],
+    "predicted": "RU192TM",
+    "elapsed_seconds": 1.373,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG22878TX.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG22878TX\"]}",
+    "plates": [
+      "BG22878TX"
+    ],
+    "predicted": "BG22878TX",
+    "elapsed_seconds": 2.302,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "NONE--2.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG 198 BV\"]}",
+    "plates": [
+      "BG198BV"
+    ],
+    "predicted": "BG198BV",
+    "elapsed_seconds": 2.926,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG1179SI.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG1179SI\", \"VB015WA\"]}",
+    "plates": [
+      "BG1179SI",
+      "VB015WA"
+    ],
+    "predicted": "BG1179SI_VB015WA",
+    "elapsed_seconds": 5.217,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--4.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"PA223-AR\"]}",
+    "plates": [
+      "PA223AR"
+    ],
+    "predicted": "PA223AR",
+    "elapsed_seconds": 1.449,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2233SO.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG 2233 SO\"]}",
+    "plates": [
+      "BG2233SO"
+    ],
+    "predicted": "BG2233SO",
+    "elapsed_seconds": 2.232,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "SU209VP--2.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"SU289VP\"]}",
+    "plates": [
+      "SU289VP"
+    ],
+    "predicted": "SU289VP",
+    "elapsed_seconds": 2.156,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "PA223AR--5.jpg",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"PAH2E3AR\"]}",
+    "plates": [
+      "PAH2E3AR"
+    ],
+    "predicted": "PAH2E3AR",
+    "elapsed_seconds": 3.074,
+    "error": null,
+    "fatal_error": false
+  },
+  {
+    "filename": "BG2561DR.png",
+    "model": "qwen3.5:latest",
+    "raw_output": "{\"plates\": [\"BG2561DR\"]}",
+    "plates": [
+      "BG2561DR"
+    ],
+    "predicted": "BG2561DR",
+    "elapsed_seconds": 1.678,
+    "error": null,
+    "fatal_error": false
+  }
+]

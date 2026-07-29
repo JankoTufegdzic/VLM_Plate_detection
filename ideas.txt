@@ -1,0 +1,475 @@
+PAPER IDEAS: VISION-LANGUAGE MODELS FOR LICENSE-PLATE RECOGNITION
+=================================================================
+
+Possible paper title
+--------------------
+
+Comparative Evaluation of Local Vision-Language Models for Serbian
+License-Plate Recognition in Single- and Multi-Plate Scenes
+
+
+1. RESEARCH QUESTIONS
+---------------------
+
+RQ1. Which vision-language model provides the best end-to-end plate
+recognition accuracy?
+
+RQ2. How much does performance decrease from single-plate to multi-plate
+images?
+
+RQ3. Which letters and digits are most frequently confused by each model?
+
+RQ4. How do distance, blur, brightness, viewing angle, plate size, and other
+image conditions affect recognition?
+
+RQ5. Is the most accurate model also practical in terms of latency,
+throughput, memory use, and model size?
+
+RQ6. Does detecting and cropping each plate before recognition outperform
+direct recognition from the complete image?
+
+RQ7. Can plate-format constraints and ensemble methods correct common
+one-character errors?
+
+
+2. PRIMARY EVALUATION METRICS
+-----------------------------
+
+Strict image success
+
+An image is successful when the model reports the correct total number of
+plates and recognizes every readable ground-truth registration exactly.
+
+Report:
+
+  successful images / evaluated images
+  count and percentage
+  95% Wilson confidence interval
+
+
+Plate exact-match rate
+
+  exactly recognized readable plates / all readable ground-truth plates
+
+Report both:
+
+  - Micro average: every plate has equal weight.
+  - Macro average: calculate success per image and average across images.
+
+
+Character Error Rate (CER)
+
+  CER = (substitutions + deletions + insertions) / GT characters
+
+Also report character accuracy:
+
+  Character accuracy = 1 - CER
+
+
+Multi-plate success
+
+For each multi-plate image:
+
+  exactly recognized readable plates / readable GT plates in the image
+
+Report per-image percentages and aggregate micro and macro results.
+
+
+Important reporting rule
+
+Report categorical accuracy metrics as:
+
+  n/N (%), with a 95% confidence interval
+
+Do not report binary accuracy only as mean +/- standard deviation.
+
+Use mean +/- sample standard deviation for continuous per-image metrics such
+as CER, plate-count error, detected plate count, and inference time.
+
+
+3. DETECTION AND HALLUCINATION METRICS
+--------------------------------------
+
+Recommended metrics:
+
+  - Exact plate-count accuracy.
+  - Plate-count mean absolute error (MAE).
+  - Signed plate-count bias.
+  - False-positive plates per image.
+  - Missed plates per image.
+  - Over-detection rate.
+  - Under-detection rate.
+  - Images with no false-positive plates.
+  - Images with no missed plates.
+
+If plate bounding boxes are annotated, also calculate:
+
+  - Detection precision.
+  - Detection recall.
+  - Detection F1 score.
+  - Intersection over Union (IoU).
+  - mAP@0.5.
+  - mAP@0.5:0.95.
+
+Without bounding-box annotations, plate-count accuracy should not be presented
+as detection precision.
+
+
+4. CHARACTER-ERROR STATISTICS
+-----------------------------
+
+Include:
+
+  - GT character -> predicted character confusion count.
+  - Percentage of all one-character errors.
+  - Confusions separately for each model.
+  - Overall confusion statistics across models.
+  - Position of the error in the registration.
+  - Error in city code, numeric portion, or final letters.
+  - Letter-to-letter confusions.
+  - Digit-to-digit confusions.
+  - Letter-to-digit confusions.
+  - Digit-to-letter confusions.
+  - Insertions and deletions as separate error types.
+  - Results by image and by unique vehicle/registration.
+
+Strict one-character confusion rule:
+
+  - GT plate and prediction must have the same length.
+  - They must differ in exactly one position.
+  - Insertions and deletions must not be included.
+  - Predictions with two or more different characters must not be included.
+
+One-character recovery potential:
+
+  one-character near-misses / all incorrect readable-plate predictions
+
+The current validated result is approximately 27/97. This suggests that a
+meaningful portion of errors might be recoverable through format-aware
+post-processing.
+
+Current major confusion patterns include:
+
+  - 0 -> 3
+  - 0 -> 8
+  - 0 -> 9
+  - I -> 1
+  - O -> 0
+
+Repeated photographs of the same plate should be reported separately from
+the number of unique plates. Duplicate views are useful for robustness
+analysis but are not independent vehicles.
+
+
+5. IMAGE-QUALITY AND DIFFICULTY PARAMETERS
+------------------------------------------
+
+Annotate or automatically calculate:
+
+  - Number of visible plates.
+  - Number of readable and unreadable plates.
+  - Plate pixel width.
+  - Plate pixel height.
+  - Plate area as a percentage of total image area.
+  - Near, medium, or far distance category.
+  - Horizontal viewing angle.
+  - Vertical viewing angle.
+  - Plate rotation or skew.
+  - Brightness.
+  - Contrast.
+  - Blur score, such as variance of the Laplacian.
+  - Motion blur.
+  - Day or night.
+  - Glare or reflection.
+  - Occlusion level.
+  - Weather conditions, if applicable.
+  - Full vehicle, street scene, or cropped plate.
+  - Standard or unusual plate layout.
+  - Image resolution.
+  - Plate resolution after model-side resizing.
+
+Report accuracy and CER for every important category, for example:
+
+  Condition          Qwen       Gemma      MiniCPM     Qwen3.5
+  ----------------------------------------------------------------
+  Near plates        ...        ...        ...         ...
+  Far plates         ...        ...        ...         ...
+  Day                ...        ...        ...         ...
+  Night              ...        ...        ...         ...
+  Single plate       ...        ...        ...         ...
+  Multiple plates    ...        ...        ...         ...
+
+This analysis explains why models fail instead of only reporting that they
+fail.
+
+
+6. SPEED AND RESOURCE METRICS
+-----------------------------
+
+Report:
+
+  - Mean inference time +/- sample SD.
+  - Median inference time.
+  - Interquartile range (IQR).
+  - P95 inference time.
+  - Images per minute.
+  - Model size.
+  - Peak RAM use.
+  - Peak VRAM use.
+  - CPU and GPU configuration.
+  - Quantization level.
+  - Energy use, if it can be measured reliably.
+
+Include an accuracy-versus-latency graph or Pareto-front analysis.
+
+
+7. STATISTICAL TESTS
+--------------------
+
+The same images are processed by every model, so paired statistical tests
+should be used.
+
+For binary good/not-good results:
+
+  - Cochran's Q test for all models.
+  - Pairwise McNemar tests between models.
+
+For per-image CER, plate success, count error, and latency:
+
+  - Friedman test for comparison across all models.
+  - Pairwise Wilcoxon signed-rank tests.
+  - Paired bootstrap confidence intervals.
+
+Multiple comparisons:
+
+  - Use Holm correction for pairwise p-values.
+
+Effect sizes:
+
+  - Absolute accuracy difference.
+  - Relative error reduction.
+  - Matched-pairs odds ratio.
+  - Rank-biserial correlation.
+  - Cliff's delta.
+  - Cohen's d only when its assumptions are reasonable.
+
+Confidence intervals:
+
+  - Wilson interval for accuracy and other proportions.
+  - Bootstrap interval for CER, F1, count errors, and latency.
+
+Report sample sizes, effect sizes, confidence intervals, and exact p-values.
+Do not rely only on whether p < 0.05.
+
+
+8. EXPERIMENTAL APPROACHES
+--------------------------
+
+Approach A: Direct VLM recognition
+
+  Complete image -> VLM -> list of plate registrations
+
+This is the current zero-shot approach.
+
+
+Approach B: Two-stage recognition
+
+  Complete image -> plate detector -> individual crops -> OCR or VLM
+
+This tests whether localization improves character recognition and
+multi-plate performance.
+
+
+Approach C: Enhanced two-stage recognition
+
+  Detection
+  -> crop
+  -> deskew
+  -> upscale
+  -> brightness/contrast adjustment
+  -> OCR or VLM
+  -> format validation
+
+
+Approach D: Ensemble recognition
+
+  - Run two or more models.
+  - Match their detected plates.
+  - Use exact agreement or character-level voting.
+  - Reject low-agreement predictions.
+
+
+Approach E: Format-constrained post-processing
+
+Use:
+
+  - Known Serbian city codes.
+  - Expected positions of letters and digits.
+  - Valid registration lengths.
+  - Model confidence or alternative candidates.
+  - Agreement between multiple models.
+
+Always report raw and post-processed results separately.
+
+
+Approach F: Fine-tuning
+
+Compare:
+
+  - Zero-shot models.
+  - Few-shot prompting.
+  - LoRA or parameter-efficient fine-tuning.
+  - A specialized OCR model.
+
+Keep the final test set completely separate from fine-tuning and prompt
+development.
+
+
+9. USEFUL ABLATION STUDIES
+--------------------------
+
+Change only one component at a time:
+
+  - Full image versus plate crop.
+  - Original crop versus upscaled crop.
+  - With versus without deskewing.
+  - With versus without contrast enhancement.
+  - Zero-shot versus few-shot prompt.
+  - Generic prompt versus Serbian-specific prompt.
+  - Structured JSON versus plain-text output.
+  - With versus without format constraints.
+  - Single model versus ensemble.
+  - Different maximum image dimensions.
+  - Different quantization levels.
+  - Direct recognition versus detector-plus-recognizer.
+
+For every ablation, report the difference with a paired confidence interval
+and an appropriate paired statistical test.
+
+
+10. DATASET IMPROVEMENTS
+------------------------
+
+Before the final experiment:
+
+  - Confirm or correct suspected ground-truth errors.
+  - Evaluate all 184 images instead of only the 40-image sample.
+  - Create a held-out test set before further model tuning.
+  - Keep all photographs of the same vehicle or registration in the same
+    data split.
+  - Avoid treating repeated views as statistically independent vehicles.
+  - Report the number of images, plates, readable plates, unreadable plates,
+    and no-plate images.
+  - Add bounding boxes if detection performance will be evaluated.
+  - Have two people independently verify difficult ground-truth labels.
+  - Report inter-annotator agreement.
+  - Document the source and selection criteria for every image.
+  - Preserve a clear distinction between training, validation, and test data.
+
+Potential ground-truth corrections already identified:
+
+  - BG1551KS_BG817FA.png may contain BG817FN rather than BG817FA.
+  - BG935GM_.png may contain BG935HM rather than BG935GM.
+
+These proposed corrections should be manually confirmed before changing the
+official results.
+
+
+11. POSSIBLE PAPER CONTRIBUTIONS
+--------------------------------
+
+The paper could claim the following contributions if the experiments support
+them:
+
+  1. A benchmark of local VLMs for Serbian license-plate recognition.
+  2. Evaluation of both single-plate and multi-plate scenes.
+  3. A strict end-to-end metric combining recognition and plate counting.
+  4. Detailed character-confusion analysis.
+  5. Analysis of accuracy versus latency and computational cost.
+  6. Evaluation of direct VLM recognition against a two-stage pipeline.
+  7. A format-aware method for recovering common one-character errors.
+  8. A categorized dataset or evaluation protocol for difficult plate images.
+
+
+12. SUGGESTED PAPER STRUCTURE
+-----------------------------
+
+1. Abstract
+
+   State the problem, evaluated models, dataset size, main metrics, strongest
+   result, and primary conclusion.
+
+2. Introduction
+
+   Explain the importance of license-plate recognition, challenges of Serbian
+   plates, multi-plate scenes, and local/private VLM deployment.
+
+3. Related Work
+
+   Cover traditional ALPR pipelines, deep plate detectors, OCR systems,
+   end-to-end recognition, and vision-language models.
+
+4. Dataset and Annotation
+
+   Describe image sources, filename-based labels, plate counts, readable and
+   unreadable plates, duplicate views, quality categories, and audit process.
+
+5. Methods
+
+   Describe the models, prompt, preprocessing, hardware, Ollama settings,
+   structured output, and alternative recognition pipelines.
+
+6. Evaluation Protocol
+
+   Define every metric, matching rule, confidence interval, statistical test,
+   and ground-truth handling rule.
+
+7. Overall Results
+
+   Compare strict success, plate accuracy, CER, count accuracy, and speed.
+
+8. Single- and Multi-Plate Analysis
+
+   Show the performance decrease as scene complexity increases.
+
+9. Image-Quality Analysis
+
+   Analyze blur, brightness, plate size, distance, angle, and occlusion.
+
+10. Character-Confusion Analysis
+
+    Present the one-character statistics and model-specific confusion
+    matrices.
+
+11. Accuracy-Latency Trade-Off
+
+    Compare accuracy, inference time, throughput, and resource use.
+
+12. Ablation Studies
+
+    Compare crops, preprocessing, prompts, post-processing, and ensembles.
+
+13. Limitations and Threats to Validity
+
+    Discuss dataset size, duplicate plates, ground-truth uncertainty,
+    unreadable registrations, lack of bounding boxes, and hardware dependence.
+
+14. Conclusion
+
+    Summarize the best approach, practical implications, limitations, and
+    future work.
+
+
+13. MOST IMPORTANT NEXT STEPS
+-----------------------------
+
+1. Confirm the two suspected ground-truth corrections.
+2. Run every model on the complete 184-image dataset.
+3. Add image-difficulty annotations.
+4. Add 95% confidence intervals.
+5. Add paired model-comparison tests.
+6. Compare direct VLM recognition with plate-crop recognition.
+7. Add false-positive and missed-plate statistics.
+8. Create accuracy-versus-latency plots.
+9. Perform an ablation study of preprocessing and format constraints.
+10. Freeze a held-out test set before further development.
