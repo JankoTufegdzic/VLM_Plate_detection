@@ -1,0 +1,7 @@
+﻿Model,Training status,Can be fine-tuned,Model link
+Plate-specific YOLO11m,Fully trained for license-plate detection,Yes,https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1m.pt
+Plate-specific YOLOv8m,Fully trained for Iranian license-plate detection,Yes,https://huggingface.co/shalchianmh/Iran_license_plate_detection_YOLOv8m
+Plate-specific YOLOv5m,Fully trained for general license-plate detection,Yes,https://huggingface.co/keremberke/yolov5m-license-plate
+Baseline YOLO11m,Fully pretrained on COCO; not trained for license plates,Yes,https://docs.ultralytics.com/models/yolo11/
+Baseline YOLOv8m,Fully pretrained on COCO; not trained for license plates,Yes,https://docs.ultralytics.com/models/yolov8/
+Baseline YOLOv5m,Fully pretrained on COCO; not trained for license plates,Yes,https://github.com/ultralytics/yolov5
