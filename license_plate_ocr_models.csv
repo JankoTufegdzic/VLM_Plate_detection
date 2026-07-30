@@ -1,0 +1,5 @@
+﻿Model,Training status,Can be fine-tuned,Model link
+FastPlateOCR cct-s-v2-global-model,Fully trained for global license-plate text recognition,Yes,https://github.com/ankandrew/fast-plate-ocr
+PaddleOCR en_PP-OCRv5_mobile_rec,Fully trained for English letters and numbers,Yes,https://www.paddleocr.ai/main/en/version3.x/module_usage/text_recognition.html
+EasyOCR English recognition model,Fully trained for English and Latin-script text recognition,Yes,https://github.com/JaidedAI/EasyOCR
+Tesseract 5 LSTM English model,Fully trained general-purpose English OCR model,Yes,https://github.com/tesseract-ocr/tessdata_best

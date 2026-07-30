@@ -661,7 +661,12 @@ def main() -> int:
                 not save_annotated or annotated_path.is_file()
             )
             if can_resume:
-                result = saved
+                # A CSV display name can change while the checkpoint and its
+                # completed predictions remain identical. Refresh only the
+                # presentation metadata when reusing those predictions.
+                result = dict(saved)
+                result["model"] = model_metadata["name"]
+                result["model_slug"] = model_metadata["slug"]
                 state = "resumed"
             else:
                 result = infer_one(

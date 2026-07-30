@@ -1,5 +1,5 @@
 {
-  "model": "Plate-specific YOLO11m",
+  "model": "MorseTechLab YOLO11m License Plate",
   "model_slug": "plate_specific_yolo11m",
   "framework": "Ultralytics YOLO11",
   "plate_specific": true,

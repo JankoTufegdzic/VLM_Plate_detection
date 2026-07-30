@@ -12,6 +12,63 @@ from typing import Any
 
 
 MODEL_REGISTRY: dict[str, dict[str, Any]] = {
+    "MorseTechLab YOLO11n License Plate": {
+        "slug": "morsetechlab_yolo11n",
+        "filename": "license-plate-finetune-v1n.pt",
+        "download_url": (
+            "https://huggingface.co/morsetechlab/"
+            "yolov11-license-plate-detection/resolve/main/"
+            "license-plate-finetune-v1n.pt?download=true"
+        ),
+        "plate_specific": True,
+        "framework": "Ultralytics YOLO11",
+    },
+    "MorseTechLab YOLO11s License Plate": {
+        "slug": "morsetechlab_yolo11s",
+        "filename": "license-plate-finetune-v1s.pt",
+        "download_url": (
+            "https://huggingface.co/morsetechlab/"
+            "yolov11-license-plate-detection/resolve/main/"
+            "license-plate-finetune-v1s.pt?download=true"
+        ),
+        "plate_specific": True,
+        "framework": "Ultralytics YOLO11",
+    },
+    "MorseTechLab YOLO11m License Plate": {
+        # Reuse the already completed medium-model directory from the first
+        # CSV revision; the checkpoint itself is unchanged.
+        "slug": "plate_specific_yolo11m",
+        "filename": "license-plate-finetune-v1m.pt",
+        "download_url": (
+            "https://huggingface.co/morsetechlab/"
+            "yolov11-license-plate-detection/resolve/main/"
+            "license-plate-finetune-v1m.pt?download=true"
+        ),
+        "plate_specific": True,
+        "framework": "Ultralytics YOLO11",
+    },
+    "MorseTechLab YOLO11l License Plate": {
+        "slug": "morsetechlab_yolo11l",
+        "filename": "license-plate-finetune-v1l.pt",
+        "download_url": (
+            "https://huggingface.co/morsetechlab/"
+            "yolov11-license-plate-detection/resolve/main/"
+            "license-plate-finetune-v1l.pt?download=true"
+        ),
+        "plate_specific": True,
+        "framework": "Ultralytics YOLO11",
+    },
+    "MorseTechLab YOLO11x License Plate": {
+        "slug": "morsetechlab_yolo11x",
+        "filename": "license-plate-finetune-v1x.pt",
+        "download_url": (
+            "https://huggingface.co/morsetechlab/"
+            "yolov11-license-plate-detection/resolve/main/"
+            "license-plate-finetune-v1x.pt?download=true"
+        ),
+        "plate_specific": True,
+        "framework": "Ultralytics YOLO11",
+    },
     "Plate-specific YOLO11m": {
         "slug": "plate_specific_yolo11m",
         "filename": "license-plate-finetune-v1m.pt",
@@ -193,4 +250,3 @@ def choose_plate_class_ids(
         "The plate-specific checkpoint exposes multiple classes, but no "
         f"license-plate class could be identified: {class_names}"
     )
-

@@ -8,6 +8,10 @@ __pycache__/
 
 dataset/
 dataset_full/
+**annotated_images/
+
+# PyTorch model weights
+*.pt
 
 # Distribution / packaging
 .Python

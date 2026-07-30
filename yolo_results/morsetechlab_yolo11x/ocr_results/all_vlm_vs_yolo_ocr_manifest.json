@@ -1,0 +1,29 @@
+{
+  "dataset_dir": "dataset_for_yolo",
+  "filename_delimiter": "_",
+  "source_result_files": [
+    "results\\raw_results.json",
+    "yolo_results\\morsetechlab_yolo11x\\ocr_results\\easyocr_english\\raw_results.json",
+    "yolo_results\\morsetechlab_yolo11x\\ocr_results\\fastplateocr_cct_s_v2_global\\raw_results.json",
+    "yolo_results\\morsetechlab_yolo11x\\ocr_results\\paddleocr_en_ppocrv5_mobile_rec\\raw_results.json",
+    "yolo_results\\morsetechlab_yolo11x\\ocr_results\\tesseract5_lstm_eng_best\\raw_results.json"
+  ],
+  "model_count": 10,
+  "dataset_image_count": 410,
+  "merged_result_row_count": 4100,
+  "rows_per_model": {
+    "VLM | gemma3:4b": 410,
+    "VLM | glm-ocr:latest": 410,
+    "VLM | minicpm-v:8b": 410,
+    "VLM | ministral-3:14b": 410,
+    "VLM | qwen3-vl:8b-instruct": 410,
+    "VLM | qwen3.5:latest": 410,
+    "YOLO11x + EasyOCR English recognition model": 410,
+    "YOLO11x + FastPlateOCR cct-s-v2-global-model": 410,
+    "YOLO11x + PaddleOCR en_PP-OCRv5_mobile_rec": 410,
+    "YOLO11x + Tesseract 5 LSTM English tessdata_best": 410
+  },
+  "workbook": "yolo_results\\morsetechlab_yolo11x\\ocr_results\\all_vlm_vs_yolo_ocr_results.xlsx",
+  "comparison_contract": "Every model is re-evaluated from raw per-image predictions against the same dataset_for_yolo filename ground truth.",
+  "timing_note": "VLM time is VLM inference time. YOLO11x+OCR time is saved YOLO detector inference time plus measured OCR recognition time."
+}

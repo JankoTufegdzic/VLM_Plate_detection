@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-07-29T14:24:28.188200+00:00",
+  "started_at_utc": "2026-07-29T15:05:06.714784+00:00",
   "mode": "inference_only",
   "training_or_finetuning_performed": false,
   "config_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_config.yaml",
@@ -441,12 +441,84 @@
   "models_csv": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\license_plate_yolo_models.csv",
   "models": [
     {
-      "name": "Plate-specific YOLO11m",
+      "name": "MorseTechLab YOLO11n License Plate",
+      "slug": "morsetechlab_yolo11n",
+      "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1n.pt",
+      "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1n.pt?download=true",
+      "weights_path": "yolo_results\\morsetechlab_yolo11n\\weights\\license-plate-finetune-v1n.pt",
+      "weights_sha256": "0aec75976c56eb6f26dfb274c430620ec65137915ff1ae47c3a48c7af8afb7b2",
+      "framework": "Ultralytics YOLO11",
+      "plate_specific": true,
+      "class_names": {
+        "0": "License_Plate"
+      },
+      "plate_class_ids": [
+        0
+      ],
+      "plate_class_note": "Plate class(es): 0=License_Plate",
+      "inference_backend": "ultralytics"
+    },
+    {
+      "name": "MorseTechLab YOLO11s License Plate",
+      "slug": "morsetechlab_yolo11s",
+      "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1s.pt",
+      "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1s.pt?download=true",
+      "weights_path": "yolo_results\\morsetechlab_yolo11s\\weights\\license-plate-finetune-v1s.pt",
+      "weights_sha256": "95e50c25ab7066dd0ca5aec18fa80349676db08697780d1149576461174d2381",
+      "framework": "Ultralytics YOLO11",
+      "plate_specific": true,
+      "class_names": {
+        "0": "License_Plate"
+      },
+      "plate_class_ids": [
+        0
+      ],
+      "plate_class_note": "Plate class(es): 0=License_Plate",
+      "inference_backend": "ultralytics"
+    },
+    {
+      "name": "MorseTechLab YOLO11m License Plate",
       "slug": "plate_specific_yolo11m",
       "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1m.pt",
       "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1m.pt?download=true",
       "weights_path": "yolo_results\\plate_specific_yolo11m\\weights\\license-plate-finetune-v1m.pt",
       "weights_sha256": "d691f8d5e7709d2065b18a0e2bd75deaf08f6115cc0295cc3de7d0fd2eabcdae",
+      "framework": "Ultralytics YOLO11",
+      "plate_specific": true,
+      "class_names": {
+        "0": "License_Plate"
+      },
+      "plate_class_ids": [
+        0
+      ],
+      "plate_class_note": "Plate class(es): 0=License_Plate",
+      "inference_backend": "ultralytics"
+    },
+    {
+      "name": "MorseTechLab YOLO11l License Plate",
+      "slug": "morsetechlab_yolo11l",
+      "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1l.pt",
+      "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1l.pt?download=true",
+      "weights_path": "yolo_results\\morsetechlab_yolo11l\\weights\\license-plate-finetune-v1l.pt",
+      "weights_sha256": "f3d25e066e4ff41c64c2bcbf4fd35fa85abaad5a37769b61c804de8f3291ff2c",
+      "framework": "Ultralytics YOLO11",
+      "plate_specific": true,
+      "class_names": {
+        "0": "License_Plate"
+      },
+      "plate_class_ids": [
+        0
+      ],
+      "plate_class_note": "Plate class(es): 0=License_Plate",
+      "inference_backend": "ultralytics"
+    },
+    {
+      "name": "MorseTechLab YOLO11x License Plate",
+      "slug": "morsetechlab_yolo11x",
+      "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1x.pt",
+      "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1x.pt?download=true",
+      "weights_path": "yolo_results\\morsetechlab_yolo11x\\weights\\license-plate-finetune-v1x.pt",
+      "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
       "framework": "Ultralytics YOLO11",
       "plate_specific": true,
       "class_names": {
@@ -780,6 +852,6 @@
       "inference_backend": "legacy_yolov5"
     }
   ],
-  "completed_at_utc": "2026-07-29T14:25:37.095563+00:00",
-  "completed_model_count": 6
+  "completed_at_utc": "2026-07-29T15:09:51.204197+00:00",
+  "completed_model_count": 10
 }

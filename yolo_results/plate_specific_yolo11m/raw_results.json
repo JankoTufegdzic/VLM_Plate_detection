@@ -1,7 +1,7 @@
 [
   {
     "filename": "--1.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -43,7 +43,7 @@
   },
   {
     "filename": "--1.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -85,7 +85,7 @@
   },
   {
     "filename": "--10.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -139,7 +139,7 @@
   },
   {
     "filename": "--11.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -181,7 +181,7 @@
   },
   {
     "filename": "--12.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -208,7 +208,7 @@
   },
   {
     "filename": "--13.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -250,7 +250,7 @@
   },
   {
     "filename": "--14.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -292,7 +292,7 @@
   },
   {
     "filename": "--15.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -319,7 +319,7 @@
   },
   {
     "filename": "--16.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -346,7 +346,7 @@
   },
   {
     "filename": "--17.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -388,7 +388,7 @@
   },
   {
     "filename": "--18.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -430,7 +430,7 @@
   },
   {
     "filename": "--19.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -472,7 +472,7 @@
   },
   {
     "filename": "--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -514,7 +514,7 @@
   },
   {
     "filename": "--20.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -556,7 +556,7 @@
   },
   {
     "filename": "--21.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -598,7 +598,7 @@
   },
   {
     "filename": "--22.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -640,7 +640,7 @@
   },
   {
     "filename": "--23.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -682,7 +682,7 @@
   },
   {
     "filename": "--24.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -724,7 +724,7 @@
   },
   {
     "filename": "--25.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -790,7 +790,7 @@
   },
   {
     "filename": "--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -832,7 +832,7 @@
   },
   {
     "filename": "--31.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -859,7 +859,7 @@
   },
   {
     "filename": "--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -901,7 +901,7 @@
   },
   {
     "filename": "--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -943,7 +943,7 @@
   },
   {
     "filename": "--6.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -997,7 +997,7 @@
   },
   {
     "filename": "--7.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1039,7 +1039,7 @@
   },
   {
     "filename": "--8.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1081,7 +1081,7 @@
   },
   {
     "filename": "--9.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1123,7 +1123,7 @@
   },
   {
     "filename": "_--10.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1165,7 +1165,7 @@
   },
   {
     "filename": "_--11.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1207,7 +1207,7 @@
   },
   {
     "filename": "_--12.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1261,7 +1261,7 @@
   },
   {
     "filename": "_--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1303,7 +1303,7 @@
   },
   {
     "filename": "_--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1357,7 +1357,7 @@
   },
   {
     "filename": "_--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1399,7 +1399,7 @@
   },
   {
     "filename": "_--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1441,7 +1441,7 @@
   },
   {
     "filename": "_--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1495,7 +1495,7 @@
   },
   {
     "filename": "_--6.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -1522,7 +1522,7 @@
   },
   {
     "filename": "_--7.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -1549,7 +1549,7 @@
   },
   {
     "filename": "_--8.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1591,7 +1591,7 @@
   },
   {
     "filename": "_--9.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1633,7 +1633,7 @@
   },
   {
     "filename": "_.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1687,7 +1687,7 @@
   },
   {
     "filename": "_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1741,7 +1741,7 @@
   },
   {
     "filename": "__--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1807,7 +1807,7 @@
   },
   {
     "filename": "__--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -1834,7 +1834,7 @@
   },
   {
     "filename": "__--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1912,7 +1912,7 @@
   },
   {
     "filename": "__--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1954,7 +1954,7 @@
   },
   {
     "filename": "__--6.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -1996,7 +1996,7 @@
   },
   {
     "filename": "__--7.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2038,7 +2038,7 @@
   },
   {
     "filename": "__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2080,7 +2080,7 @@
   },
   {
     "filename": "___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2134,7 +2134,7 @@
   },
   {
     "filename": "_____.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2176,7 +2176,7 @@
   },
   {
     "filename": "_BG1975VN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2230,7 +2230,7 @@
   },
   {
     "filename": "_BG3113PH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2272,7 +2272,7 @@
   },
   {
     "filename": "_BG738OL_BG409MM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2338,7 +2338,7 @@
   },
   {
     "filename": "BB022CV--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2380,7 +2380,7 @@
   },
   {
     "filename": "BB022CV--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2422,7 +2422,7 @@
   },
   {
     "filename": "BB022CV--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2464,7 +2464,7 @@
   },
   {
     "filename": "BB022CV--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2506,7 +2506,7 @@
   },
   {
     "filename": "BB022CV.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -2533,7 +2533,7 @@
   },
   {
     "filename": "BG036CD__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2587,7 +2587,7 @@
   },
   {
     "filename": "BG081AV_BG2146VM__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2641,7 +2641,7 @@
   },
   {
     "filename": "BG1000UH--10.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2695,7 +2695,7 @@
   },
   {
     "filename": "BG1000UH--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2737,7 +2737,7 @@
   },
   {
     "filename": "BG1000UH--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2779,7 +2779,7 @@
   },
   {
     "filename": "BG1000UH--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2821,7 +2821,7 @@
   },
   {
     "filename": "BG1000UH--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2863,7 +2863,7 @@
   },
   {
     "filename": "BG1000UH--6.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2905,7 +2905,7 @@
   },
   {
     "filename": "BG1000UH--7.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -2932,7 +2932,7 @@
   },
   {
     "filename": "BG1000UH--8.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -2974,7 +2974,7 @@
   },
   {
     "filename": "BG1000UH--9.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3016,7 +3016,7 @@
   },
   {
     "filename": "BG1000UH.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3058,7 +3058,7 @@
   },
   {
     "filename": "BG1006FA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3100,7 +3100,7 @@
   },
   {
     "filename": "BG1025GW.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3142,7 +3142,7 @@
   },
   {
     "filename": "BG1030MA__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3208,7 +3208,7 @@
   },
   {
     "filename": "BG1043KF--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3250,7 +3250,7 @@
   },
   {
     "filename": "BG1043KF--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3304,7 +3304,7 @@
   },
   {
     "filename": "BG1043KF--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3346,7 +3346,7 @@
   },
   {
     "filename": "BG1043KF--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3400,7 +3400,7 @@
   },
   {
     "filename": "BG1043KF.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3442,7 +3442,7 @@
   },
   {
     "filename": "BG1071OC_BG1232EF_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3496,7 +3496,7 @@
   },
   {
     "filename": "BG1109JG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3538,7 +3538,7 @@
   },
   {
     "filename": "BG1111BE--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3580,7 +3580,7 @@
   },
   {
     "filename": "BG1111BE--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3622,7 +3622,7 @@
   },
   {
     "filename": "BG1111BE--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3664,7 +3664,7 @@
   },
   {
     "filename": "BG1111BE--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3706,7 +3706,7 @@
   },
   {
     "filename": "BG1111BE.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3748,7 +3748,7 @@
   },
   {
     "filename": "BG1117HM--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3790,7 +3790,7 @@
   },
   {
     "filename": "BG1117HM--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3832,7 +3832,7 @@
   },
   {
     "filename": "BG1117HM--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3886,7 +3886,7 @@
   },
   {
     "filename": "BG1117HM--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3928,7 +3928,7 @@
   },
   {
     "filename": "BG1117HM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -3970,7 +3970,7 @@
   },
   {
     "filename": "BG1117HM__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4036,7 +4036,7 @@
   },
   {
     "filename": "BG1117HM_BG1795GP--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4090,7 +4090,7 @@
   },
   {
     "filename": "BG1117HM_BG1795GP--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4144,7 +4144,7 @@
   },
   {
     "filename": "BG1117HM_BG1795GP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4186,7 +4186,7 @@
   },
   {
     "filename": "BG1117HM_BG1808CV_BG11385TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4240,7 +4240,7 @@
   },
   {
     "filename": "BG1117HM_BG808CV_BG11285TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4294,7 +4294,7 @@
   },
   {
     "filename": "BG1119OL_BG1078UE.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4348,7 +4348,7 @@
   },
   {
     "filename": "BG1123GZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4390,7 +4390,7 @@
   },
   {
     "filename": "BG1123ID.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4432,7 +4432,7 @@
   },
   {
     "filename": "BG1126XH.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4498,7 +4498,7 @@
   },
   {
     "filename": "BG1137KJ--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4540,7 +4540,7 @@
   },
   {
     "filename": "BG1137KJ--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -4567,7 +4567,7 @@
   },
   {
     "filename": "BG1137KJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4609,7 +4609,7 @@
   },
   {
     "filename": "BG11385TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4651,7 +4651,7 @@
   },
   {
     "filename": "BG1146JH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4705,7 +4705,7 @@
   },
   {
     "filename": "BG1149AI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4747,7 +4747,7 @@
   },
   {
     "filename": "BG1153LN.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4789,7 +4789,7 @@
   },
   {
     "filename": "BG1176JU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4843,7 +4843,7 @@
   },
   {
     "filename": "BG1176JU________.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4909,7 +4909,7 @@
   },
   {
     "filename": "BG1176JU_BG1379FU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -4975,7 +4975,7 @@
   },
   {
     "filename": "BG1176JU_BG321AF_BG1883IP______.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5053,7 +5053,7 @@
   },
   {
     "filename": "BG1176JU_BG921AF_BG1883IP_____.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5131,7 +5131,7 @@
   },
   {
     "filename": "BG1179SI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5197,7 +5197,7 @@
   },
   {
     "filename": "BG1202FV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5239,7 +5239,7 @@
   },
   {
     "filename": "BG1232EF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5281,7 +5281,7 @@
   },
   {
     "filename": "BG1232EF_BG931UI_BG23518TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5335,7 +5335,7 @@
   },
   {
     "filename": "BG1235EN_BG2728SH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5389,7 +5389,7 @@
   },
   {
     "filename": "BG1263EG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5431,7 +5431,7 @@
   },
   {
     "filename": "BG1304FM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5497,7 +5497,7 @@
   },
   {
     "filename": "BG1336TE_BG2514DO.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5551,7 +5551,7 @@
   },
   {
     "filename": "BG1338GL__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5593,7 +5593,7 @@
   },
   {
     "filename": "BG1339BL.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5647,7 +5647,7 @@
   },
   {
     "filename": "BG1344LZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5689,7 +5689,7 @@
   },
   {
     "filename": "BG13625TX_BG2561DP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5743,7 +5743,7 @@
   },
   {
     "filename": "BG1383DG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5785,7 +5785,7 @@
   },
   {
     "filename": "BG14142TX_BG1400ZA.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5839,7 +5839,7 @@
   },
   {
     "filename": "BG1443JG.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5893,7 +5893,7 @@
   },
   {
     "filename": "BG1450UC___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -5959,7 +5959,7 @@
   },
   {
     "filename": "BG1476TU--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6001,7 +6001,7 @@
   },
   {
     "filename": "BG1476TU--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6043,7 +6043,7 @@
   },
   {
     "filename": "BG1476TU--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6085,7 +6085,7 @@
   },
   {
     "filename": "BG1476TU--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6127,7 +6127,7 @@
   },
   {
     "filename": "BG1476TU.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6169,7 +6169,7 @@
   },
   {
     "filename": "BG1482OH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6211,7 +6211,7 @@
   },
   {
     "filename": "BG1483EG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6253,7 +6253,7 @@
   },
   {
     "filename": "BG1486VK__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6319,7 +6319,7 @@
   },
   {
     "filename": "BG1494RO_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6361,7 +6361,7 @@
   },
   {
     "filename": "BG1508PP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6403,7 +6403,7 @@
   },
   {
     "filename": "BG1513ZU_BG867FZ_BG696CR.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6469,7 +6469,7 @@
   },
   {
     "filename": "BG1515TN_BG2553CX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6523,7 +6523,7 @@
   },
   {
     "filename": "BG1535SO.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6577,7 +6577,7 @@
   },
   {
     "filename": "BG1551KS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6619,7 +6619,7 @@
   },
   {
     "filename": "BG1551KS_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6673,7 +6673,7 @@
   },
   {
     "filename": "BG1551KS_BG817FA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6727,7 +6727,7 @@
   },
   {
     "filename": "BG1569VO.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6769,7 +6769,7 @@
   },
   {
     "filename": "BG1569ZZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6811,7 +6811,7 @@
   },
   {
     "filename": "BG1592LK.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6865,7 +6865,7 @@
   },
   {
     "filename": "BG1595GO_AC023SN--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6919,7 +6919,7 @@
   },
   {
     "filename": "BG1595GO_AC023SN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -6985,7 +6985,7 @@
   },
   {
     "filename": "BG1618US_BG1176JU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7027,7 +7027,7 @@
   },
   {
     "filename": "BG1646MD.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7069,7 +7069,7 @@
   },
   {
     "filename": "BG1678US__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7123,7 +7123,7 @@
   },
   {
     "filename": "BG1682OH___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7165,7 +7165,7 @@
   },
   {
     "filename": "BG1684FD__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7207,7 +7207,7 @@
   },
   {
     "filename": "BG1684FD_BG1860ZK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7261,7 +7261,7 @@
   },
   {
     "filename": "BG1684FD_BG1860ZK__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7327,7 +7327,7 @@
   },
   {
     "filename": "BG1684FD_BG987DC--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7393,7 +7393,7 @@
   },
   {
     "filename": "BG1684FD_BG987DC.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7459,7 +7459,7 @@
   },
   {
     "filename": "BG16986TX__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7525,7 +7525,7 @@
   },
   {
     "filename": "BG1740DP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7567,7 +7567,7 @@
   },
   {
     "filename": "BG1760KZ_PR024IO_BG16318TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7609,7 +7609,7 @@
   },
   {
     "filename": "BG1781TN--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7651,7 +7651,7 @@
   },
   {
     "filename": "BG1781TN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7693,7 +7693,7 @@
   },
   {
     "filename": "BG1795GP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7735,7 +7735,7 @@
   },
   {
     "filename": "BG1795KE_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7789,7 +7789,7 @@
   },
   {
     "filename": "BG1795KE_BG3065PX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7843,7 +7843,7 @@
   },
   {
     "filename": "BG1812SL.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7897,7 +7897,7 @@
   },
   {
     "filename": "BG181TN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7939,7 +7939,7 @@
   },
   {
     "filename": "BG1820XO.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -7981,7 +7981,7 @@
   },
   {
     "filename": "BG1826KN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8023,7 +8023,7 @@
   },
   {
     "filename": "BG1831XS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8065,7 +8065,7 @@
   },
   {
     "filename": "BG1841ZU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8119,7 +8119,7 @@
   },
   {
     "filename": "BG186CZ_BG2128LO_BG2583_CU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8185,7 +8185,7 @@
   },
   {
     "filename": "BG1922GZ_BG1038DT.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8239,7 +8239,7 @@
   },
   {
     "filename": "BG1948PS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8281,7 +8281,7 @@
   },
   {
     "filename": "BG1950XB.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8323,7 +8323,7 @@
   },
   {
     "filename": "BG1961FN_BG897OL___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8413,7 +8413,7 @@
   },
   {
     "filename": "BG1972PN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8455,7 +8455,7 @@
   },
   {
     "filename": "BG19794TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8497,7 +8497,7 @@
   },
   {
     "filename": "BG19794TX_BG1985IV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8551,7 +8551,7 @@
   },
   {
     "filename": "BG19794TX_BG1985IW.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8605,7 +8605,7 @@
   },
   {
     "filename": "BG1981PX--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8647,7 +8647,7 @@
   },
   {
     "filename": "BG1981PX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8689,7 +8689,7 @@
   },
   {
     "filename": "BG1983IX_BG2285SI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8743,7 +8743,7 @@
   },
   {
     "filename": "BG1983IX_BG2285SI__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8797,7 +8797,7 @@
   },
   {
     "filename": "BG1985IV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8839,7 +8839,7 @@
   },
   {
     "filename": "BG20049TX_BG2374QW.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8893,7 +8893,7 @@
   },
   {
     "filename": "BG2039IG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8935,7 +8935,7 @@
   },
   {
     "filename": "BG2039IG_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -8989,7 +8989,7 @@
   },
   {
     "filename": "BG2039IG_BG1446MN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9043,7 +9043,7 @@
   },
   {
     "filename": "BG209FD_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9097,7 +9097,7 @@
   },
   {
     "filename": "BG2112LR_BG2086EN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9139,7 +9139,7 @@
   },
   {
     "filename": "BG21209TX_BG1123GZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9193,7 +9193,7 @@
   },
   {
     "filename": "BG21259TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9235,7 +9235,7 @@
   },
   {
     "filename": "BG2146VM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9277,7 +9277,7 @@
   },
   {
     "filename": "BG21517TX--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9319,7 +9319,7 @@
   },
   {
     "filename": "BG21517TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9361,7 +9361,7 @@
   },
   {
     "filename": "BG2153MX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9403,7 +9403,7 @@
   },
   {
     "filename": "BG2168C7_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9457,7 +9457,7 @@
   },
   {
     "filename": "BG2172_BG1351SW.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9511,7 +9511,7 @@
   },
   {
     "filename": "BG21743TX--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9553,7 +9553,7 @@
   },
   {
     "filename": "BG21743TX--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9595,7 +9595,7 @@
   },
   {
     "filename": "BG21743TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9637,7 +9637,7 @@
   },
   {
     "filename": "BG2181GR_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9703,7 +9703,7 @@
   },
   {
     "filename": "BG2196RS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9745,7 +9745,7 @@
   },
   {
     "filename": "BG2200XX_PA115PI_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9799,7 +9799,7 @@
   },
   {
     "filename": "BG2204OD.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9841,7 +9841,7 @@
   },
   {
     "filename": "BG2210RA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9883,7 +9883,7 @@
   },
   {
     "filename": "BG2219XE_BG1380JU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9937,7 +9937,7 @@
   },
   {
     "filename": "BG2219XE_BG1380JU_BG928RK_BG20545TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -9991,7 +9991,7 @@
   },
   {
     "filename": "BG2219XE_BG20545TX_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10033,7 +10033,7 @@
   },
   {
     "filename": "BG2220JT--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10075,7 +10075,7 @@
   },
   {
     "filename": "BG2220JT--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10117,7 +10117,7 @@
   },
   {
     "filename": "BG2220JT--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10159,7 +10159,7 @@
   },
   {
     "filename": "BG2220JT--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10201,7 +10201,7 @@
   },
   {
     "filename": "BG2220JT.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10243,7 +10243,7 @@
   },
   {
     "filename": "BG2233SO--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10285,7 +10285,7 @@
   },
   {
     "filename": "BG2233SO--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10327,7 +10327,7 @@
   },
   {
     "filename": "BG2233SO--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10369,7 +10369,7 @@
   },
   {
     "filename": "BG2233SO--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10411,7 +10411,7 @@
   },
   {
     "filename": "BG2233SO.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10453,7 +10453,7 @@
   },
   {
     "filename": "BG2239HZ_BG1040CM_BG2295KI_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10531,7 +10531,7 @@
   },
   {
     "filename": "BG2246GJ____.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10573,7 +10573,7 @@
   },
   {
     "filename": "BG2251VK_E80T650_BG1232EF__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10627,7 +10627,7 @@
   },
   {
     "filename": "BG2258IO_BG1036ČX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10693,7 +10693,7 @@
   },
   {
     "filename": "BG2266DJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10735,7 +10735,7 @@
   },
   {
     "filename": "BG2277UN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10777,7 +10777,7 @@
   },
   {
     "filename": "BG2285SI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10831,7 +10831,7 @@
   },
   {
     "filename": "BG22878TX.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10873,7 +10873,7 @@
   },
   {
     "filename": "BG2329HC.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10927,7 +10927,7 @@
   },
   {
     "filename": "BG2352HV_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -10981,7 +10981,7 @@
   },
   {
     "filename": "BG2356GK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11023,7 +11023,7 @@
   },
   {
     "filename": "BG2374RE_BG1232EF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11077,7 +11077,7 @@
   },
   {
     "filename": "BG2385QN_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11131,7 +11131,7 @@
   },
   {
     "filename": "BG2388KU_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11173,7 +11173,7 @@
   },
   {
     "filename": "BG2396ZH_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11227,7 +11227,7 @@
   },
   {
     "filename": "BG2407_ON.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11269,7 +11269,7 @@
   },
   {
     "filename": "BG2418TK_BG2924BK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11323,7 +11323,7 @@
   },
   {
     "filename": "BG2422ZG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11365,7 +11365,7 @@
   },
   {
     "filename": "BG2425CI_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11407,7 +11407,7 @@
   },
   {
     "filename": "BG2425ON___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11461,7 +11461,7 @@
   },
   {
     "filename": "BG242UA_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11515,7 +11515,7 @@
   },
   {
     "filename": "BG2456AR_BG1912SR.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11569,7 +11569,7 @@
   },
   {
     "filename": "BG2464LR.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11611,7 +11611,7 @@
   },
   {
     "filename": "BG2474KE.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11653,7 +11653,7 @@
   },
   {
     "filename": "BG2480EA--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11695,7 +11695,7 @@
   },
   {
     "filename": "BG2480EA--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11737,7 +11737,7 @@
   },
   {
     "filename": "BG2480EA--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11779,7 +11779,7 @@
   },
   {
     "filename": "BG2480EA--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11821,7 +11821,7 @@
   },
   {
     "filename": "BG2480EA.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11863,7 +11863,7 @@
   },
   {
     "filename": "BG2482XX_BG3027OK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -11890,7 +11890,7 @@
   },
   {
     "filename": "BG2484DA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11932,7 +11932,7 @@
   },
   {
     "filename": "BG2486EI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -11974,7 +11974,7 @@
   },
   {
     "filename": "BG2496PJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12016,7 +12016,7 @@
   },
   {
     "filename": "BG2514DO_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12070,7 +12070,7 @@
   },
   {
     "filename": "BG2522HT.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12124,7 +12124,7 @@
   },
   {
     "filename": "BG2523BH_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12166,7 +12166,7 @@
   },
   {
     "filename": "BG2525AJ_BG2434BR.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12220,7 +12220,7 @@
   },
   {
     "filename": "BG2552PL__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12286,7 +12286,7 @@
   },
   {
     "filename": "BG2561DR--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12328,7 +12328,7 @@
   },
   {
     "filename": "BG2561DR.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12370,7 +12370,7 @@
   },
   {
     "filename": "BG2569EB_BG1922BS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12424,7 +12424,7 @@
   },
   {
     "filename": "BG2569UA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12466,7 +12466,7 @@
   },
   {
     "filename": "BG2574GU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12508,7 +12508,7 @@
   },
   {
     "filename": "BG2575OS_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12562,7 +12562,7 @@
   },
   {
     "filename": "BG258NI--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12604,7 +12604,7 @@
   },
   {
     "filename": "BG258NI--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12646,7 +12646,7 @@
   },
   {
     "filename": "BG258NI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12688,7 +12688,7 @@
   },
   {
     "filename": "BG2590DN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12730,7 +12730,7 @@
   },
   {
     "filename": "BG2590ID_BG258NI.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12784,7 +12784,7 @@
   },
   {
     "filename": "BG2592LS__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12838,7 +12838,7 @@
   },
   {
     "filename": "BG2593NS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12880,7 +12880,7 @@
   },
   {
     "filename": "BG2604MD_BG1937TJ___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12946,7 +12946,7 @@
   },
   {
     "filename": "BG2627FG--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -12988,7 +12988,7 @@
   },
   {
     "filename": "BG2627FG--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13030,7 +13030,7 @@
   },
   {
     "filename": "BG2627FG--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13072,7 +13072,7 @@
   },
   {
     "filename": "BG2627FG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13114,7 +13114,7 @@
   },
   {
     "filename": "BG2632HJ--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13156,7 +13156,7 @@
   },
   {
     "filename": "BG2632HJ--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13198,7 +13198,7 @@
   },
   {
     "filename": "BG2632HJ--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13240,7 +13240,7 @@
   },
   {
     "filename": "BG2632HJ--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13282,7 +13282,7 @@
   },
   {
     "filename": "BG2632HJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13324,7 +13324,7 @@
   },
   {
     "filename": "BG2654CM--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13366,7 +13366,7 @@
   },
   {
     "filename": "BG2654CM--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13408,7 +13408,7 @@
   },
   {
     "filename": "BG2654CM--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13450,7 +13450,7 @@
   },
   {
     "filename": "BG2654CM--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13492,7 +13492,7 @@
   },
   {
     "filename": "BG2654CM.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13534,7 +13534,7 @@
   },
   {
     "filename": "BG2654EK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13588,7 +13588,7 @@
   },
   {
     "filename": "BG2668WZ_BG1551KS_50A015_BG1975OG__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13666,7 +13666,7 @@
   },
   {
     "filename": "BG2692RT.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13708,7 +13708,7 @@
   },
   {
     "filename": "BG2692RT__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13762,7 +13762,7 @@
   },
   {
     "filename": "BG2697OG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13804,7 +13804,7 @@
   },
   {
     "filename": "BG2757CR__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13846,7 +13846,7 @@
   },
   {
     "filename": "BG2763HZ_BG1741CD_BG1469DC.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13900,7 +13900,7 @@
   },
   {
     "filename": "BG2775PI_BG1551KS_BG1176JU____.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -13966,7 +13966,7 @@
   },
   {
     "filename": "BG2778SK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14008,7 +14008,7 @@
   },
   {
     "filename": "BG2823AZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14050,7 +14050,7 @@
   },
   {
     "filename": "BG2842SE.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14092,7 +14092,7 @@
   },
   {
     "filename": "BG2924BK--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14134,7 +14134,7 @@
   },
   {
     "filename": "BG2924BK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14188,7 +14188,7 @@
   },
   {
     "filename": "BG2939AT_BG453OB.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14230,7 +14230,7 @@
   },
   {
     "filename": "BG2945NS_BG592FV__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14272,7 +14272,7 @@
   },
   {
     "filename": "BG2952XF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14326,7 +14326,7 @@
   },
   {
     "filename": "BG296KN_BG935HM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14380,7 +14380,7 @@
   },
   {
     "filename": "BG296KN_BG935HW.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14434,7 +14434,7 @@
   },
   {
     "filename": "BG2989BH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14476,7 +14476,7 @@
   },
   {
     "filename": "BG3001FS_BG1050ZT.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14530,7 +14530,7 @@
   },
   {
     "filename": "BG30713--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14572,7 +14572,7 @@
   },
   {
     "filename": "BG30713.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -14599,7 +14599,7 @@
   },
   {
     "filename": "BG3096VO.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14641,7 +14641,7 @@
   },
   {
     "filename": "BG3100UX--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14683,7 +14683,7 @@
   },
   {
     "filename": "BG3100UX--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14725,7 +14725,7 @@
   },
   {
     "filename": "BG3100UX--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14767,7 +14767,7 @@
   },
   {
     "filename": "BG3100UX--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14809,7 +14809,7 @@
   },
   {
     "filename": "BG3100UX.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14851,7 +14851,7 @@
   },
   {
     "filename": "BG3129EP--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14917,7 +14917,7 @@
   },
   {
     "filename": "BG3129EP.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -14971,7 +14971,7 @@
   },
   {
     "filename": "BG35211--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15025,7 +15025,7 @@
   },
   {
     "filename": "BG35211--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15079,7 +15079,7 @@
   },
   {
     "filename": "BG35211--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -15106,7 +15106,7 @@
   },
   {
     "filename": "BG35211.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15148,7 +15148,7 @@
   },
   {
     "filename": "BG484HV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15190,7 +15190,7 @@
   },
   {
     "filename": "BG49427.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -15217,7 +15217,7 @@
   },
   {
     "filename": "BG494JS_BG2835RZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15271,7 +15271,7 @@
   },
   {
     "filename": "BG51702--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -15298,7 +15298,7 @@
   },
   {
     "filename": "BG51702.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15340,7 +15340,7 @@
   },
   {
     "filename": "BG529QF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15382,7 +15382,7 @@
   },
   {
     "filename": "BG551PB_BG2579FH.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15436,7 +15436,7 @@
   },
   {
     "filename": "BG591CK--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15478,7 +15478,7 @@
   },
   {
     "filename": "BG591CK--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15520,7 +15520,7 @@
   },
   {
     "filename": "BG591CK.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15562,7 +15562,7 @@
   },
   {
     "filename": "BG593FV.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15628,7 +15628,7 @@
   },
   {
     "filename": "BG5948AV_BG1046RJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15682,7 +15682,7 @@
   },
   {
     "filename": "BG615FG--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -15709,7 +15709,7 @@
   },
   {
     "filename": "BG615FG.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15751,7 +15751,7 @@
   },
   {
     "filename": "BG63750--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -15778,7 +15778,7 @@
   },
   {
     "filename": "BG63750--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15820,7 +15820,7 @@
   },
   {
     "filename": "BG63750.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15862,7 +15862,7 @@
   },
   {
     "filename": "BG724VJ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15904,7 +15904,7 @@
   },
   {
     "filename": "BG729OE.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15946,7 +15946,7 @@
   },
   {
     "filename": "BG821SR.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -15988,7 +15988,7 @@
   },
   {
     "filename": "BG838UR_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16042,7 +16042,7 @@
   },
   {
     "filename": "BG841SV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16096,7 +16096,7 @@
   },
   {
     "filename": "BG846AA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16138,7 +16138,7 @@
   },
   {
     "filename": "BG850FA_BG484KX.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16192,7 +16192,7 @@
   },
   {
     "filename": "BG881OV__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16270,7 +16270,7 @@
   },
   {
     "filename": "BG902MR___.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16336,7 +16336,7 @@
   },
   {
     "filename": "BG910HU.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16378,7 +16378,7 @@
   },
   {
     "filename": "BG935GM_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16432,7 +16432,7 @@
   },
   {
     "filename": "BG953OH_BG1938TP__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16510,7 +16510,7 @@
   },
   {
     "filename": "BG982XN_BG1030MA.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16588,7 +16588,7 @@
   },
   {
     "filename": "BGAIF38--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16630,7 +16630,7 @@
   },
   {
     "filename": "BGAIF38--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16672,7 +16672,7 @@
   },
   {
     "filename": "BGAIF38.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16714,7 +16714,7 @@
   },
   {
     "filename": "BGMAMA_BG1393RM.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16780,7 +16780,7 @@
   },
   {
     "filename": "CA204NF--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16822,7 +16822,7 @@
   },
   {
     "filename": "CA204NF--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16864,7 +16864,7 @@
   },
   {
     "filename": "CA204NF--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16906,7 +16906,7 @@
   },
   {
     "filename": "CA204NF--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16948,7 +16948,7 @@
   },
   {
     "filename": "CA204NF.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -16990,7 +16990,7 @@
   },
   {
     "filename": "IN02161.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17032,7 +17032,7 @@
   },
   {
     "filename": "IN02161_BG25.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17086,7 +17086,7 @@
   },
   {
     "filename": "IN02161_BG35211.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17140,7 +17140,7 @@
   },
   {
     "filename": "KS185IH_KS066AN_.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17206,7 +17206,7 @@
   },
   {
     "filename": "KŠ197FO_BG1548RF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17260,7 +17260,7 @@
   },
   {
     "filename": "LO04109--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17302,7 +17302,7 @@
   },
   {
     "filename": "LO04109.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17329,7 +17329,7 @@
   },
   {
     "filename": "LO04402.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17383,7 +17383,7 @@
   },
   {
     "filename": "NONE--12.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17425,7 +17425,7 @@
   },
   {
     "filename": "NONE--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17452,7 +17452,7 @@
   },
   {
     "filename": "NONE--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17494,7 +17494,7 @@
   },
   {
     "filename": "NONE--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17521,7 +17521,7 @@
   },
   {
     "filename": "NONE--4.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17563,7 +17563,7 @@
   },
   {
     "filename": "NONE--5.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17590,7 +17590,7 @@
   },
   {
     "filename": "NONE--6.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17617,7 +17617,7 @@
   },
   {
     "filename": "NONE--7.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17644,7 +17644,7 @@
   },
   {
     "filename": "NONE.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17671,7 +17671,7 @@
   },
   {
     "filename": "NONE.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -17698,7 +17698,7 @@
   },
   {
     "filename": "PA107LT--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17740,7 +17740,7 @@
   },
   {
     "filename": "PA107LT--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17782,7 +17782,7 @@
   },
   {
     "filename": "PA107LT--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17824,7 +17824,7 @@
   },
   {
     "filename": "PA107LT.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17866,7 +17866,7 @@
   },
   {
     "filename": "PA223AR--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17908,7 +17908,7 @@
   },
   {
     "filename": "PA223AR--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17950,7 +17950,7 @@
   },
   {
     "filename": "PA223AR--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -17992,7 +17992,7 @@
   },
   {
     "filename": "PA223AR--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18034,7 +18034,7 @@
   },
   {
     "filename": "PA223AR.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18076,7 +18076,7 @@
   },
   {
     "filename": "PO207IF.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18118,7 +18118,7 @@
   },
   {
     "filename": "PZ037RZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -18145,7 +18145,7 @@
   },
   {
     "filename": "RU102TM--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18187,7 +18187,7 @@
   },
   {
     "filename": "RU102TM--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18229,7 +18229,7 @@
   },
   {
     "filename": "RU102TM--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18271,7 +18271,7 @@
   },
   {
     "filename": "RU102TM--5.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18313,7 +18313,7 @@
   },
   {
     "filename": "RU102TM.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18355,7 +18355,7 @@
   },
   {
     "filename": "SO104HN.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18409,7 +18409,7 @@
   },
   {
     "filename": "SP041VS.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18451,7 +18451,7 @@
   },
   {
     "filename": "SP041VŠ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18517,7 +18517,7 @@
   },
   {
     "filename": "SU209VP--2.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18559,7 +18559,7 @@
   },
   {
     "filename": "SU209VP--3.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18601,7 +18601,7 @@
   },
   {
     "filename": "SU209VP--4.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18643,7 +18643,7 @@
   },
   {
     "filename": "SU209VP.jpg",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18685,7 +18685,7 @@
   },
   {
     "filename": "VA06130--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18727,7 +18727,7 @@
   },
   {
     "filename": "VA06130--3.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [],
     "detected_plate_count": 0,
@@ -18754,7 +18754,7 @@
   },
   {
     "filename": "VA06130.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18796,7 +18796,7 @@
   },
   {
     "filename": "VP040AE_BG2051AV.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18850,7 +18850,7 @@
   },
   {
     "filename": "VŠ082PL--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18892,7 +18892,7 @@
   },
   {
     "filename": "VŠ082PL.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18934,7 +18934,7 @@
   },
   {
     "filename": "ZR146VZ--2.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -18976,7 +18976,7 @@
   },
   {
     "filename": "ZR146VZ.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
@@ -19018,7 +19018,7 @@
   },
   {
     "filename": "ZR256VR_BG1551KS_BG087DV__.png",
-    "model": "Plate-specific YOLO11m",
+    "model": "MorseTechLab YOLO11m License Plate",
     "model_slug": "plate_specific_yolo11m",
     "detections": [
       {
