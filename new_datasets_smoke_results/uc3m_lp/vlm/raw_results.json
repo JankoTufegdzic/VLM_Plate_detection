@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "01651.jpg",
+    "model": "gemma3:4b",
+    "method": "one_stage",
+    "raw_output": "{\"plates\": [\"286817E\"]}",
+    "plates": [
+      "286817E"
+    ],
+    "predicted": "286817E",
+    "elapsed_seconds": 4.04,
+    "error": null,
+    "fatal_error": false,
+    "stage1_raw_output": null,
+    "stage1_plate_count": null,
+    "stage1_elapsed_seconds": null,
+    "stage2_elapsed_seconds": null,
+    "count_consistent": null
+  }
+]

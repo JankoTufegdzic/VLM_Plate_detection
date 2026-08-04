@@ -9,6 +9,9 @@ __pycache__/
 dataset/
 dataset_full/
 **annotated_images/
+**.png
+**.jpg
+**.jpeg
 
 # PyTorch model weights
 *.pt
@@ -223,3 +226,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated external-dataset manifests, configs, crops, and reports.
+external_validation/
+
+# Downloaded third-party datasets (keep adapters and download metadata).
+other_datasets/OpenALPR-EU/
+other_datasets/UC3M-LP/

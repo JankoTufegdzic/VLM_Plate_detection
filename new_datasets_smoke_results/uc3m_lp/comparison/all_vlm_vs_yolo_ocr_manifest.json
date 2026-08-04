@@ -1,0 +1,19 @@
+{
+  "dataset_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\other_datasets\\UC3M-LP\\UC3M-LP\\test",
+  "filename_delimiter": "_",
+  "ground_truth_manifest": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\manifest.json",
+  "source_result_files": [
+    "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\vlm\\raw_results.json",
+    "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json"
+  ],
+  "model_count": 2,
+  "dataset_image_count": 1,
+  "merged_result_row_count": 2,
+  "rows_per_model": {
+    "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model": 1,
+    "VLM | gemma3:4b": 1
+  },
+  "workbook": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\comparison\\all_vlm_vs_yolo_ocr_results.xlsx",
+  "comparison_contract": "Every model is re-evaluated from raw per-image predictions against the same dataset_for_yolo filename ground truth.",
+  "timing_note": "VLM time is VLM inference time. YOLO11x+OCR time is saved YOLO detector inference time plus measured OCR recognition time."
+}

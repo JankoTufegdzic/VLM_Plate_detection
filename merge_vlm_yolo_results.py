@@ -11,7 +11,10 @@ from typing import Any
 
 from src.evaluator import evaluate
 from src.excel_report import SUMMARY_COLUMNS, save_excel_report
-from src.utils import ground_truth_from_filenames, list_images
+from src.utils import (
+    dataset_images_and_ground_truth,
+    format_approach_name,
+)
 from src.yolo_report import render_table_image
 
 
@@ -61,6 +64,14 @@ def parse_args() -> argparse.Namespace:
         "--filename-delimiter",
         default="_",
         help="Delimiter between plates in filenames (default: _).",
+    )
+    parser.add_argument(
+        "--ground-truth-manifest",
+        type=Path,
+        help=(
+            "Optional external-dataset manifest. When supplied, native "
+            "annotations replace filename-derived ground truth."
+        ),
     )
     return parser.parse_args()
 
@@ -166,7 +177,13 @@ def pipeline_for_model(
     results: list[dict[str, Any]],
 ) -> str:
     pipelines = {
-        row["pipeline"] for row in results if row["model"] == model
+        row["pipeline"]
+        for row in results
+        if format_approach_name(
+            row["model"],
+            row.get("method"),
+        )
+        == model
     }
     if len(pipelines) != 1:
         raise ValueError(f"Model {model!r} has ambiguous pipeline labels.")
@@ -193,7 +210,11 @@ def main() -> int:
     output_dir = args.output_dir or args.ocr_results_dir
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    dataset_paths = list_images(args.dataset_dir)
+    dataset_paths, ground_truth = dataset_images_and_ground_truth(
+        args.dataset_dir,
+        delimiter=args.filename_delimiter,
+        ground_truth_manifest=args.ground_truth_manifest,
+    )
     if not dataset_paths:
         raise FileNotFoundError(
             f"No JPEG or PNG images found in {args.dataset_dir}."
@@ -204,10 +225,6 @@ def main() -> int:
         args.ocr_results_dir,
     )
     rows_per_model = validate_comparability(results, dataset_filenames)
-    ground_truth = ground_truth_from_filenames(
-        dataset_filenames,
-        delimiter=args.filename_delimiter,
-    )
     summary = evaluate(results, ground_truth)
 
     summary_rows = [
@@ -260,6 +277,11 @@ def main() -> int:
     manifest = {
         "dataset_dir": str(args.dataset_dir),
         "filename_delimiter": args.filename_delimiter,
+        "ground_truth_manifest": (
+            str(args.ground_truth_manifest)
+            if args.ground_truth_manifest
+            else None
+        ),
         "source_result_files": [str(path) for path in source_paths],
         "model_count": len(summary),
         "dataset_image_count": len(dataset_filenames),

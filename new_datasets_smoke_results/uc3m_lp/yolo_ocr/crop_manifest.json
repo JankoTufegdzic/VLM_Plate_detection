@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "01651.jpg",
+    "detection_index": 1,
+    "crop_path": "crops\\01651__jpg__02ae350c__plate_001.jpg",
+    "detection_xyxy": [
+      2354.438,
+      4002.0,
+      2876.438,
+      4306.5
+    ],
+    "padded_xyxy": [
+      2312,
+      3956,
+      2919,
+      4353
+    ],
+    "detection_confidence": 0.688477,
+    "crop_width": 607,
+    "crop_height": 397
+  }
+]

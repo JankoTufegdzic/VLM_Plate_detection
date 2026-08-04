@@ -9,6 +9,7 @@ from statistics import median, stdev
 
 from src.utils import (
     count_plates,
+    format_approach_name,
     normalize_registration_text,
     parse_plate_sequence,
 )
@@ -347,11 +348,28 @@ def evaluate(results: list[dict], ground_truth: dict[str, str]) -> dict:
             "detected_plate_count_values": [],
             "ground_truth_plate_count": 0,
             "detected_plate_count": 0,
+            "n_stage1_attempts": 0,
+            "n_stage1_counts": 0,
+            "stage1_count_match_count": 0,
+            "stage1_count_error_sum": 0,
+            "stage1_count_bias_sum": 0,
+            "stage1_predicted_plate_count": 0,
+            "stage1_overcount_count": 0,
+            "stage1_undercount_count": 0,
+            "stage1_correct_good_count": 0,
+            "stage1_incorrect_good_count": 0,
+            "n_count_consistency": 0,
+            "count_consistent_count": 0,
+            "stage1_elapsed_values": [],
+            "stage2_elapsed_values": [],
         }
     )
 
     for row in results:
-        model = row["model"]
+        model = format_approach_name(
+            row["model"],
+            row.get("method"),
+        )
         filename = row["filename"]
         predicted = row.get("predicted") or ""
         error = row.get("error")
@@ -379,8 +397,44 @@ def evaluate(results: list[dict], ground_truth: dict[str, str]) -> dict:
         stats["detected_plate_count_values"].append(detected_plate_count)
         if not error and detected_plate_count == reference_plate_count:
             stats["plate_count_match_count"] += 1
-        if not error and output_is_good(ref, predicted):
+        is_good = not error and output_is_good(ref, predicted)
+        if is_good:
             stats["good_output_count"] += 1
+
+        if row.get("method") == "two_stage_count_conditioned":
+            stats["n_stage1_attempts"] += 1
+
+        stage1_count = row.get("stage1_plate_count")
+        if stage1_count is not None:
+            stats["n_stage1_counts"] += 1
+            stats["stage1_predicted_plate_count"] += stage1_count
+            stage1_bias = stage1_count - reference_plate_count
+            stats["stage1_count_error_sum"] += abs(stage1_bias)
+            stats["stage1_count_bias_sum"] += stage1_bias
+            if stage1_bias == 0:
+                stats["stage1_count_match_count"] += 1
+                if is_good:
+                    stats["stage1_correct_good_count"] += 1
+            else:
+                if stage1_bias > 0:
+                    stats["stage1_overcount_count"] += 1
+                else:
+                    stats["stage1_undercount_count"] += 1
+                if is_good:
+                    stats["stage1_incorrect_good_count"] += 1
+
+        count_consistent = row.get("count_consistent")
+        if isinstance(count_consistent, bool):
+            stats["n_count_consistency"] += 1
+            if count_consistent:
+                stats["count_consistent_count"] += 1
+
+        stage1_elapsed = row.get("stage1_elapsed_seconds")
+        if stage1_elapsed is not None:
+            stats["stage1_elapsed_values"].append(stage1_elapsed)
+        stage2_elapsed = row.get("stage2_elapsed_seconds")
+        if stage2_elapsed is not None:
+            stats["stage2_elapsed_values"].append(stage2_elapsed)
 
         text_error_rate = readable_plate_error_rate(
             ref,
@@ -419,6 +473,13 @@ def evaluate(results: list[dict], ground_truth: dict[str, str]) -> dict:
             stats["detected_plate_count"] - stats["ground_truth_plate_count"]
         )
         good_output_count = stats["good_output_count"]
+        n_stage1_attempts = stats["n_stage1_attempts"]
+        n_stage1 = stats["n_stage1_counts"]
+        stage1_correct = stats["stage1_count_match_count"]
+        stage1_incorrect = n_stage1 - stage1_correct
+        n_consistency = stats["n_count_consistency"]
+        stage1_elapsed_values = stats["stage1_elapsed_values"]
+        stage2_elapsed_values = stats["stage2_elapsed_values"]
         summary[model] = {
             "good_output_rate": (
                 round(good_output_count / n, 4) if n else 0.0
@@ -540,6 +601,78 @@ def evaluate(results: list[dict], ground_truth: dict[str, str]) -> dict:
             "n_text_images": n_text,
             "n_errors": stats["n_errors"],
             "error_rate": round(stats["n_errors"] / n, 4) if n else 0.0,
+            "n_stage1_attempts": n_stage1_attempts,
+            "n_stage1_counts": n_stage1,
+            "stage1_output_success_rate": (
+                round(n_stage1 / n_stage1_attempts, 4)
+                if n_stage1_attempts
+                else None
+            ),
+            "stage1_count_accuracy": (
+                round(stage1_correct / n_stage1_attempts, 4)
+                if n_stage1_attempts
+                else None
+            ),
+            "stage1_mean_count_error": (
+                round(stats["stage1_count_error_sum"] / n_stage1, 4)
+                if n_stage1
+                else None
+            ),
+            "stage1_mean_count_bias": (
+                round(stats["stage1_count_bias_sum"] / n_stage1, 4)
+                if n_stage1
+                else None
+            ),
+            "stage1_predicted_plate_count": stats[
+                "stage1_predicted_plate_count"
+            ],
+            "stage1_overcount_rate": (
+                round(stats["stage1_overcount_count"] / n_stage1, 4)
+                if n_stage1
+                else None
+            ),
+            "stage1_undercount_rate": (
+                round(stats["stage1_undercount_count"] / n_stage1, 4)
+                if n_stage1
+                else None
+            ),
+            "good_rate_given_stage1_correct": (
+                round(
+                    stats["stage1_correct_good_count"] / stage1_correct,
+                    4,
+                )
+                if stage1_correct
+                else None
+            ),
+            "good_rate_given_stage1_incorrect": (
+                round(
+                    stats["stage1_incorrect_good_count"] / stage1_incorrect,
+                    4,
+                )
+                if stage1_incorrect
+                else None
+            ),
+            "count_consistency_rate": (
+                round(stats["count_consistent_count"] / n_consistency, 4)
+                if n_consistency
+                else None
+            ),
+            "mean_stage1_elapsed_seconds": (
+                round(
+                    sum(stage1_elapsed_values) / len(stage1_elapsed_values),
+                    3,
+                )
+                if stage1_elapsed_values
+                else None
+            ),
+            "mean_stage2_elapsed_seconds": (
+                round(
+                    sum(stage2_elapsed_values) / len(stage2_elapsed_values),
+                    3,
+                )
+                if stage2_elapsed_values
+                else None
+            ),
         }
 
     return summary

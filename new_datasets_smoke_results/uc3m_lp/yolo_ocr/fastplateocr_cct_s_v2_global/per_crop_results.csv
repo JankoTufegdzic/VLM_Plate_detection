@@ -1,0 +1,2 @@
+﻿model,filename,detection_index,crop_path,prediction,raw_text,ocr_confidence,ocr_error,detection_confidence,x1,y1,x2,y2
+MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model,01651.jpg,1,crops\01651__jpg__02ae350c__plate_001.jpg,266JJF,266JJF,0.905279016494751,,0.688477,2354.438,4002.0,2876.438,4306.5

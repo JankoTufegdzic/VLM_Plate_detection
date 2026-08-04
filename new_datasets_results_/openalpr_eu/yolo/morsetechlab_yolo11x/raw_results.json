@@ -1,0 +1,4670 @@
+[
+  {
+    "filename": "eu1.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790527,
+        "xyxy": [
+          389.062,
+          335.938,
+          603.906,
+          394.531
+        ],
+        "box_area_ratio": 0.01678467
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.038116,
+    "speed_ms": {
+      "preprocess": 1.519,
+      "inference": 17.4447,
+      "postprocess": 1.1667
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu10.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.75,
+        "xyxy": [
+          235.312,
+          311.25,
+          314.688,
+          336.25
+        ],
+        "box_area_ratio": 0.00386969
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.321611,
+    "speed_ms": {
+      "preprocess": 2.1116,
+      "inference": 1308.2356,
+      "postprocess": 1.1245
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu11.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788574,
+        "xyxy": [
+          89.648,
+          195.234,
+          211.992,
+          242.578
+        ],
+        "box_area_ratio": 0.02494493
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.085265,
+    "speed_ms": {
+      "preprocess": 2.0936,
+      "inference": 1051.2518,
+      "postprocess": 1.0561
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu2.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.766113,
+        "xyxy": [
+          136.846,
+          257.168,
+          285.117,
+          288.809
+        ],
+        "box_area_ratio": 0.03237683
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.029008,
+    "speed_ms": {
+      "preprocess": 1.2205,
+      "inference": 18.3898,
+      "postprocess": 1.1238
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu3.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          342.0,
+          178.594,
+          439.5,
+          220.5
+        ],
+        "box_area_ratio": 0.02364502
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027827,
+    "speed_ms": {
+      "preprocess": 1.1959,
+      "inference": 17.6,
+      "postprocess": 1.3646
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu4.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.737793,
+        "xyxy": [
+          102.206,
+          209.412,
+          608.794,
+          360.499
+        ],
+        "box_area_ratio": 0.23922187
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.042768,
+    "speed_ms": {
+      "preprocess": 1.2495,
+      "inference": 25.5934,
+      "postprocess": 2.1368
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu5.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791016,
+        "xyxy": [
+          221.016,
+          463.359,
+          421.641,
+          528.75
+        ],
+        "box_area_ratio": 0.01425358
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.036502,
+    "speed_ms": {
+      "preprocess": 1.1424,
+      "inference": 15.8998,
+      "postprocess": 1.0023
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu6.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.741699,
+        "xyxy": [
+          290.039,
+          217.266,
+          389.883,
+          247.5
+        ],
+        "box_area_ratio": 0.0198469
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.295628,
+    "speed_ms": {
+      "preprocess": 1.0575,
+      "inference": 1286.8771,
+      "postprocess": 1.2976
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu7.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.787109,
+        "xyxy": [
+          835.2,
+          942.4,
+          1212.8,
+          1048.0
+        ],
+        "box_area_ratio": 0.01267578
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.063734,
+    "speed_ms": {
+      "preprocess": 1.6174,
+      "inference": 31.5434,
+      "postprocess": 1.0139
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu8.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.666992,
+        "xyxy": [
+          306.9,
+          530.681,
+          649.765,
+          628.186
+        ],
+        "box_area_ratio": 0.04277397
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.045803,
+    "speed_ms": {
+      "preprocess": 1.5555,
+      "inference": 30.9506,
+      "postprocess": 1.7301
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "eu9.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.808594,
+        "xyxy": [
+          389.062,
+          192.422,
+          522.656,
+          250.547
+        ],
+        "box_area_ratio": 0.03045152
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.042538,
+    "speed_ms": {
+      "preprocess": 1.3382,
+      "inference": 31.3909,
+      "postprocess": 1.2044
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_001.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.776855,
+        "xyxy": [
+          186.328,
+          207.773,
+          295.312,
+          238.008
+        ],
+        "box_area_ratio": 0.01877535
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.345388,
+    "speed_ms": {
+      "preprocess": 2.5539,
+      "inference": 1334.2565,
+      "postprocess": 1.0583
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_002.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.797363,
+        "xyxy": [
+          208.462,
+          197.325,
+          340.65,
+          233.775
+        ],
+        "box_area_ratio": 0.0193634
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.107222,
+    "speed_ms": {
+      "preprocess": 3.6763,
+      "inference": 81.8005,
+      "postprocess": 1.0897
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_003.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          174.32,
+          158.379,
+          354.023,
+          200.613
+        ],
+        "box_area_ratio": 0.03607076
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.09208,
+    "speed_ms": {
+      "preprocess": 1.5902,
+      "inference": 79.4041,
+      "postprocess": 1.1373
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_004.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796387,
+        "xyxy": [
+          228.6,
+          177.188,
+          373.95,
+          224.887
+        ],
+        "box_area_ratio": 0.02786295
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.040942,
+    "speed_ms": {
+      "preprocess": 1.781,
+      "inference": 30.5017,
+      "postprocess": 1.2006
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_005.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.775391,
+        "xyxy": [
+          219.712,
+          247.95,
+          358.2,
+          286.65
+        ],
+        "box_area_ratio": 0.02153849
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028825,
+    "speed_ms": {
+      "preprocess": 1.0738,
+      "inference": 17.4761,
+      "postprocess": 1.3673
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_006.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.809082,
+        "xyxy": [
+          200.587,
+          265.5,
+          360.0,
+          314.1
+        ],
+        "box_area_ratio": 0.03113526
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027562,
+    "speed_ms": {
+      "preprocess": 1.0757,
+      "inference": 17.6241,
+      "postprocess": 1.0985
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_007.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796387,
+        "xyxy": [
+          156.102,
+          177.219,
+          308.891,
+          217.383
+        ],
+        "box_area_ratio": 0.0291651
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028319,
+    "speed_ms": {
+      "preprocess": 1.0728,
+      "inference": 17.6059,
+      "postprocess": 1.0878
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_008.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          159.525,
+          280.35,
+          292.725,
+          314.1
+        ],
+        "box_area_ratio": 0.01806641
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028437,
+    "speed_ms": {
+      "preprocess": 1.0408,
+      "inference": 17.533,
+      "postprocess": 2.0377
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_009.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          212.4,
+          212.175,
+          316.35,
+          240.975
+        ],
+        "box_area_ratio": 0.01203125
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.035029,
+    "speed_ms": {
+      "preprocess": 1.2684,
+      "inference": 23.219,
+      "postprocess": 1.9453
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_010.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791016,
+        "xyxy": [
+          105.962,
+          174.892,
+          253.283,
+          213.817
+        ],
+        "box_area_ratio": 0.06399049
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027141,
+    "speed_ms": {
+      "preprocess": 1.0932,
+      "inference": 17.0986,
+      "postprocess": 1.2437
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_011.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          228.15,
+          204.975,
+          349.65,
+          234.675
+        ],
+        "box_area_ratio": 0.01450195
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.030415,
+    "speed_ms": {
+      "preprocess": 1.1481,
+      "inference": 16.7291,
+      "postprocess": 1.1816
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_012.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.753418,
+        "xyxy": [
+          244.8,
+          253.8,
+          376.2,
+          288.9
+        ],
+        "box_area_ratio": 0.01853516
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025987,
+    "speed_ms": {
+      "preprocess": 1.1491,
+      "inference": 16.4411,
+      "postprocess": 1.1962
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_013.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          129.366,
+          146.405,
+          245.971,
+          176.695
+        ],
+        "box_area_ratio": 0.03464273
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.547852,
+        "xyxy": [
+          259.434,
+          151.453,
+          289.444,
+          172.208
+        ],
+        "box_area_ratio": 0.00610903
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.026401,
+    "speed_ms": {
+      "preprocess": 1.0713,
+      "inference": 16.7437,
+      "postprocess": 1.14
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_014.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          215.634,
+          139.176,
+          326.975,
+          167.363
+        ],
+        "box_area_ratio": 0.02458936
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026074,
+    "speed_ms": {
+      "preprocess": 0.9711,
+      "inference": 16.2225,
+      "postprocess": 1.9812
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_015.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.79834,
+        "xyxy": [
+          223.344,
+          207.047,
+          346.281,
+          234.938
+        ],
+        "box_area_ratio": 0.01861053
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.10252,
+    "speed_ms": {
+      "preprocess": 0.9677,
+      "inference": 1092.9094,
+      "postprocess": 1.0223
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_016.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.787109,
+        "xyxy": [
+          127.025,
+          167.521,
+          254.433,
+          207.634
+        ],
+        "box_area_ratio": 0.02935784
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027865,
+    "speed_ms": {
+      "preprocess": 1.1835,
+      "inference": 17.482,
+      "postprocess": 1.2422
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_017.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790527,
+        "xyxy": [
+          134.146,
+          235.463,
+          249.37,
+          265.219
+        ],
+        "box_area_ratio": 0.02393574
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028309,
+    "speed_ms": {
+      "preprocess": 1.8744,
+      "inference": 18.4703,
+      "postprocess": 1.0636
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_018.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          129.7,
+          162.745,
+          209.608,
+          183.375
+        ],
+        "box_area_ratio": 0.02030799
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025529,
+    "speed_ms": {
+      "preprocess": 1.0534,
+      "inference": 16.9536,
+      "postprocess": 1.1165
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_019.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          213.446,
+          222.508,
+          341.951,
+          255.262
+        ],
+        "box_area_ratio": 0.01759243
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.034166,
+    "speed_ms": {
+      "preprocess": 1.3047,
+      "inference": 21.9307,
+      "postprocess": 1.1614
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_020.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          174.255,
+          215.536,
+          309.321,
+          255.104
+        ],
+        "box_area_ratio": 0.02683165
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.029726,
+    "speed_ms": {
+      "preprocess": 2.0254,
+      "inference": 18.4766,
+      "postprocess": 1.1287
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_021.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          153.153,
+          230.393,
+          289.141,
+          269.323
+        ],
+        "box_area_ratio": 0.02736888
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.291496,
+    "speed_ms": {
+      "preprocess": 2.3986,
+      "inference": 1278.7797,
+      "postprocess": 1.293
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_022.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.798828,
+        "xyxy": [
+          181.221,
+          256.958,
+          312.734,
+          298.447
+        ],
+        "box_area_ratio": 0.02637017
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028993,
+    "speed_ms": {
+      "preprocess": 1.8464,
+      "inference": 18.3439,
+      "postprocess": 1.068
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_023.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791992,
+        "xyxy": [
+          170.733,
+          286.219,
+          284.555,
+          320.166
+        ],
+        "box_area_ratio": 0.02307934
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.03119,
+    "speed_ms": {
+      "preprocess": 2.3633,
+      "inference": 19.4674,
+      "postprocess": 1.054
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_024.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          130.482,
+          234.914,
+          243.75,
+          262.336
+        ],
+        "box_area_ratio": 0.02301771
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.030415,
+    "speed_ms": {
+      "preprocess": 2.3955,
+      "inference": 18.6481,
+      "postprocess": 0.9681
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_025.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.777344,
+        "xyxy": [
+          153.143,
+          205.465,
+          285.6,
+          242.664
+        ],
+        "box_area_ratio": 0.02775083
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.0285,
+    "speed_ms": {
+      "preprocess": 2.1194,
+      "inference": 18.0587,
+      "postprocess": 1.0525
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_026.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.756836,
+        "xyxy": [
+          70.17,
+          253.597,
+          182.308,
+          284.038
+        ],
+        "box_area_ratio": 0.01453006
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027991,
+    "speed_ms": {
+      "preprocess": 1.115,
+      "inference": 17.0738,
+      "postprocess": 0.991
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_027.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.795898,
+        "xyxy": [
+          306.45,
+          204.075,
+          471.15,
+          251.775
+        ],
+        "box_area_ratio": 0.03157227
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.033811,
+    "speed_ms": {
+      "preprocess": 1.1564,
+      "inference": 23.2056,
+      "postprocess": 1.9312
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_028.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.758301,
+        "xyxy": [
+          163.179,
+          157.502,
+          294.46,
+          190.66
+        ],
+        "box_area_ratio": 0.02729105
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026095,
+    "speed_ms": {
+      "preprocess": 1.046,
+      "inference": 16.506,
+      "postprocess": 1.2115
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_029.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.79248,
+        "xyxy": [
+          270.081,
+          176.92,
+          384.609,
+          211.535
+        ],
+        "box_area_ratio": 0.01767678
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028289,
+    "speed_ms": {
+      "preprocess": 1.1242,
+      "inference": 16.4427,
+      "postprocess": 1.041
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_030.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788086,
+        "xyxy": [
+          175.883,
+          180.929,
+          317.167,
+          215.89
+        ],
+        "box_area_ratio": 0.03096639
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025131,
+    "speed_ms": {
+      "preprocess": 1.0116,
+      "inference": 16.469,
+      "postprocess": 1.1082
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_031.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          185.384,
+          168.825,
+          293.951,
+          198.869
+        ],
+        "box_area_ratio": 0.02090754
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.034313,
+    "speed_ms": {
+      "preprocess": 1.9474,
+      "inference": 22.9502,
+      "postprocess": 1.9702
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_032.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.773926,
+        "xyxy": [
+          190.262,
+          164.797,
+          318.207,
+          203.926
+        ],
+        "box_area_ratio": 0.02379336
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.02629,
+    "speed_ms": {
+      "preprocess": 1.1121,
+      "inference": 17.2127,
+      "postprocess": 1.0847
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_033.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.793945,
+        "xyxy": [
+          156.06,
+          131.552,
+          289.415,
+          177.685
+        ],
+        "box_area_ratio": 0.03856953
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.034111,
+    "speed_ms": {
+      "preprocess": 1.1344,
+      "inference": 23.5317,
+      "postprocess": 1.982
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_034.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          256.95,
+          231.075,
+          348.75,
+          257.625
+        ],
+        "box_area_ratio": 0.00979492
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026167,
+    "speed_ms": {
+      "preprocess": 1.1187,
+      "inference": 16.5606,
+      "postprocess": 1.275
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_035.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.773926,
+        "xyxy": [
+          220.95,
+          179.1,
+          319.05,
+          209.25
+        ],
+        "box_area_ratio": 0.0118864
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026058,
+    "speed_ms": {
+      "preprocess": 1.1613,
+      "inference": 16.5507,
+      "postprocess": 1.0197
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_036.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770508,
+        "xyxy": [
+          186.75,
+          203.175,
+          259.65,
+          223.875
+        ],
+        "box_area_ratio": 0.00606446
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.035889,
+    "speed_ms": {
+      "preprocess": 1.2085,
+      "inference": 22.255,
+      "postprocess": 1.1515
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_037.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          314.189,
+          224.305,
+          413.52,
+          250.757
+        ],
+        "box_area_ratio": 0.00734078
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.031994,
+    "speed_ms": {
+      "preprocess": 1.4783,
+      "inference": 20.4614,
+      "postprocess": 1.1688
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_038.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.760742,
+        "xyxy": [
+          187.356,
+          211.962,
+          318.331,
+          244.512
+        ],
+        "box_area_ratio": 0.01966873
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.029736,
+    "speed_ms": {
+      "preprocess": 2.2521,
+      "inference": 18.6915,
+      "postprocess": 1.0241
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_039.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.744141,
+        "xyxy": [
+          239.742,
+          152.375,
+          308.477,
+          179.289
+        ],
+        "box_area_ratio": 0.00879198
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025958,
+    "speed_ms": {
+      "preprocess": 1.0545,
+      "inference": 17.0649,
+      "postprocess": 0.9842
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_040.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762695,
+        "xyxy": [
+          302.1,
+          261.25,
+          414.2,
+          299.25
+        ],
+        "box_area_ratio": 0.01536458
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027575,
+    "speed_ms": {
+      "preprocess": 1.2002,
+      "inference": 16.6805,
+      "postprocess": 1.257
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_041.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.810059,
+        "xyxy": [
+          142.347,
+          228.319,
+          256.506,
+          267.077
+        ],
+        "box_area_ratio": 0.02695213
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028088,
+    "speed_ms": {
+      "preprocess": 1.9404,
+      "inference": 18.3932,
+      "postprocess": 1.1674
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_042.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          233.652,
+          131.493,
+          335.173,
+          154.705
+        ],
+        "box_area_ratio": 0.01611053
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.343449,
+    "speed_ms": {
+      "preprocess": 0.7046,
+      "inference": 1334.6044,
+      "postprocess": 0.994
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_043.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.669922,
+        "xyxy": [
+          125.434,
+          156.441,
+          215.811,
+          177.229
+        ],
+        "box_area_ratio": 0.01266194
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.469727,
+        "xyxy": [
+          74.609,
+          2.643,
+          384.759,
+          300.902
+        ],
+        "box_area_ratio": 0.62343858
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.46582,
+        "xyxy": [
+          158.379,
+          268.838,
+          210.525,
+          282.227
+        ],
+        "box_area_ratio": 0.00470549
+      }
+    ],
+    "detected_plate_count": 3,
+    "raw_detection_count": 3,
+    "raw_class_counts": {
+      "License_Plate": 3
+    },
+    "elapsed_seconds": 0.030817,
+    "speed_ms": {
+      "preprocess": 1.1313,
+      "inference": 17.1233,
+      "postprocess": 0.9975
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_044.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.76123,
+        "xyxy": [
+          239.594,
+          158.234,
+          327.359,
+          195.391
+        ],
+        "box_area_ratio": 0.02209378
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.476562,
+        "xyxy": [
+          0.0,
+          262.336,
+          17.617,
+          307.5
+        ],
+        "box_area_ratio": 0.00539068
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.029992,
+    "speed_ms": {
+      "preprocess": 2.0724,
+      "inference": 18.5358,
+      "postprocess": 1.5275
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_045.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          264.141,
+          234.896,
+          370.174,
+          263.197
+        ],
+        "box_area_ratio": 0.01597148
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028934,
+    "speed_ms": {
+      "preprocess": 2.06,
+      "inference": 18.4424,
+      "postprocess": 1.0976
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_046.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          211.925,
+          140.022,
+          357.533,
+          180.749
+        ],
+        "box_area_ratio": 0.03717856
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026294,
+    "speed_ms": {
+      "preprocess": 1.1372,
+      "inference": 17.116,
+      "postprocess": 1.1413
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_047.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762695,
+        "xyxy": [
+          188.431,
+          246.509,
+          307.814,
+          280.066
+        ],
+        "box_area_ratio": 0.02747833
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028777,
+    "speed_ms": {
+      "preprocess": 2.0725,
+      "inference": 18.6049,
+      "postprocess": 1.0794
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_048.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          127.328,
+          195.025,
+          248.313,
+          227.65
+        ],
+        "box_area_ratio": 0.0228062
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028344,
+    "speed_ms": {
+      "preprocess": 1.9498,
+      "inference": 18.2703,
+      "postprocess": 0.9973
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_049.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.794434,
+        "xyxy": [
+          234.271,
+          174.261,
+          349.244,
+          212.466
+        ],
+        "box_area_ratio": 0.02753781
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025935,
+    "speed_ms": {
+      "preprocess": 1.0353,
+      "inference": 17.006,
+      "postprocess": 1.0424
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_050.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.772461,
+        "xyxy": [
+          189.23,
+          192.562,
+          319.209,
+          224.409
+        ],
+        "box_area_ratio": 0.02074349
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.030045,
+    "speed_ms": {
+      "preprocess": 2.0574,
+      "inference": 18.5661,
+      "postprocess": 0.9673
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_051.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78418,
+        "xyxy": [
+          96.023,
+          227.444,
+          201.461,
+          257.192
+        ],
+        "box_area_ratio": 0.01897222
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025655,
+    "speed_ms": {
+      "preprocess": 1.0283,
+      "inference": 16.9993,
+      "postprocess": 0.9741
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_052.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.775879,
+        "xyxy": [
+          100.5,
+          124.683,
+          163.627,
+          148.552
+        ],
+        "box_area_ratio": 0.01257765
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025876,
+    "speed_ms": {
+      "preprocess": 1.0953,
+      "inference": 16.5106,
+      "postprocess": 1.0561
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_053.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.783203,
+        "xyxy": [
+          236.386,
+          182.152,
+          331.336,
+          206.549
+        ],
+        "box_area_ratio": 0.01988876
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.299487,
+    "speed_ms": {
+      "preprocess": 1.0488,
+      "inference": 1290.8703,
+      "postprocess": 1.1297
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_054.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770508,
+        "xyxy": [
+          77.492,
+          179.867,
+          158.966,
+          200.627
+        ],
+        "box_area_ratio": 0.01787129
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.040737,
+    "speed_ms": {
+      "preprocess": 1.0556,
+      "inference": 17.1722,
+      "postprocess": 1.0183
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_055.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          121.2,
+          150.3,
+          210.6,
+          177.3
+        ],
+        "box_area_ratio": 0.0219788
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.726562,
+        "xyxy": [
+          103.35,
+          11.297,
+          148.05,
+          29.363
+        ],
+        "box_area_ratio": 0.00735298
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.026034,
+    "speed_ms": {
+      "preprocess": 1.2245,
+      "inference": 16.4705,
+      "postprocess": 1.1438
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_056.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788086,
+        "xyxy": [
+          164.415,
+          165.252,
+          236.652,
+          182.823
+        ],
+        "box_area_ratio": 0.01161896
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.687012,
+        "xyxy": [
+          283.508,
+          74.538,
+          316.837,
+          82.208
+        ],
+        "box_area_ratio": 0.00234006
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.028595,
+    "speed_ms": {
+      "preprocess": 2.2244,
+      "inference": 18.618,
+      "postprocess": 1.0813
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_057.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.792969,
+        "xyxy": [
+          144.132,
+          221.057,
+          250.301,
+          248.303
+        ],
+        "box_area_ratio": 0.01787597
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025958,
+    "speed_ms": {
+      "preprocess": 1.0903,
+      "inference": 17.1708,
+      "postprocess": 0.9962
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_058.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.780762,
+        "xyxy": [
+          213.0,
+          165.75,
+          318.75,
+          194.25
+        ],
+        "box_area_ratio": 0.01793973
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026847,
+    "speed_ms": {
+      "preprocess": 1.0812,
+      "inference": 16.5151,
+      "postprocess": 1.0889
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_059.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.784668,
+        "xyxy": [
+          160.655,
+          154.153,
+          263.107,
+          183.334
+        ],
+        "box_area_ratio": 0.02422271
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028348,
+    "speed_ms": {
+      "preprocess": 1.095,
+      "inference": 16.6474,
+      "postprocess": 1.2082
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_060.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.783203,
+        "xyxy": [
+          254.299,
+          105.647,
+          344.044,
+          135.516
+        ],
+        "box_area_ratio": 0.02308596
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.032825,
+    "speed_ms": {
+      "preprocess": 2.5296,
+      "inference": 19.4585,
+      "postprocess": 1.1717
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_061.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          182.181,
+          89.159,
+          280.031,
+          118.772
+        ],
+        "box_area_ratio": 0.0263407
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.038895,
+    "speed_ms": {
+      "preprocess": 1.2109,
+      "inference": 27.6576,
+      "postprocess": 2.2545
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_062.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          228.023,
+          174.98,
+          316.645,
+          200.208
+        ],
+        "box_area_ratio": 0.01956666
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.035256,
+    "speed_ms": {
+      "preprocess": 1.2355,
+      "inference": 25.3089,
+      "postprocess": 2.0412
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_063.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          95.997,
+          161.606,
+          203.044,
+          195.447
+        ],
+        "box_area_ratio": 0.02461195
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.313965,
+        "xyxy": [
+          135.708,
+          18.841,
+          161.261,
+          27.517
+        ],
+        "box_area_ratio": 0.00150625
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.027037,
+    "speed_ms": {
+      "preprocess": 1.1894,
+      "inference": 16.7496,
+      "postprocess": 1.0944
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_064.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.805664,
+        "xyxy": [
+          153.898,
+          138.22,
+          271.754,
+          180.389
+        ],
+        "box_area_ratio": 0.03115777
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.625,
+        "xyxy": [
+          16.039,
+          32.167,
+          49.197,
+          42.664
+        ],
+        "box_area_ratio": 0.00218216
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.036669,
+    "speed_ms": {
+      "preprocess": 1.1817,
+      "inference": 26.8534,
+      "postprocess": 2.0903
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_065.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.806152,
+        "xyxy": [
+          121.1,
+          135.697,
+          235.172,
+          179.668
+        ],
+        "box_area_ratio": 0.03144606
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026633,
+    "speed_ms": {
+      "preprocess": 1.0785,
+      "inference": 16.5036,
+      "postprocess": 1.0476
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_066.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          133.0,
+          162.242,
+          252.641,
+          192.82
+        ],
+        "box_area_ratio": 0.03017972
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.032878,
+    "speed_ms": {
+      "preprocess": 1.7494,
+      "inference": 22.7078,
+      "postprocess": 1.9396
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_067.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796875,
+        "xyxy": [
+          149.265,
+          221.01,
+          269.578,
+          256.131
+        ],
+        "box_area_ratio": 0.03443378
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025731,
+    "speed_ms": {
+      "preprocess": 1.0768,
+      "inference": 17.107,
+      "postprocess": 1.1037
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_068.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.803711,
+        "xyxy": [
+          156.719,
+          173.652,
+          278.906,
+          212.168
+        ],
+        "box_area_ratio": 0.03355528
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.035244,
+    "speed_ms": {
+      "preprocess": 1.1907,
+      "inference": 24.3549,
+      "postprocess": 2.0284
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_069.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782227,
+        "xyxy": [
+          126.199,
+          145.737,
+          236.406,
+          180.225
+        ],
+        "box_area_ratio": 0.03732974
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027049,
+    "speed_ms": {
+      "preprocess": 1.6541,
+      "inference": 18.4474,
+      "postprocess": 0.9918
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_070.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.792969,
+        "xyxy": [
+          118.937,
+          129.052,
+          224.142,
+          157.992
+        ],
+        "box_area_ratio": 0.02806538
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.03025,
+    "speed_ms": {
+      "preprocess": 1.5505,
+      "inference": 16.7697,
+      "postprocess": 1.1394
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_071.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.776855,
+        "xyxy": [
+          108.401,
+          116.254,
+          209.931,
+          145.002
+        ],
+        "box_area_ratio": 0.02862784
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.549805,
+        "xyxy": [
+          10.097,
+          33.06,
+          38.985,
+          42.596
+        ],
+        "box_area_ratio": 0.00270192
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.019771,
+    "speed_ms": {
+      "preprocess": 1.1998,
+      "inference": 16.1925,
+      "postprocess": 1.1486
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_072.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          102.002,
+          136.861,
+          199.305,
+          162.323
+        ],
+        "box_area_ratio": 0.02272427
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025921,
+    "speed_ms": {
+      "preprocess": 1.0872,
+      "inference": 17.0179,
+      "postprocess": 1.1171
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_073.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.798828,
+        "xyxy": [
+          115.02,
+          162.797,
+          235.702,
+          198.541
+        ],
+        "box_area_ratio": 0.02868242
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025577,
+    "speed_ms": {
+      "preprocess": 1.1235,
+      "inference": 16.5077,
+      "postprocess": 1.2283
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_074.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790039,
+        "xyxy": [
+          156.475,
+          204.694,
+          266.752,
+          247.379
+        ],
+        "box_area_ratio": 0.02898307
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 1.058559,
+    "speed_ms": {
+      "preprocess": 0.9963,
+      "inference": 1049.1906,
+      "postprocess": 1.0458
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_075.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          112.894,
+          179.213,
+          203.85,
+          204.188
+        ],
+        "box_area_ratio": 0.01533063
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.038515,
+    "speed_ms": {
+      "preprocess": 1.2132,
+      "inference": 16.8561,
+      "postprocess": 1.0451
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_076.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.803223,
+        "xyxy": [
+          88.277,
+          144.768,
+          191.449,
+          181.459
+        ],
+        "box_area_ratio": 0.02325973
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.035635,
+    "speed_ms": {
+      "preprocess": 1.2236,
+      "inference": 23.7353,
+      "postprocess": 2.1038
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_077.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779785,
+        "xyxy": [
+          175.795,
+          225.155,
+          289.322,
+          260.086
+        ],
+        "box_area_ratio": 0.02365137
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027473,
+    "speed_ms": {
+      "preprocess": 1.066,
+      "inference": 17.2255,
+      "postprocess": 1.0326
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_078.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.795898,
+        "xyxy": [
+          115.629,
+          266.449,
+          263.162,
+          317.496
+        ],
+        "box_area_ratio": 0.0372901
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028384,
+    "speed_ms": {
+      "preprocess": 1.8531,
+      "inference": 18.218,
+      "postprocess": 0.9564
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_079.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          148.02,
+          184.906,
+          264.587,
+          215.025
+        ],
+        "box_area_ratio": 0.01965677
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.036069,
+    "speed_ms": {
+      "preprocess": 1.1725,
+      "inference": 25.78,
+      "postprocess": 1.9401
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_080.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          158.2,
+          198.1,
+          280.7,
+          228.2
+        ],
+        "box_area_ratio": 0.02078401
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.029371,
+    "speed_ms": {
+      "preprocess": 1.8748,
+      "inference": 18.7671,
+      "postprocess": 1.0627
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_081.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.789062,
+        "xyxy": [
+          174.819,
+          170.3,
+          298.991,
+          208.616
+        ],
+        "box_area_ratio": 0.02660556
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025954,
+    "speed_ms": {
+      "preprocess": 1.2167,
+      "inference": 16.759,
+      "postprocess": 1.056
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_082.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          180.342,
+          243.11,
+          302.545,
+          280.882
+        ],
+        "box_area_ratio": 0.02735411
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.722656,
+        "xyxy": [
+          397.716,
+          86.931,
+          445.116,
+          98.225
+        ],
+        "box_area_ratio": 0.00317262
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.025601,
+    "speed_ms": {
+      "preprocess": 1.1605,
+      "inference": 16.1217,
+      "postprocess": 1.0467
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_083.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.772461,
+        "xyxy": [
+          324.492,
+          199.723,
+          431.438,
+          230.344
+        ],
+        "box_area_ratio": 0.01517051
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026282,
+    "speed_ms": {
+      "preprocess": 0.9892,
+      "inference": 15.3379,
+      "postprocess": 1.0111
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_084.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.780762,
+        "xyxy": [
+          274.199,
+          236.719,
+          375.199,
+          266.703
+        ],
+        "box_area_ratio": 0.01620777
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025864,
+    "speed_ms": {
+      "preprocess": 1.0231,
+      "inference": 17.096,
+      "postprocess": 1.0311
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_085.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          306.559,
+          226.016,
+          427.375,
+          255.192
+        ],
+        "box_area_ratio": 0.01914712
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.025567,
+    "speed_ms": {
+      "preprocess": 1.0194,
+      "inference": 15.4562,
+      "postprocess": 1.0633
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_086.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.800293,
+        "xyxy": [
+          131.816,
+          139.453,
+          253.34,
+          175.977
+        ],
+        "box_area_ratio": 0.03126773
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028376,
+    "speed_ms": {
+      "preprocess": 1.2498,
+      "inference": 16.8419,
+      "postprocess": 0.9726
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_087.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.785156,
+        "xyxy": [
+          194.508,
+          236.668,
+          307.047,
+          266.566
+        ],
+        "box_area_ratio": 0.02385665
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.028795,
+    "speed_ms": {
+      "preprocess": 1.1804,
+      "inference": 18.9149,
+      "postprocess": 1.0666
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_088.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786621,
+        "xyxy": [
+          178.221,
+          282.253,
+          309.028,
+          318.697
+        ],
+        "box_area_ratio": 0.02424919
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.03043,
+    "speed_ms": {
+      "preprocess": 2.0815,
+      "inference": 18.9568,
+      "postprocess": 1.2135
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_089.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          232.957,
+          304.88,
+          395.801,
+          351.471
+        ],
+        "box_area_ratio": 0.0297139
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.026651,
+    "speed_ms": {
+      "preprocess": 1.1487,
+      "inference": 16.7393,
+      "postprocess": 1.068
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_090.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          165.089,
+          239.273,
+          312.305,
+          277.327
+        ],
+        "box_area_ratio": 0.02756952
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.02961,
+    "speed_ms": {
+      "preprocess": 1.791,
+      "inference": 19.374,
+      "postprocess": 0.9761
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_091.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.769043,
+        "xyxy": [
+          151.712,
+          201.806,
+          302.352,
+          246.175
+        ],
+        "box_area_ratio": 0.03533453
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.032634,
+    "speed_ms": {
+      "preprocess": 2.4002,
+      "inference": 19.2595,
+      "postprocess": 1.2813
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_092.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779785,
+        "xyxy": [
+          171.621,
+          252.5,
+          316.02,
+          289.586
+        ],
+        "box_area_ratio": 0.02866016
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027044,
+    "speed_ms": {
+      "preprocess": 1.1623,
+      "inference": 17.2508,
+      "postprocess": 1.1068
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_093.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78125,
+        "xyxy": [
+          127.238,
+          175.971,
+          254.067,
+          213.082
+        ],
+        "box_area_ratio": 0.02342025
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.02736,
+    "speed_ms": {
+      "preprocess": 1.2435,
+      "inference": 16.5189,
+      "postprocess": 1.061
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_094.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          167.722,
+          264.729,
+          301.919,
+          301.369
+        ],
+        "box_area_ratio": 0.02660935
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.031425,
+    "speed_ms": {
+      "preprocess": 1.8189,
+      "inference": 18.3791,
+      "postprocess": 1.0284
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_095.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78418,
+        "xyxy": [
+          196.322,
+          169.499,
+          318.833,
+          204.502
+        ],
+        "box_area_ratio": 0.02386307
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.027728,
+    "speed_ms": {
+      "preprocess": 1.2121,
+      "inference": 18.3618,
+      "postprocess": 0.9651
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_096.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782227,
+        "xyxy": [
+          63.949,
+          226.121,
+          163.844,
+          258.305
+        ],
+        "box_area_ratio": 0.01660022
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.726562,
+        "xyxy": [
+          479.828,
+          64.367,
+          535.0,
+          84.43
+        ],
+        "box_area_ratio": 0.00571532
+      }
+    ],
+    "detected_plate_count": 2,
+    "raw_detection_count": 2,
+    "raw_class_counts": {
+      "License_Plate": 2
+    },
+    "elapsed_seconds": 0.025843,
+    "speed_ms": {
+      "preprocess": 1.0433,
+      "inference": 15.4409,
+      "postprocess": 1.0663
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  },
+  {
+    "filename": "test_097.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.764648,
+        "xyxy": [
+          111.323,
+          256.406,
+          214.527,
+          282.047
+        ],
+        "box_area_ratio": 0.01234098
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.029102,
+    "speed_ms": {
+      "preprocess": 1.2381,
+      "inference": 19.1386,
+      "postprocess": 1.0933
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  }
+]

@@ -1,0 +1,3 @@
+﻿pipeline,model,good_output_rate,exact_match,mean_cer,mean_readable_plate_success,readable_plate_recall,plate_count_accuracy,mean_plate_count_error,ground_truth_plate_count,detected_plate_count,matched_readable_plate_count,readable_plate_count,mean_elapsed_seconds,median_elapsed_seconds,p95_elapsed_seconds,throughput_images_per_minute,mean_ocr_seconds_per_detected_crop,mean_ocr_confidence,ocr_failure_count,n_images,n_errors
+VLM,gemma3:4b [one stage],0.0,,,,,0.0,1.0,2,1,0,0,4.04,4.04,4.04,14.851,,,,1,0
+YOLO11x + OCR,MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model,0.0,,,,,0.0,1.0,2,1,0,0,0.231,0.231,0.231,259.354,0.023928,0.9053,0,1,0

@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "test_071.jpg",
+    "detection_index": 1,
+    "crop_path": "crops\\test_071__jpg__ce18bee9__plate_001.jpg",
+    "detection_xyxy": [
+      108.401,
+      116.254,
+      209.931,
+      145.002
+    ],
+    "padded_xyxy": [
+      100,
+      111,
+      219,
+      150
+    ],
+    "detection_confidence": 0.776855,
+    "crop_width": 119,
+    "crop_height": 39
+  },
+  {
+    "filename": "test_071.jpg",
+    "detection_index": 2,
+    "crop_path": "crops\\test_071__jpg__ce18bee9__plate_002.jpg",
+    "detection_xyxy": [
+      10.097,
+      33.06,
+      38.985,
+      42.596
+    ],
+    "padded_xyxy": [
+      7,
+      31,
+      42,
+      45
+    ],
+    "detection_confidence": 0.549805,
+    "crop_width": 35,
+    "crop_height": 14
+  }
+]

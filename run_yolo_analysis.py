@@ -21,8 +21,7 @@ from PIL import Image
 
 from src.utils import (
     count_plates,
-    ground_truth_from_filenames,
-    list_images,
+    dataset_images_and_ground_truth,
 )
 from src.yolo_evaluator import evaluate_yolo
 from src.yolo_models import (
@@ -108,11 +107,11 @@ def output_image_name(image_path: Path) -> str:
 
 
 def select_images(
-    images_dir: Path,
+    available_images: list[Path],
     max_images: int | None,
     random_seed: int,
 ) -> tuple[list[Path], str]:
-    all_images = list_images(images_dir)
+    all_images = sorted(available_images, key=lambda path: path.name)
     if (
         max_images is not None
         and max_images > 0
@@ -327,8 +326,19 @@ def main() -> int:
         else cfg["data"].get("max_images")
     )
     random_seed = int(cfg["data"].get("random_seed", 42))
+    available_images, configured_ground_truth = (
+        dataset_images_and_ground_truth(
+            images_dir,
+            delimiter=str(
+                cfg["data"].get("filename_delimiter", "_")
+            ),
+            ground_truth_manifest=cfg["data"].get(
+                "ground_truth_manifest"
+            ),
+        )
+    )
     images, selection_description = select_images(
-        images_dir, max_images, random_seed
+        available_images, max_images, random_seed
     )
     if not images:
         print(f"No images found in {images_dir}.", file=sys.stderr)
@@ -358,10 +368,9 @@ def main() -> int:
     results_dir.mkdir(parents=True, exist_ok=True)
     models_csv_path = Path(cfg["models_csv"])
     shutil.copy2(models_csv_path, results_dir / "model_selection.csv")
-    ground_truth = ground_truth_from_filenames(
-        {image.name for image in images},
-        cfg["data"].get("filename_delimiter", "_"),
-    )
+    ground_truth = {
+        image.name: configured_ground_truth[image.name] for image in images
+    }
     save_annotated = (
         bool(cfg["output"].get("save_annotated_images", True))
         and not args.skip_annotated_images
@@ -442,9 +451,20 @@ def main() -> int:
     save_json(manifest, results_dir / "run_manifest.json")
 
     summaries: list[dict[str, Any]] = []
+    weights_cache_dir_value = cfg["output"].get("weights_cache_dir")
+    weights_cache_dir = (
+        Path(weights_cache_dir_value)
+        if weights_cache_dir_value
+        else results_dir
+    )
     for model_index, model_metadata in enumerate(models, start=1):
         model_dir = results_dir / model_metadata["slug"]
-        weights_path = model_dir / "weights" / model_metadata["filename"]
+        weights_path = (
+            weights_cache_dir
+            / model_metadata["slug"]
+            / "weights"
+            / model_metadata["filename"]
+        )
         raw_results_path = model_dir / "raw_results.json"
         annotated_dir = model_dir / "annotated_images"
         model_dir.mkdir(parents=True, exist_ok=True)

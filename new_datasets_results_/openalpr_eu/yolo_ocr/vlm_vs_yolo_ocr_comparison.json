@@ -1,0 +1,26 @@
+[
+  {
+    "pipeline": "YOLO11x + OCR",
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "good_output_rate": 0.8519,
+    "exact_match": 0.9259,
+    "mean_cer": 0.0119,
+    "mean_readable_plate_success": 0.9259,
+    "readable_plate_recall": 0.9259,
+    "plate_count_accuracy": 0.9074,
+    "mean_plate_count_error": 0.1019,
+    "ground_truth_plate_count": 108,
+    "detected_plate_count": 119,
+    "matched_readable_plate_count": 100,
+    "readable_plate_count": 108,
+    "mean_elapsed_seconds": 0.151,
+    "median_elapsed_seconds": 0.047,
+    "p95_elapsed_seconds": 1.309,
+    "throughput_images_per_minute": 397.024,
+    "mean_ocr_seconds_per_detected_crop": 0.017214,
+    "mean_ocr_confidence": 0.9782,
+    "ocr_failure_count": 0,
+    "n_images": 108,
+    "n_errors": 0
+  }
+]

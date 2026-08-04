@@ -1,0 +1,2 @@
+﻿model,filename,detection_index,class_id,class_name,confidence,x1,y1,x2,y2,width,height,box_area_ratio
+MorseTechLab YOLO11x License Plate,01651.jpg,1,0,License_Plate,0.688477,2354.438,4002.0,2876.438,4306.5,522.0,304.5,0.00492188

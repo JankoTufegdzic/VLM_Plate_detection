@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-07-31T16:25:04.172702+00:00",
+  "dataset": "uc3m_lp",
+  "source": {
+    "name": "UC3M-LP",
+    "split": "test",
+    "annotation_format": "JSON plate polygons, metadata-prefixed masked lp_id, and visible-character boxes",
+    "url": "https://github.com/ramajoballester/UC3M-LP",
+    "dataset_doi": "https://doi.org/10.21950/OS5W4Z",
+    "paper_doi": "https://doi.org/10.1016/j.robot.2023.104608"
+  },
+  "images_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\other_datasets\\UC3M-LP\\UC3M-LP\\test",
+  "selection": "random sample of 1 images (seed 42)",
+  "random_seed": 42,
+  "complete_split_image_count": 395,
+  "image_count": 1,
+  "plate_count": 2,
+  "fully_readable_plate_count": 0,
+  "masked_plate_count": 2,
+  "adapter_notes": [
+    "The two letters before '-' in lp_id encode plate type and lighting conditions and are not registration characters.",
+    "Asterisks are GDPR-masked character positions. Masked plates are count/localization ground truth but are not treated as fully readable strings.",
+    "The JSON imagePath stem differs from the paired archive filename in 395 record(s); the official split and same-stem JPG/JSON pairing are used, matching the dataset's conversion script."
+  ],
+  "records": [
+    {
+      "filename": "01651.jpg",
+      "annotation_file": "01651.json",
+      "declared_image_path": "01691.jpg",
+      "ground_truth": "_",
+      "plates": [
+        {
+          "text": null,
+          "text_pattern": "266*J*Y",
+          "known_text": "266JY",
+          "is_fully_readable": false,
+          "metadata_code": "AD",
+          "polygon": [
+            [
+              2405,
+              4164
+            ],
+            [
+              2853,
+              4026
+            ],
+            [
+              2852,
+              4122
+            ],
+            [
+              2401,
+              4254
+            ]
+          ],
+          "bbox_xyxy": [
+            2401.0,
+            4026.0,
+            2853.0,
+            4254.0
+          ]
+        },
+        {
+          "text": null,
+          "text_pattern": "94*4*DZ",
+          "known_text": "944DZ",
+          "is_fully_readable": false,
+          "metadata_code": "AD",
+          "polygon": [
+            [
+              3620,
+              486
+            ],
+            [
+              3834,
+              352
+            ],
+            [
+              3824,
+              431
+            ],
+            [
+              3728,
+              498
+            ],
+            [
+              3614,
+              559
+            ]
+          ],
+          "bbox_xyxy": [
+            3614.0,
+            352.0,
+            3834.0,
+            559.0
+          ]
+        }
+      ]
+    }
+  ]
+}

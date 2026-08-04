@@ -43,6 +43,71 @@ def load_ground_truth(gt_path: str | Path) -> dict[str, str]:
     return {entry["filename"]: entry["text"] for entry in data["plates"]}
 
 
+def load_ground_truth_manifest(
+    manifest_path: str | Path,
+) -> dict[str, str]:
+    """Load a native-dataset validation manifest as filename ground truth."""
+    path = Path(manifest_path)
+    with path.open("r", encoding="utf-8") as handle:
+        data = json.load(handle)
+    records = data.get("records") if isinstance(data, dict) else None
+    if not isinstance(records, list) or not records:
+        raise ValueError(
+            f"{path} must contain a non-empty 'records' list."
+        )
+
+    ground_truth: dict[str, str] = {}
+    for index, record in enumerate(records):
+        if not isinstance(record, dict):
+            raise ValueError(f"{path}: record {index} is not an object.")
+        filename = record.get("filename")
+        reference = record.get("ground_truth")
+        if not isinstance(filename, str) or not filename:
+            raise ValueError(
+                f"{path}: record {index} has no valid filename."
+            )
+        if not isinstance(reference, str):
+            raise ValueError(
+                f"{path}: record {index} has no ground_truth string."
+            )
+        if filename in ground_truth:
+            raise ValueError(f"{path}: duplicate filename {filename!r}.")
+        ground_truth[filename] = reference
+    return ground_truth
+
+
+def dataset_images_and_ground_truth(
+    images_dir: str | Path,
+    *,
+    delimiter: str = "_",
+    ground_truth_manifest: str | Path | None = None,
+) -> tuple[list[Path], dict[str, str]]:
+    """
+    Resolve images and labels from filenames or an external-data manifest.
+
+    A manifest also acts as an explicit evaluation subset: unrelated images
+    in the same native dataset directory are not included.
+    """
+    all_images = list_images(images_dir)
+    if ground_truth_manifest is None:
+        return all_images, ground_truth_from_filenames(
+            {image.name for image in all_images},
+            delimiter,
+        )
+
+    ground_truth = load_ground_truth_manifest(ground_truth_manifest)
+    images_by_name = {image.name: image for image in all_images}
+    missing_images = sorted(set(ground_truth) - set(images_by_name))
+    if missing_images:
+        preview = ", ".join(missing_images[:5])
+        raise ValueError(
+            f"Ground-truth manifest refers to {len(missing_images)} missing "
+            f"image(s) in {images_dir}: {preview}"
+        )
+    images = [images_by_name[filename] for filename in sorted(ground_truth)]
+    return images, ground_truth
+
+
 def list_images(images_dir: str | Path) -> list[Path]:
     """Return all JPEG/PNG images inside *images_dir*, sorted by name."""
     images_dir = Path(images_dir)
@@ -92,6 +157,14 @@ def load_results(results_path: str | Path) -> list[dict]:
     """Load previously saved results JSON."""
     with open(results_path, "r", encoding="utf-8") as fh:
         return json.load(fh)
+
+
+def format_approach_name(model: str, method: str | None = None) -> str:
+    """Return a stable report label for one model/inference-method pair."""
+    if not method:
+        return model
+    readable_method = method.replace("_", " ")
+    return f"{model} [{readable_method}]"
 
 
 def normalize_plate(text: str) -> str:
@@ -192,6 +265,31 @@ def parse_structured_model_output(
         encoded = "_".join(plate or "" for plate in plates)
 
     return plates, encoded
+
+
+def parse_plate_count_output(text: str) -> int:
+    """Parse ``{"plate_count": 2}`` and return a non-negative integer."""
+    if not text or not text.strip():
+        raise ValueError("Model returned an empty plate-count response.")
+
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError as exc:
+        raise ValueError(
+            f"Model returned invalid plate-count JSON: {exc}"
+        ) from exc
+
+    if not isinstance(data, dict) or set(data) != {"plate_count"}:
+        raise ValueError(
+            'Plate-count output must contain only the "plate_count" field.'
+        )
+
+    plate_count = data["plate_count"]
+    if isinstance(plate_count, bool) or not isinstance(plate_count, int):
+        raise ValueError('"plate_count" must be an integer.')
+    if plate_count < 0:
+        raise ValueError('"plate_count" must be non-negative.')
+    return plate_count
 
 
 def parse_plate_sequence(text: str) -> tuple[list[str], int]:

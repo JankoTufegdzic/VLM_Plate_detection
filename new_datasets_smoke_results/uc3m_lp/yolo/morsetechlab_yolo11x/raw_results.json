@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "01651.jpg",
+    "model": "MorseTechLab YOLO11x License Plate",
+    "model_slug": "morsetechlab_yolo11x",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.688477,
+        "xyxy": [
+          2354.438,
+          4002.0,
+          2876.438,
+          4306.5
+        ],
+        "box_area_ratio": 0.00492188
+      }
+    ],
+    "detected_plate_count": 1,
+    "raw_detection_count": 1,
+    "raw_class_counts": {
+      "License_Plate": 1
+    },
+    "elapsed_seconds": 0.207416,
+    "speed_ms": {
+      "preprocess": 2.9954,
+      "inference": 15.8114,
+      "postprocess": 4.1008
+    },
+    "annotated_image": null,
+    "error": null,
+    "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+    "inference_config": {
+      "confidence_threshold": 0.25,
+      "iou_threshold": 0.45,
+      "image_size": 640,
+      "max_detections": 1000,
+      "device": "auto",
+      "half_precision": true,
+      "warmup": true
+    }
+  }
+]

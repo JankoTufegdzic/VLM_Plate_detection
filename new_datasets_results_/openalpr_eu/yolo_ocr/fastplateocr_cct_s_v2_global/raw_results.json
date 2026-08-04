@@ -1,0 +1,4564 @@
+[
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu1.jpg",
+    "raw_output": "{\"plates\": [\"M5XSX\"]}",
+    "plates": [
+      "M5XSX"
+    ],
+    "predicted": "M5XSX",
+    "elapsed_seconds": 0.058582,
+    "detector_elapsed_seconds": 0.038116,
+    "ocr_elapsed_seconds": 0.020466,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790527,
+        "xyxy": [
+          389.062,
+          335.938,
+          603.906,
+          394.531
+        ],
+        "box_area_ratio": 0.01678467
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "M5XSX",
+        "confidence": 0.9999603450298309,
+        "raw_text": "M5XSX",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu1__jpg__76df3014__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu10.jpg",
+    "raw_output": "{\"plates\": [\"WA56660\"]}",
+    "plates": [
+      "WA56660"
+    ],
+    "predicted": "WA56660",
+    "elapsed_seconds": 1.339344,
+    "detector_elapsed_seconds": 1.321611,
+    "ocr_elapsed_seconds": 0.017733,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.75,
+        "xyxy": [
+          235.312,
+          311.25,
+          314.688,
+          336.25
+        ],
+        "box_area_ratio": 0.00386969
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "WA56660",
+        "confidence": 0.999862402677536,
+        "raw_text": "WA56660",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu10__jpg__08b2c34a__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu11.jpg",
+    "raw_output": "{\"plates\": [\"BS47040\"]}",
+    "plates": [
+      "BS47040"
+    ],
+    "predicted": "BS47040",
+    "elapsed_seconds": 1.103557,
+    "detector_elapsed_seconds": 1.085265,
+    "ocr_elapsed_seconds": 0.018292,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788574,
+        "xyxy": [
+          89.648,
+          195.234,
+          211.992,
+          242.578
+        ],
+        "box_area_ratio": 0.02494493
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BS47040",
+        "confidence": 0.9999574422836304,
+        "raw_text": "BS47040",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu11__jpg__824eb5a9__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu2.jpg",
+    "raw_output": "{\"plates\": [\"GWAGEN\"]}",
+    "plates": [
+      "GWAGEN"
+    ],
+    "predicted": "GWAGEN",
+    "elapsed_seconds": 0.046065,
+    "detector_elapsed_seconds": 0.029008,
+    "ocr_elapsed_seconds": 0.017057,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.766113,
+        "xyxy": [
+          136.846,
+          257.168,
+          285.117,
+          288.809
+        ],
+        "box_area_ratio": 0.03237683
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "GWAGEN",
+        "confidence": 0.998136168718338,
+        "raw_text": "GWAGEN",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu2__jpg__82a613bd__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu3.jpg",
+    "raw_output": "{\"plates\": [\"FWE50\"]}",
+    "plates": [
+      "FWE50"
+    ],
+    "predicted": "FWE50",
+    "elapsed_seconds": 0.044586,
+    "detector_elapsed_seconds": 0.027827,
+    "ocr_elapsed_seconds": 0.016759,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          342.0,
+          178.594,
+          439.5,
+          220.5
+        ],
+        "box_area_ratio": 0.02364502
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "FWE50",
+        "confidence": 0.9999625325202942,
+        "raw_text": "FWE50",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu3__jpg__923381be__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu4.jpg",
+    "raw_output": "{\"plates\": [\"BIMMIAN\"]}",
+    "plates": [
+      "BIMMIAN"
+    ],
+    "predicted": "BIMMIAN",
+    "elapsed_seconds": 0.062373,
+    "detector_elapsed_seconds": 0.042768,
+    "ocr_elapsed_seconds": 0.019605,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.737793,
+        "xyxy": [
+          102.206,
+          209.412,
+          608.794,
+          360.499
+        ],
+        "box_area_ratio": 0.23922187
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BIMMIAN",
+        "confidence": 0.9992008626461029,
+        "raw_text": "BIMMIAN",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu4__jpg__05c5a582__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu5.jpg",
+    "raw_output": "{\"plates\": [\"OY09FEU\"]}",
+    "plates": [
+      "OY09FEU"
+    ],
+    "predicted": "OY09FEU",
+    "elapsed_seconds": 0.053415,
+    "detector_elapsed_seconds": 0.036502,
+    "ocr_elapsed_seconds": 0.016913,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791016,
+        "xyxy": [
+          221.016,
+          463.359,
+          421.641,
+          528.75
+        ],
+        "box_area_ratio": 0.01425358
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "OY09FEU",
+        "confidence": 0.9998734295368195,
+        "raw_text": "OY09FEU",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu5__jpg__7f5720f2__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu6.jpg",
+    "raw_output": "{\"plates\": [\"WOBVWMK4\"]}",
+    "plates": [
+      "WOBVWMK4"
+    ],
+    "predicted": "WOBVWMK4",
+    "elapsed_seconds": 1.314264,
+    "detector_elapsed_seconds": 1.295628,
+    "ocr_elapsed_seconds": 0.018636,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.741699,
+        "xyxy": [
+          290.039,
+          217.266,
+          389.883,
+          247.5
+        ],
+        "box_area_ratio": 0.0198469
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "WOBVWMK4",
+        "confidence": 0.9995249509811401,
+        "raw_text": "WOBVWMK4",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu6__jpg__5aca3464__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu7.jpg",
+    "raw_output": "{\"plates\": [\"VW4X4WP\"]}",
+    "plates": [
+      "VW4X4WP"
+    ],
+    "predicted": "VW4X4WP",
+    "elapsed_seconds": 0.083881,
+    "detector_elapsed_seconds": 0.063734,
+    "ocr_elapsed_seconds": 0.020147,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.787109,
+        "xyxy": [
+          835.2,
+          942.4,
+          1212.8,
+          1048.0
+        ],
+        "box_area_ratio": 0.01267578
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "VW4X4WP",
+        "confidence": 0.9993618726730347,
+        "raw_text": "VW4X4WP",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu7__jpg__54150c8b__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu8.jpg",
+    "raw_output": "{\"plates\": [\"WSQ3021\"]}",
+    "plates": [
+      "WSQ3021"
+    ],
+    "predicted": "WSQ3021",
+    "elapsed_seconds": 0.064047,
+    "detector_elapsed_seconds": 0.045803,
+    "ocr_elapsed_seconds": 0.018244,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.666992,
+        "xyxy": [
+          306.9,
+          530.681,
+          649.765,
+          628.186
+        ],
+        "box_area_ratio": 0.04277397
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "WSQ3021",
+        "confidence": 0.9999605774879455,
+        "raw_text": "WSQ3021",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu8__jpg__70fe9618__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "eu9.jpg",
+    "raw_output": "{\"plates\": [\"W053011\"]}",
+    "plates": [
+      "W053011"
+    ],
+    "predicted": "W053011",
+    "elapsed_seconds": 0.061203,
+    "detector_elapsed_seconds": 0.042538,
+    "ocr_elapsed_seconds": 0.018665,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.808594,
+        "xyxy": [
+          389.062,
+          192.422,
+          522.656,
+          250.547
+        ],
+        "box_area_ratio": 0.03045152
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "W053011",
+        "confidence": 0.999888026714325,
+        "raw_text": "W053011",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\eu9__jpg__0c3425ab__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_001.jpg",
+    "raw_output": "{\"plates\": [\"PP587AO\"]}",
+    "plates": [
+      "PP587AO"
+    ],
+    "predicted": "PP587AO",
+    "elapsed_seconds": 1.361498,
+    "detector_elapsed_seconds": 1.345388,
+    "ocr_elapsed_seconds": 0.01611,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.776855,
+        "xyxy": [
+          186.328,
+          207.773,
+          295.312,
+          238.008
+        ],
+        "box_area_ratio": 0.01877535
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "PP587AO",
+        "confidence": 0.9995851278305053,
+        "raw_text": "PP587AO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_001__jpg__a6bd4a20__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_002.jpg",
+    "raw_output": "{\"plates\": [\"RK755AJ\"]}",
+    "plates": [
+      "RK755AJ"
+    ],
+    "predicted": "RK755AJ",
+    "elapsed_seconds": 0.124121,
+    "detector_elapsed_seconds": 0.107222,
+    "ocr_elapsed_seconds": 0.016899,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.797363,
+        "xyxy": [
+          208.462,
+          197.325,
+          340.65,
+          233.775
+        ],
+        "box_area_ratio": 0.0193634
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK755AJ",
+        "confidence": 0.9997657597064972,
+        "raw_text": "RK755AJ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_002__jpg__2d40e677__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_003.jpg",
+    "raw_output": "{\"plates\": [\"SI819AK\"]}",
+    "plates": [
+      "SI819AK"
+    ],
+    "predicted": "SI819AK",
+    "elapsed_seconds": 0.110251,
+    "detector_elapsed_seconds": 0.09208,
+    "ocr_elapsed_seconds": 0.018171,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          174.32,
+          158.379,
+          354.023,
+          200.613
+        ],
+        "box_area_ratio": 0.03607076
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "SI819AK",
+        "confidence": 0.9998874604701996,
+        "raw_text": "SI819AK",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_003__jpg__81f68b5c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_004.jpg",
+    "raw_output": "{\"plates\": [\"RK115AN\"]}",
+    "plates": [
+      "RK115AN"
+    ],
+    "predicted": "RK115AN",
+    "elapsed_seconds": 0.058469,
+    "detector_elapsed_seconds": 0.040942,
+    "ocr_elapsed_seconds": 0.017527,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796387,
+        "xyxy": [
+          228.6,
+          177.188,
+          373.95,
+          224.887
+        ],
+        "box_area_ratio": 0.02786295
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK115AN",
+        "confidence": 0.9998879849910736,
+        "raw_text": "RK115AN",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_004__jpg__192405bd__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_005.jpg",
+    "raw_output": "{\"plates\": [\"TS260AK\"]}",
+    "plates": [
+      "TS260AK"
+    ],
+    "predicted": "TS260AK",
+    "elapsed_seconds": 0.046561,
+    "detector_elapsed_seconds": 0.028825,
+    "ocr_elapsed_seconds": 0.017736,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.775391,
+        "xyxy": [
+          219.712,
+          247.95,
+          358.2,
+          286.65
+        ],
+        "box_area_ratio": 0.02153849
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "TS260AK",
+        "confidence": 0.9999318480491638,
+        "raw_text": "TS260AK",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_005__jpg__1e35698c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_006.jpg",
+    "raw_output": "{\"plates\": [\"RK099AN\"]}",
+    "plates": [
+      "RK099AN"
+    ],
+    "predicted": "RK099AN",
+    "elapsed_seconds": 0.043846,
+    "detector_elapsed_seconds": 0.027562,
+    "ocr_elapsed_seconds": 0.016284,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.809082,
+        "xyxy": [
+          200.587,
+          265.5,
+          360.0,
+          314.1
+        ],
+        "box_area_ratio": 0.03113526
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK099AN",
+        "confidence": 0.9998578906059266,
+        "raw_text": "RK099AN",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_006__jpg__9e22cd16__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_007.jpg",
+    "raw_output": "{\"plates\": [\"RK828AG\"]}",
+    "plates": [
+      "RK828AG"
+    ],
+    "predicted": "RK828AG",
+    "elapsed_seconds": 0.046057,
+    "detector_elapsed_seconds": 0.028319,
+    "ocr_elapsed_seconds": 0.017738,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796387,
+        "xyxy": [
+          156.102,
+          177.219,
+          308.891,
+          217.383
+        ],
+        "box_area_ratio": 0.0291651
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK828AG",
+        "confidence": 0.9996706902980804,
+        "raw_text": "RK828AG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_007__jpg__859d0bf4__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_008.jpg",
+    "raw_output": "{\"plates\": [\"LM298AI\"]}",
+    "plates": [
+      "LM298AI"
+    ],
+    "predicted": "LM298AI",
+    "elapsed_seconds": 0.047372,
+    "detector_elapsed_seconds": 0.028437,
+    "ocr_elapsed_seconds": 0.018935,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          159.525,
+          280.35,
+          292.725,
+          314.1
+        ],
+        "box_area_ratio": 0.01806641
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "LM298AI",
+        "confidence": 0.9998077869415283,
+        "raw_text": "LM298AI",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_008__jpg__cbeeb9ba__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_009.jpg",
+    "raw_output": "{\"plates\": [\"1T43213\"]}",
+    "plates": [
+      "1T43213"
+    ],
+    "predicted": "1T43213",
+    "elapsed_seconds": 0.051594,
+    "detector_elapsed_seconds": 0.035029,
+    "ocr_elapsed_seconds": 0.016565,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          212.4,
+          212.175,
+          316.35,
+          240.975
+        ],
+        "box_area_ratio": 0.01203125
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1T43213",
+        "confidence": 0.9998187959194184,
+        "raw_text": "1T43213",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_009__jpg__f360dc85__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_010.jpg",
+    "raw_output": "{\"plates\": [\"RK248AH\"]}",
+    "plates": [
+      "RK248AH"
+    ],
+    "predicted": "RK248AH",
+    "elapsed_seconds": 0.046346,
+    "detector_elapsed_seconds": 0.027141,
+    "ocr_elapsed_seconds": 0.019205,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791016,
+        "xyxy": [
+          105.962,
+          174.892,
+          253.283,
+          213.817
+        ],
+        "box_area_ratio": 0.06399049
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK248AH",
+        "confidence": 0.999690568447113,
+        "raw_text": "RK248AH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_010__jpg__dba9382b__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_011.jpg",
+    "raw_output": "{\"plates\": [\"RK346AL\"]}",
+    "plates": [
+      "RK346AL"
+    ],
+    "predicted": "RK346AL",
+    "elapsed_seconds": 0.047416,
+    "detector_elapsed_seconds": 0.030415,
+    "ocr_elapsed_seconds": 0.017001,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          228.15,
+          204.975,
+          349.65,
+          234.675
+        ],
+        "box_area_ratio": 0.01450195
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK346AL",
+        "confidence": 0.9997347831726074,
+        "raw_text": "RK346AL",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_011__jpg__ad9fef99__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_012.jpg",
+    "raw_output": "{\"plates\": [\"RK291AT\"]}",
+    "plates": [
+      "RK291AT"
+    ],
+    "predicted": "RK291AT",
+    "elapsed_seconds": 0.042476,
+    "detector_elapsed_seconds": 0.025987,
+    "ocr_elapsed_seconds": 0.016489,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.753418,
+        "xyxy": [
+          244.8,
+          253.8,
+          376.2,
+          288.9
+        ],
+        "box_area_ratio": 0.01853516
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK291AT",
+        "confidence": 0.9999409973621368,
+        "raw_text": "RK291AT",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_012__jpg__5bb66198__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_013.jpg",
+    "raw_output": "{\"plates\": [\"RK857AI\", \"LGUH001\"]}",
+    "plates": [
+      "RK857AI",
+      "LGUH001"
+    ],
+    "predicted": "RK857AI_LGUH001",
+    "elapsed_seconds": 0.058726,
+    "detector_elapsed_seconds": 0.026401,
+    "ocr_elapsed_seconds": 0.032325,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          129.366,
+          146.405,
+          245.971,
+          176.695
+        ],
+        "box_area_ratio": 0.03464273
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.547852,
+        "xyxy": [
+          259.434,
+          151.453,
+          289.444,
+          172.208
+        ],
+        "box_area_ratio": 0.00610903
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK857AI",
+        "confidence": 0.9998082399368287,
+        "raw_text": "RK857AI",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_013__jpg__cb33973a__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "LGUH001",
+        "confidence": 0.5840699449181557,
+        "raw_text": "LGUH001",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_013__jpg__cb33973a__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_014.jpg",
+    "raw_output": "{\"plates\": [\"RK576AH\"]}",
+    "plates": [
+      "RK576AH"
+    ],
+    "predicted": "RK576AH",
+    "elapsed_seconds": 0.043735,
+    "detector_elapsed_seconds": 0.026074,
+    "ocr_elapsed_seconds": 0.017661,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          215.634,
+          139.176,
+          326.975,
+          167.363
+        ],
+        "box_area_ratio": 0.02458936
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK576AH",
+        "confidence": 0.9997352123260498,
+        "raw_text": "RK576AH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_014__jpg__f399e9d2__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_015.jpg",
+    "raw_output": "{\"plates\": [\"RK019AF\"]}",
+    "plates": [
+      "RK019AF"
+    ],
+    "predicted": "RK019AF",
+    "elapsed_seconds": 1.120022,
+    "detector_elapsed_seconds": 1.10252,
+    "ocr_elapsed_seconds": 0.017502,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.79834,
+        "xyxy": [
+          223.344,
+          207.047,
+          346.281,
+          234.938
+        ],
+        "box_area_ratio": 0.01861053
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK019AF",
+        "confidence": 0.9998562276363373,
+        "raw_text": "RK019AF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_015__jpg__6ca1863a__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_016.jpg",
+    "raw_output": "{\"plates\": [\"BB751BH\"]}",
+    "plates": [
+      "BB751BH"
+    ],
+    "predicted": "BB751BH",
+    "elapsed_seconds": 0.046153,
+    "detector_elapsed_seconds": 0.027865,
+    "ocr_elapsed_seconds": 0.018288,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.787109,
+        "xyxy": [
+          127.025,
+          167.521,
+          254.433,
+          207.634
+        ],
+        "box_area_ratio": 0.02935784
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BB751BH",
+        "confidence": 0.9998935163021088,
+        "raw_text": "BB751BH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_016__jpg__ab5a9c10__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_017.jpg",
+    "raw_output": "{\"plates\": [\"RK867AD\"]}",
+    "plates": [
+      "RK867AD"
+    ],
+    "predicted": "RK867AD",
+    "elapsed_seconds": 0.047754,
+    "detector_elapsed_seconds": 0.028309,
+    "ocr_elapsed_seconds": 0.019445,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790527,
+        "xyxy": [
+          134.146,
+          235.463,
+          249.37,
+          265.219
+        ],
+        "box_area_ratio": 0.02393574
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK867AD",
+        "confidence": 0.9995781898498535,
+        "raw_text": "RK867AD",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_017__jpg__fe2a7f99__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_018.jpg",
+    "raw_output": "{\"plates\": [\"RK884AL\"]}",
+    "plates": [
+      "RK884AL"
+    ],
+    "predicted": "RK884AL",
+    "elapsed_seconds": 0.042989,
+    "detector_elapsed_seconds": 0.025529,
+    "ocr_elapsed_seconds": 0.01746,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          129.7,
+          162.745,
+          209.608,
+          183.375
+        ],
+        "box_area_ratio": 0.02030799
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK884AL",
+        "confidence": 0.9997229456901551,
+        "raw_text": "RK884AL",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_018__jpg__ff6d3516__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_019.jpg",
+    "raw_output": "{\"plates\": [\"RK865AC\"]}",
+    "plates": [
+      "RK865AC"
+    ],
+    "predicted": "RK865AC",
+    "elapsed_seconds": 0.053844,
+    "detector_elapsed_seconds": 0.034166,
+    "ocr_elapsed_seconds": 0.019678,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          213.446,
+          222.508,
+          341.951,
+          255.262
+        ],
+        "box_area_ratio": 0.01759243
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK865AC",
+        "confidence": 0.9995657444000244,
+        "raw_text": "RK865AC",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_019__jpg__899cbe2a__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_020.jpg",
+    "raw_output": "{\"plates\": [\"RK906AJ\"]}",
+    "plates": [
+      "RK906AJ"
+    ],
+    "predicted": "RK906AJ",
+    "elapsed_seconds": 0.047873,
+    "detector_elapsed_seconds": 0.029726,
+    "ocr_elapsed_seconds": 0.018147,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          174.255,
+          215.536,
+          309.321,
+          255.104
+        ],
+        "box_area_ratio": 0.02683165
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK906AJ",
+        "confidence": 0.9999342739582062,
+        "raw_text": "RK906AJ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_020__jpg__0dd48947__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_021.jpg",
+    "raw_output": "{\"plates\": [\"RK855AP\"]}",
+    "plates": [
+      "RK855AP"
+    ],
+    "predicted": "RK855AP",
+    "elapsed_seconds": 1.308818,
+    "detector_elapsed_seconds": 1.291496,
+    "ocr_elapsed_seconds": 0.017322,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          153.153,
+          230.393,
+          289.141,
+          269.323
+        ],
+        "box_area_ratio": 0.02736888
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK855AP",
+        "confidence": 0.9998286187648773,
+        "raw_text": "RK855AP",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_021__jpg__cce74b30__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_022.jpg",
+    "raw_output": "{\"plates\": [\"RK875AE\"]}",
+    "plates": [
+      "RK875AE"
+    ],
+    "predicted": "RK875AE",
+    "elapsed_seconds": 0.045755,
+    "detector_elapsed_seconds": 0.028993,
+    "ocr_elapsed_seconds": 0.016762,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.798828,
+        "xyxy": [
+          181.221,
+          256.958,
+          312.734,
+          298.447
+        ],
+        "box_area_ratio": 0.02637017
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK875AE",
+        "confidence": 0.9998490869998932,
+        "raw_text": "RK875AE",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_022__jpg__f3ba7ffb__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_023.jpg",
+    "raw_output": "{\"plates\": [\"RK612AL\"]}",
+    "plates": [
+      "RK612AL"
+    ],
+    "predicted": "RK612AL",
+    "elapsed_seconds": 0.050102,
+    "detector_elapsed_seconds": 0.03119,
+    "ocr_elapsed_seconds": 0.018912,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.791992,
+        "xyxy": [
+          170.733,
+          286.219,
+          284.555,
+          320.166
+        ],
+        "box_area_ratio": 0.02307934
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK612AL",
+        "confidence": 0.9998235464096069,
+        "raw_text": "RK612AL",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_023__jpg__86f1e42c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_024.jpg",
+    "raw_output": "{\"plates\": [\"RK026AJ\"]}",
+    "plates": [
+      "RK026AJ"
+    ],
+    "predicted": "RK026AJ",
+    "elapsed_seconds": 0.046558,
+    "detector_elapsed_seconds": 0.030415,
+    "ocr_elapsed_seconds": 0.016143,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          130.482,
+          234.914,
+          243.75,
+          262.336
+        ],
+        "box_area_ratio": 0.02301771
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK026AJ",
+        "confidence": 0.9999080538749695,
+        "raw_text": "RK026AJ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_024__jpg__0693a481__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_025.jpg",
+    "raw_output": "{\"plates\": [\"RK896AO\"]}",
+    "plates": [
+      "RK896AO"
+    ],
+    "predicted": "RK896AO",
+    "elapsed_seconds": 0.045551,
+    "detector_elapsed_seconds": 0.0285,
+    "ocr_elapsed_seconds": 0.017051,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.777344,
+        "xyxy": [
+          153.143,
+          205.465,
+          285.6,
+          242.664
+        ],
+        "box_area_ratio": 0.02775083
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK896AO",
+        "confidence": 0.9998822808265686,
+        "raw_text": "RK896AO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_025__jpg__c320e94e__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_026.jpg",
+    "raw_output": "{\"plates\": [\"RK492AU\"]}",
+    "plates": [
+      "RK492AU"
+    ],
+    "predicted": "RK492AU",
+    "elapsed_seconds": 0.047107,
+    "detector_elapsed_seconds": 0.027991,
+    "ocr_elapsed_seconds": 0.019116,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.756836,
+        "xyxy": [
+          70.17,
+          253.597,
+          182.308,
+          284.038
+        ],
+        "box_area_ratio": 0.01453006
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK492AU",
+        "confidence": 0.999873036146164,
+        "raw_text": "RK492AU",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_026__jpg__1515679b__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_027.jpg",
+    "raw_output": "{\"plates\": [\"RK776AI\"]}",
+    "plates": [
+      "RK776AI"
+    ],
+    "predicted": "RK776AI",
+    "elapsed_seconds": 0.049825,
+    "detector_elapsed_seconds": 0.033811,
+    "ocr_elapsed_seconds": 0.016014,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.795898,
+        "xyxy": [
+          306.45,
+          204.075,
+          471.15,
+          251.775
+        ],
+        "box_area_ratio": 0.03157227
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK776AI",
+        "confidence": 0.999890273809433,
+        "raw_text": "RK776AI",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_027__jpg__65342b93__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_028.jpg",
+    "raw_output": "{\"plates\": [\"LM633BD\"]}",
+    "plates": [
+      "LM633BD"
+    ],
+    "predicted": "LM633BD",
+    "elapsed_seconds": 0.044789,
+    "detector_elapsed_seconds": 0.026095,
+    "ocr_elapsed_seconds": 0.018694,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.758301,
+        "xyxy": [
+          163.179,
+          157.502,
+          294.46,
+          190.66
+        ],
+        "box_area_ratio": 0.02729105
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "LM633BD",
+        "confidence": 0.999920380115509,
+        "raw_text": "LM633BD",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_028__jpg__a6943792__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_029.jpg",
+    "raw_output": "{\"plates\": [\"LM010BE\"]}",
+    "plates": [
+      "LM010BE"
+    ],
+    "predicted": "LM010BE",
+    "elapsed_seconds": 0.044098,
+    "detector_elapsed_seconds": 0.028289,
+    "ocr_elapsed_seconds": 0.015809,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.79248,
+        "xyxy": [
+          270.081,
+          176.92,
+          384.609,
+          211.535
+        ],
+        "box_area_ratio": 0.01767678
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "LM010BE",
+        "confidence": 0.9999691128730774,
+        "raw_text": "LM010BE",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_029__jpg__0bfbc122__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_030.jpg",
+    "raw_output": "{\"plates\": [\"RK819AM\"]}",
+    "plates": [
+      "RK819AM"
+    ],
+    "predicted": "RK819AM",
+    "elapsed_seconds": 0.042032,
+    "detector_elapsed_seconds": 0.025131,
+    "ocr_elapsed_seconds": 0.016901,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788086,
+        "xyxy": [
+          175.883,
+          180.929,
+          317.167,
+          215.89
+        ],
+        "box_area_ratio": 0.03096639
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK819AM",
+        "confidence": 0.9998563468456269,
+        "raw_text": "RK819AM",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_030__jpg__67f49b89__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_031.jpg",
+    "raw_output": "{\"plates\": [\"RK619AS\"]}",
+    "plates": [
+      "RK619AS"
+    ],
+    "predicted": "RK619AS",
+    "elapsed_seconds": 0.052874,
+    "detector_elapsed_seconds": 0.034313,
+    "ocr_elapsed_seconds": 0.018561,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          185.384,
+          168.825,
+          293.951,
+          198.869
+        ],
+        "box_area_ratio": 0.02090754
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK619AS",
+        "confidence": 0.9999224781990051,
+        "raw_text": "RK619AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_031__jpg__789a753b__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_032.jpg",
+    "raw_output": "{\"plates\": [\"RK763AS\"]}",
+    "plates": [
+      "RK763AS"
+    ],
+    "predicted": "RK763AS",
+    "elapsed_seconds": 0.042789,
+    "detector_elapsed_seconds": 0.02629,
+    "ocr_elapsed_seconds": 0.016499,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.773926,
+        "xyxy": [
+          190.262,
+          164.797,
+          318.207,
+          203.926
+        ],
+        "box_area_ratio": 0.02379336
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK763AS",
+        "confidence": 0.9998745143413543,
+        "raw_text": "RK763AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_032__jpg__470cee18__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_033.jpg",
+    "raw_output": "{\"plates\": [\"RK082AL\"]}",
+    "plates": [
+      "RK082AL"
+    ],
+    "predicted": "RK082AL",
+    "elapsed_seconds": 0.050636,
+    "detector_elapsed_seconds": 0.034111,
+    "ocr_elapsed_seconds": 0.016525,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.793945,
+        "xyxy": [
+          156.06,
+          131.552,
+          289.415,
+          177.685
+        ],
+        "box_area_ratio": 0.03856953
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK082AL",
+        "confidence": 0.9998175919055938,
+        "raw_text": "RK082AL",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_033__jpg__893ab562__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_034.jpg",
+    "raw_output": "{\"plates\": [\"SG47471\"]}",
+    "plates": [
+      "SG47471"
+    ],
+    "predicted": "SG47471",
+    "elapsed_seconds": 0.045048,
+    "detector_elapsed_seconds": 0.026167,
+    "ocr_elapsed_seconds": 0.018881,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          256.95,
+          231.075,
+          348.75,
+          257.625
+        ],
+        "box_area_ratio": 0.00979492
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "SG47471",
+        "confidence": 0.9998098194599152,
+        "raw_text": "SG47471",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_034__jpg__f63bd713__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_035.jpg",
+    "raw_output": "{\"plates\": [\"BA738DE\"]}",
+    "plates": [
+      "BA738DE"
+    ],
+    "predicted": "BA738DE",
+    "elapsed_seconds": 0.042266,
+    "detector_elapsed_seconds": 0.026058,
+    "ocr_elapsed_seconds": 0.016208,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.773926,
+        "xyxy": [
+          220.95,
+          179.1,
+          319.05,
+          209.25
+        ],
+        "box_area_ratio": 0.0118864
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BA738DE",
+        "confidence": 0.999778813123703,
+        "raw_text": "BA738DE",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_035__jpg__bbb31c81__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_036.jpg",
+    "raw_output": "{\"plates\": [\"RK708AI\"]}",
+    "plates": [
+      "RK708AI"
+    ],
+    "predicted": "RK708AI",
+    "elapsed_seconds": 0.054031,
+    "detector_elapsed_seconds": 0.035889,
+    "ocr_elapsed_seconds": 0.018142,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770508,
+        "xyxy": [
+          186.75,
+          203.175,
+          259.65,
+          223.875
+        ],
+        "box_area_ratio": 0.00606446
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK708AI",
+        "confidence": 0.9998023390769959,
+        "raw_text": "RK708AI",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_036__jpg__fe661ec7__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_037.jpg",
+    "raw_output": "{\"plates\": [\"RK260AR\"]}",
+    "plates": [
+      "RK260AR"
+    ],
+    "predicted": "RK260AR",
+    "elapsed_seconds": 0.049925,
+    "detector_elapsed_seconds": 0.031994,
+    "ocr_elapsed_seconds": 0.017931,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770996,
+        "xyxy": [
+          314.189,
+          224.305,
+          413.52,
+          250.757
+        ],
+        "box_area_ratio": 0.00734078
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK260AR",
+        "confidence": 0.9999321162700653,
+        "raw_text": "RK260AR",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_037__jpg__2d7c8c03__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_038.jpg",
+    "raw_output": "{\"plates\": [\"RK340AO\"]}",
+    "plates": [
+      "RK340AO"
+    ],
+    "predicted": "RK340AO",
+    "elapsed_seconds": 0.048937,
+    "detector_elapsed_seconds": 0.029736,
+    "ocr_elapsed_seconds": 0.019201,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.760742,
+        "xyxy": [
+          187.356,
+          211.962,
+          318.331,
+          244.512
+        ],
+        "box_area_ratio": 0.01966873
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK340AO",
+        "confidence": 0.9998889148235321,
+        "raw_text": "RK340AO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_038__jpg__62d17eea__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_039.jpg",
+    "raw_output": "{\"plates\": [\"RK892AE\"]}",
+    "plates": [
+      "RK892AE"
+    ],
+    "predicted": "RK892AE",
+    "elapsed_seconds": 0.042491,
+    "detector_elapsed_seconds": 0.025958,
+    "ocr_elapsed_seconds": 0.016533,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.744141,
+        "xyxy": [
+          239.742,
+          152.375,
+          308.477,
+          179.289
+        ],
+        "box_area_ratio": 0.00879198
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK892AE",
+        "confidence": 0.9997850298881531,
+        "raw_text": "RK892AE",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_039__jpg__a9610a9c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_040.jpg",
+    "raw_output": "{\"plates\": [\"RK101AO\"]}",
+    "plates": [
+      "RK101AO"
+    ],
+    "predicted": "RK101AO",
+    "elapsed_seconds": 0.044123,
+    "detector_elapsed_seconds": 0.027575,
+    "ocr_elapsed_seconds": 0.016548,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762695,
+        "xyxy": [
+          302.1,
+          261.25,
+          414.2,
+          299.25
+        ],
+        "box_area_ratio": 0.01536458
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK101AO",
+        "confidence": 0.9976487219333648,
+        "raw_text": "RK101AO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_040__jpg__9eea0a08__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_041.jpg",
+    "raw_output": "{\"plates\": [\"LM025BD\"]}",
+    "plates": [
+      "LM025BD"
+    ],
+    "predicted": "LM025BD",
+    "elapsed_seconds": 0.047146,
+    "detector_elapsed_seconds": 0.028088,
+    "ocr_elapsed_seconds": 0.019058,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.810059,
+        "xyxy": [
+          142.347,
+          228.319,
+          256.506,
+          267.077
+        ],
+        "box_area_ratio": 0.02695213
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "LM025BD",
+        "confidence": 0.9999036848545074,
+        "raw_text": "LM025BD",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_041__jpg__eeef4e99__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_042.jpg",
+    "raw_output": "{\"plates\": [\"BA268IM\"]}",
+    "plates": [
+      "BA268IM"
+    ],
+    "predicted": "BA268IM",
+    "elapsed_seconds": 1.360982,
+    "detector_elapsed_seconds": 1.343449,
+    "ocr_elapsed_seconds": 0.017533,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          233.652,
+          131.493,
+          335.173,
+          154.705
+        ],
+        "box_area_ratio": 0.01611053
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BA268IM",
+        "confidence": 0.9996419310569763,
+        "raw_text": "BA268IM",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_042__jpg__7ed9a714__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_043.jpg",
+    "raw_output": "{\"plates\": [\"DK641AH\", null, \"1114\"]}",
+    "plates": [
+      "DK641AH",
+      null,
+      "1114"
+    ],
+    "predicted": "DK641AH__1114",
+    "elapsed_seconds": 0.077391,
+    "detector_elapsed_seconds": 0.030817,
+    "ocr_elapsed_seconds": 0.046574,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.669922,
+        "xyxy": [
+          125.434,
+          156.441,
+          215.811,
+          177.229
+        ],
+        "box_area_ratio": 0.01266194
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.469727,
+        "xyxy": [
+          74.609,
+          2.643,
+          384.759,
+          300.902
+        ],
+        "box_area_ratio": 0.62343858
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.46582,
+        "xyxy": [
+          158.379,
+          268.838,
+          210.525,
+          282.227
+        ],
+        "box_area_ratio": 0.00470549
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "DK641AH",
+        "confidence": 0.9998075544834137,
+        "raw_text": "DK641AH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_043__jpg__8f793a82__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": null,
+        "confidence": 0.9999991416931152,
+        "raw_text": "",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_043__jpg__8f793a82__plate_002.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "1114",
+        "confidence": 0.46767634749412534,
+        "raw_text": "1114",
+        "error": null,
+        "detection_index": 3,
+        "crop_path": "crops\\test_043__jpg__8f793a82__plate_003.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_044.jpg",
+    "raw_output": "{\"plates\": [\"BK878AC\", null]}",
+    "plates": [
+      "BK878AC",
+      null
+    ],
+    "predicted": "BK878AC_",
+    "elapsed_seconds": 0.061796,
+    "detector_elapsed_seconds": 0.029992,
+    "ocr_elapsed_seconds": 0.031804,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.76123,
+        "xyxy": [
+          239.594,
+          158.234,
+          327.359,
+          195.391
+        ],
+        "box_area_ratio": 0.02209378
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.476562,
+        "xyxy": [
+          0.0,
+          262.336,
+          17.617,
+          307.5
+        ],
+        "box_area_ratio": 0.00539068
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BK878AC",
+        "confidence": 0.9760795056819915,
+        "raw_text": "BK878AC",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_044__jpg__db56ec80__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": null,
+        "confidence": 0.9999950885772705,
+        "raw_text": "",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_044__jpg__db56ec80__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_045.jpg",
+    "raw_output": "{\"plates\": [\"RK878AC\"]}",
+    "plates": [
+      "RK878AC"
+    ],
+    "predicted": "RK878AC",
+    "elapsed_seconds": 0.046063,
+    "detector_elapsed_seconds": 0.028934,
+    "ocr_elapsed_seconds": 0.017129,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          264.141,
+          234.896,
+          370.174,
+          263.197
+        ],
+        "box_area_ratio": 0.01597148
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK878AC",
+        "confidence": 0.9998303771018981,
+        "raw_text": "RK878AC",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_045__jpg__bec22f8f__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_046.jpg",
+    "raw_output": "{\"plates\": [\"RK143AT\"]}",
+    "plates": [
+      "RK143AT"
+    ],
+    "predicted": "RK143AT",
+    "elapsed_seconds": 0.045816,
+    "detector_elapsed_seconds": 0.026294,
+    "ocr_elapsed_seconds": 0.019522,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779297,
+        "xyxy": [
+          211.925,
+          140.022,
+          357.533,
+          180.749
+        ],
+        "box_area_ratio": 0.03717856
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK143AT",
+        "confidence": 0.9998996794223786,
+        "raw_text": "RK143AT",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_046__jpg__08eafccf__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_047.jpg",
+    "raw_output": "{\"plates\": [\"RK161AG\"]}",
+    "plates": [
+      "RK161AG"
+    ],
+    "predicted": "RK161AG",
+    "elapsed_seconds": 0.045458,
+    "detector_elapsed_seconds": 0.028777,
+    "ocr_elapsed_seconds": 0.016681,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762695,
+        "xyxy": [
+          188.431,
+          246.509,
+          307.814,
+          280.066
+        ],
+        "box_area_ratio": 0.02747833
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK161AG",
+        "confidence": 0.9998432993888855,
+        "raw_text": "RK161AG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_047__jpg__354a8f44__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_048.jpg",
+    "raw_output": "{\"plates\": [\"RK161AG\"]}",
+    "plates": [
+      "RK161AG"
+    ],
+    "predicted": "RK161AG",
+    "elapsed_seconds": 0.045808,
+    "detector_elapsed_seconds": 0.028344,
+    "ocr_elapsed_seconds": 0.017464,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          127.328,
+          195.025,
+          248.313,
+          227.65
+        ],
+        "box_area_ratio": 0.0228062
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK161AG",
+        "confidence": 0.9998568296432495,
+        "raw_text": "RK161AG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_048__jpg__f3b0c160__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_049.jpg",
+    "raw_output": "{\"plates\": [\"KMBORAK\"]}",
+    "plates": [
+      "KMBORAK"
+    ],
+    "predicted": "KMBORAK",
+    "elapsed_seconds": 0.043012,
+    "detector_elapsed_seconds": 0.025935,
+    "ocr_elapsed_seconds": 0.017077,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.794434,
+        "xyxy": [
+          234.271,
+          174.261,
+          349.244,
+          212.466
+        ],
+        "box_area_ratio": 0.02753781
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "KMBORAK",
+        "confidence": 0.9999071955680847,
+        "raw_text": "KMBORAK",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_049__jpg__c389c644__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_050.jpg",
+    "raw_output": "{\"plates\": [\"BB135BO\"]}",
+    "plates": [
+      "BB135BO"
+    ],
+    "predicted": "BB135BO",
+    "elapsed_seconds": 0.046427,
+    "detector_elapsed_seconds": 0.030045,
+    "ocr_elapsed_seconds": 0.016382,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.772461,
+        "xyxy": [
+          189.23,
+          192.562,
+          319.209,
+          224.409
+        ],
+        "box_area_ratio": 0.02074349
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BB135BO",
+        "confidence": 0.9999368727207184,
+        "raw_text": "BB135BO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_050__jpg__48aa071c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_051.jpg",
+    "raw_output": "{\"plates\": [\"RK605AB\"]}",
+    "plates": [
+      "RK605AB"
+    ],
+    "predicted": "RK605AB",
+    "elapsed_seconds": 0.043336,
+    "detector_elapsed_seconds": 0.025655,
+    "ocr_elapsed_seconds": 0.017681,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78418,
+        "xyxy": [
+          96.023,
+          227.444,
+          201.461,
+          257.192
+        ],
+        "box_area_ratio": 0.01897222
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK605AB",
+        "confidence": 0.9997126758098602,
+        "raw_text": "RK605AB",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_051__jpg__e52961fa__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_052.jpg",
+    "raw_output": "{\"plates\": [\"BY649AG\"]}",
+    "plates": [
+      "BY649AG"
+    ],
+    "predicted": "BY649AG",
+    "elapsed_seconds": 0.045557,
+    "detector_elapsed_seconds": 0.025876,
+    "ocr_elapsed_seconds": 0.019681,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.775879,
+        "xyxy": [
+          100.5,
+          124.683,
+          163.627,
+          148.552
+        ],
+        "box_area_ratio": 0.01257765
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BY649AG",
+        "confidence": 0.9998401641845703,
+        "raw_text": "BY649AG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_052__jpg__97cac64e__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_053.jpg",
+    "raw_output": "{\"plates\": [\"RK715AA\"]}",
+    "plates": [
+      "RK715AA"
+    ],
+    "predicted": "RK715AA",
+    "elapsed_seconds": 1.317654,
+    "detector_elapsed_seconds": 1.299487,
+    "ocr_elapsed_seconds": 0.018167,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.783203,
+        "xyxy": [
+          236.386,
+          182.152,
+          331.336,
+          206.549
+        ],
+        "box_area_ratio": 0.01988876
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK715AA",
+        "confidence": 0.9997426629066467,
+        "raw_text": "RK715AA",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_053__jpg__6e0ff2e9__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_054.jpg",
+    "raw_output": "{\"plates\": [\"RK262AH\"]}",
+    "plates": [
+      "RK262AH"
+    ],
+    "predicted": "RK262AH",
+    "elapsed_seconds": 0.0585,
+    "detector_elapsed_seconds": 0.040737,
+    "ocr_elapsed_seconds": 0.017763,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.770508,
+        "xyxy": [
+          77.492,
+          179.867,
+          158.966,
+          200.627
+        ],
+        "box_area_ratio": 0.01787129
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK262AH",
+        "confidence": 0.9997209250926972,
+        "raw_text": "RK262AH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_054__jpg__84d842e1__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_055.jpg",
+    "raw_output": "{\"plates\": [\"NO450AM\", \"PD5108Y\"]}",
+    "plates": [
+      "NO450AM",
+      "PD5108Y"
+    ],
+    "predicted": "NO450AM_PD5108Y",
+    "elapsed_seconds": 0.057788,
+    "detector_elapsed_seconds": 0.026034,
+    "ocr_elapsed_seconds": 0.031754,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          121.2,
+          150.3,
+          210.6,
+          177.3
+        ],
+        "box_area_ratio": 0.0219788
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.726562,
+        "xyxy": [
+          103.35,
+          11.297,
+          148.05,
+          29.363
+        ],
+        "box_area_ratio": 0.00735298
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "NO450AM",
+        "confidence": 0.9999452888965606,
+        "raw_text": "NO450AM",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_055__jpg__4aa308de__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "PD5108Y",
+        "confidence": 0.9824054479598999,
+        "raw_text": "PD5108Y",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_055__jpg__4aa308de__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_056.jpg",
+    "raw_output": "{\"plates\": [\"RK300AG\", \"HF114L\"]}",
+    "plates": [
+      "RK300AG",
+      "HF114L"
+    ],
+    "predicted": "RK300AG_HF114L",
+    "elapsed_seconds": 0.059362,
+    "detector_elapsed_seconds": 0.028595,
+    "ocr_elapsed_seconds": 0.030767,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.788086,
+        "xyxy": [
+          164.415,
+          165.252,
+          236.652,
+          182.823
+        ],
+        "box_area_ratio": 0.01161896
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.687012,
+        "xyxy": [
+          283.508,
+          74.538,
+          316.837,
+          82.208
+        ],
+        "box_area_ratio": 0.00234006
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK300AG",
+        "confidence": 0.9995050728321075,
+        "raw_text": "RK300AG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_056__jpg__8d6c61cf__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "HF114L",
+        "confidence": 0.5382822379469872,
+        "raw_text": "HF114L",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_056__jpg__8d6c61cf__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_057.jpg",
+    "raw_output": "{\"plates\": [\"RK300AS\"]}",
+    "plates": [
+      "RK300AS"
+    ],
+    "predicted": "RK300AS",
+    "elapsed_seconds": 0.044849,
+    "detector_elapsed_seconds": 0.025958,
+    "ocr_elapsed_seconds": 0.018891,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.792969,
+        "xyxy": [
+          144.132,
+          221.057,
+          250.301,
+          248.303
+        ],
+        "box_area_ratio": 0.01787597
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK300AS",
+        "confidence": 0.975044584274292,
+        "raw_text": "RK300AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_057__jpg__08e26f21__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_058.jpg",
+    "raw_output": "{\"plates\": [\"RK485AF\"]}",
+    "plates": [
+      "RK485AF"
+    ],
+    "predicted": "RK485AF",
+    "elapsed_seconds": 0.046876,
+    "detector_elapsed_seconds": 0.026847,
+    "ocr_elapsed_seconds": 0.020029,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.780762,
+        "xyxy": [
+          213.0,
+          165.75,
+          318.75,
+          194.25
+        ],
+        "box_area_ratio": 0.01793973
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK485AF",
+        "confidence": 0.999605655670166,
+        "raw_text": "RK485AF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_058__jpg__7c36d8f0__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_059.jpg",
+    "raw_output": "{\"plates\": [\"BA302OZ\"]}",
+    "plates": [
+      "BA302OZ"
+    ],
+    "predicted": "BA302OZ",
+    "elapsed_seconds": 0.046178,
+    "detector_elapsed_seconds": 0.028348,
+    "ocr_elapsed_seconds": 0.01783,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.784668,
+        "xyxy": [
+          160.655,
+          154.153,
+          263.107,
+          183.334
+        ],
+        "box_area_ratio": 0.02422271
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BA302OZ",
+        "confidence": 0.9998585343360901,
+        "raw_text": "BA302OZ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_059__jpg__0f07cac2__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_060.jpg",
+    "raw_output": "{\"plates\": [\"BA302OZ\"]}",
+    "plates": [
+      "BA302OZ"
+    ],
+    "predicted": "BA302OZ",
+    "elapsed_seconds": 0.049488,
+    "detector_elapsed_seconds": 0.032825,
+    "ocr_elapsed_seconds": 0.016663,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.783203,
+        "xyxy": [
+          254.299,
+          105.647,
+          344.044,
+          135.516
+        ],
+        "box_area_ratio": 0.02308596
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BA302OZ",
+        "confidence": 0.999482399225235,
+        "raw_text": "BA302OZ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_060__jpg__543a9b92__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_061.jpg",
+    "raw_output": "{\"plates\": [\"MT456BJ\"]}",
+    "plates": [
+      "MT456BJ"
+    ],
+    "predicted": "MT456BJ",
+    "elapsed_seconds": 0.057725,
+    "detector_elapsed_seconds": 0.038895,
+    "ocr_elapsed_seconds": 0.01883,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          182.181,
+          89.159,
+          280.031,
+          118.772
+        ],
+        "box_area_ratio": 0.0263407
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "MT456BJ",
+        "confidence": 0.999890822172165,
+        "raw_text": "MT456BJ",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_061__jpg__548a4d68__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_062.jpg",
+    "raw_output": "{\"plates\": [\"1B80338\"]}",
+    "plates": [
+      "1B80338"
+    ],
+    "predicted": "1B80338",
+    "elapsed_seconds": 0.052738,
+    "detector_elapsed_seconds": 0.035256,
+    "ocr_elapsed_seconds": 0.017482,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          228.023,
+          174.98,
+          316.645,
+          200.208
+        ],
+        "box_area_ratio": 0.01956666
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1B80338",
+        "confidence": 0.99971022605896,
+        "raw_text": "1B80338",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_062__jpg__af034f36__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_063.jpg",
+    "raw_output": "{\"plates\": [\"1B25790\", \"AT1111\"]}",
+    "plates": [
+      "1B25790",
+      "AT1111"
+    ],
+    "predicted": "1B25790_AT1111",
+    "elapsed_seconds": 0.057467,
+    "detector_elapsed_seconds": 0.027037,
+    "ocr_elapsed_seconds": 0.03043,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.778809,
+        "xyxy": [
+          95.997,
+          161.606,
+          203.044,
+          195.447
+        ],
+        "box_area_ratio": 0.02461195
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.313965,
+        "xyxy": [
+          135.708,
+          18.841,
+          161.261,
+          27.517
+        ],
+        "box_area_ratio": 0.00150625
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1B25790",
+        "confidence": 0.9998839974403382,
+        "raw_text": "1B25790",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_063__jpg__1258da7a__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "AT1111",
+        "confidence": 0.5826395504176617,
+        "raw_text": "AT1111",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_063__jpg__1258da7a__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_064.jpg",
+    "raw_output": "{\"plates\": [\"BZM2227\", \"NYI117\"]}",
+    "plates": [
+      "BZM2227",
+      "NYI117"
+    ],
+    "predicted": "BZM2227_NYI117",
+    "elapsed_seconds": 0.067673,
+    "detector_elapsed_seconds": 0.036669,
+    "ocr_elapsed_seconds": 0.031004,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.805664,
+        "xyxy": [
+          153.898,
+          138.22,
+          271.754,
+          180.389
+        ],
+        "box_area_ratio": 0.03115777
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.625,
+        "xyxy": [
+          16.039,
+          32.167,
+          49.197,
+          42.664
+        ],
+        "box_area_ratio": 0.00218216
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BZM2227",
+        "confidence": 0.999925947189331,
+        "raw_text": "BZM2227",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_064__jpg__82aa36ac__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "NYI117",
+        "confidence": 0.6771925568580628,
+        "raw_text": "NYI117",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_064__jpg__82aa36ac__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_065.jpg",
+    "raw_output": "{\"plates\": [\"4B04979\"]}",
+    "plates": [
+      "4B04979"
+    ],
+    "predicted": "4B04979",
+    "elapsed_seconds": 0.044246,
+    "detector_elapsed_seconds": 0.026633,
+    "ocr_elapsed_seconds": 0.017613,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.806152,
+        "xyxy": [
+          121.1,
+          135.697,
+          235.172,
+          179.668
+        ],
+        "box_area_ratio": 0.03144606
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "4B04979",
+        "confidence": 0.9999366581439972,
+        "raw_text": "4B04979",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_065__jpg__0c8ff512__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_066.jpg",
+    "raw_output": "{\"plates\": [\"BSE5579\"]}",
+    "plates": [
+      "BSE5579"
+    ],
+    "predicted": "BSE5579",
+    "elapsed_seconds": 0.050085,
+    "detector_elapsed_seconds": 0.032878,
+    "ocr_elapsed_seconds": 0.017207,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          133.0,
+          162.242,
+          252.641,
+          192.82
+        ],
+        "box_area_ratio": 0.03017972
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "BSE5579",
+        "confidence": 0.9999305546283722,
+        "raw_text": "BSE5579",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_066__jpg__a8510350__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_067.jpg",
+    "raw_output": "{\"plates\": [\"1B70440\"]}",
+    "plates": [
+      "1B70440"
+    ],
+    "predicted": "1B70440",
+    "elapsed_seconds": 0.04355,
+    "detector_elapsed_seconds": 0.025731,
+    "ocr_elapsed_seconds": 0.017819,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.796875,
+        "xyxy": [
+          149.265,
+          221.01,
+          269.578,
+          256.131
+        ],
+        "box_area_ratio": 0.03443378
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1B70440",
+        "confidence": 0.9999162316322326,
+        "raw_text": "1B70440",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_067__jpg__60cf3101__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_068.jpg",
+    "raw_output": "{\"plates\": [\"1B19839\"]}",
+    "plates": [
+      "1B19839"
+    ],
+    "predicted": "1B19839",
+    "elapsed_seconds": 0.052169,
+    "detector_elapsed_seconds": 0.035244,
+    "ocr_elapsed_seconds": 0.016925,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.803711,
+        "xyxy": [
+          156.719,
+          173.652,
+          278.906,
+          212.168
+        ],
+        "box_area_ratio": 0.03355528
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1B19839",
+        "confidence": 0.9998666167259216,
+        "raw_text": "1B19839",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_068__jpg__df97d253__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_069.jpg",
+    "raw_output": "{\"plates\": [\"4B40262\"]}",
+    "plates": [
+      "4B40262"
+    ],
+    "predicted": "4B40262",
+    "elapsed_seconds": 0.045183,
+    "detector_elapsed_seconds": 0.027049,
+    "ocr_elapsed_seconds": 0.018134,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782227,
+        "xyxy": [
+          126.199,
+          145.737,
+          236.406,
+          180.225
+        ],
+        "box_area_ratio": 0.03732974
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "4B40262",
+        "confidence": 0.9999006807804107,
+        "raw_text": "4B40262",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_069__jpg__9ce12ed4__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_070.jpg",
+    "raw_output": "{\"plates\": [\"2T40211\"]}",
+    "plates": [
+      "2T40211"
+    ],
+    "predicted": "2T40211",
+    "elapsed_seconds": 0.047766,
+    "detector_elapsed_seconds": 0.03025,
+    "ocr_elapsed_seconds": 0.017516,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.792969,
+        "xyxy": [
+          118.937,
+          129.052,
+          224.142,
+          157.992
+        ],
+        "box_area_ratio": 0.02806538
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "2T40211",
+        "confidence": 0.9998892486095429,
+        "raw_text": "2T40211",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_070__jpg__dd9bc7f9__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_071.jpg",
+    "raw_output": "{\"plates\": [\"1Z75233\", null]}",
+    "plates": [
+      "1Z75233",
+      null
+    ],
+    "predicted": "1Z75233_",
+    "elapsed_seconds": 0.035326,
+    "detector_elapsed_seconds": 0.019771,
+    "ocr_elapsed_seconds": 0.015555,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.776855,
+        "xyxy": [
+          108.401,
+          116.254,
+          209.931,
+          145.002
+        ],
+        "box_area_ratio": 0.02862784
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.549805,
+        "xyxy": [
+          10.097,
+          33.06,
+          38.985,
+          42.596
+        ],
+        "box_area_ratio": 0.00270192
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1Z75233",
+        "confidence": 0.9997923254966736,
+        "raw_text": "1Z75233",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_071__jpg__ce18bee9__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": null,
+        "confidence": 0.6898267924785614,
+        "raw_text": "",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_071__jpg__ce18bee9__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_072.jpg",
+    "raw_output": "{\"plates\": [\"4B39376\"]}",
+    "plates": [
+      "4B39376"
+    ],
+    "predicted": "4B39376",
+    "elapsed_seconds": 0.043308,
+    "detector_elapsed_seconds": 0.025921,
+    "ocr_elapsed_seconds": 0.017387,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          102.002,
+          136.861,
+          199.305,
+          162.323
+        ],
+        "box_area_ratio": 0.02272427
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "4B39376",
+        "confidence": 0.9998751282691956,
+        "raw_text": "4B39376",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_072__jpg__2cd67cbc__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_073.jpg",
+    "raw_output": "{\"plates\": [\"3B97236\"]}",
+    "plates": [
+      "3B97236"
+    ],
+    "predicted": "3B97236",
+    "elapsed_seconds": 0.044409,
+    "detector_elapsed_seconds": 0.025577,
+    "ocr_elapsed_seconds": 0.018832,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.798828,
+        "xyxy": [
+          115.02,
+          162.797,
+          235.702,
+          198.541
+        ],
+        "box_area_ratio": 0.02868242
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "3B97236",
+        "confidence": 0.9998716592788697,
+        "raw_text": "3B97236",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_073__jpg__15162e86__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_074.jpg",
+    "raw_output": "{\"plates\": [\"3B29485\"]}",
+    "plates": [
+      "3B29485"
+    ],
+    "predicted": "3B29485",
+    "elapsed_seconds": 1.075405,
+    "detector_elapsed_seconds": 1.058559,
+    "ocr_elapsed_seconds": 0.016846,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.790039,
+        "xyxy": [
+          156.475,
+          204.694,
+          266.752,
+          247.379
+        ],
+        "box_area_ratio": 0.02898307
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "3B29485",
+        "confidence": 0.9999089419841767,
+        "raw_text": "3B29485",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_074__jpg__6e1bc8b6__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_075.jpg",
+    "raw_output": "{\"plates\": [\"ZA834CO\"]}",
+    "plates": [
+      "ZA834CO"
+    ],
+    "predicted": "ZA834CO",
+    "elapsed_seconds": 0.056621,
+    "detector_elapsed_seconds": 0.038515,
+    "ocr_elapsed_seconds": 0.018106,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.762207,
+        "xyxy": [
+          112.894,
+          179.213,
+          203.85,
+          204.188
+        ],
+        "box_area_ratio": 0.01533063
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "ZA834CO",
+        "confidence": 0.9998906373977661,
+        "raw_text": "ZA834CO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_075__jpg__424b149d__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_076.jpg",
+    "raw_output": "{\"plates\": [\"4B21875\"]}",
+    "plates": [
+      "4B21875"
+    ],
+    "predicted": "4B21875",
+    "elapsed_seconds": 0.052429,
+    "detector_elapsed_seconds": 0.035635,
+    "ocr_elapsed_seconds": 0.016794,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.803223,
+        "xyxy": [
+          88.277,
+          144.768,
+          191.449,
+          181.459
+        ],
+        "box_area_ratio": 0.02325973
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "4B21875",
+        "confidence": 0.9999418318271637,
+        "raw_text": "4B21875",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_076__jpg__7fd3ccea__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_077.jpg",
+    "raw_output": "{\"plates\": [\"RK735AS\"]}",
+    "plates": [
+      "RK735AS"
+    ],
+    "predicted": "RK735AS",
+    "elapsed_seconds": 0.045139,
+    "detector_elapsed_seconds": 0.027473,
+    "ocr_elapsed_seconds": 0.017666,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779785,
+        "xyxy": [
+          175.795,
+          225.155,
+          289.322,
+          260.086
+        ],
+        "box_area_ratio": 0.02365137
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK735AS",
+        "confidence": 0.9998996675014495,
+        "raw_text": "RK735AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_077__jpg__eb3f58dd__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_078.jpg",
+    "raw_output": "{\"plates\": [\"RK457AS\"]}",
+    "plates": [
+      "RK457AS"
+    ],
+    "predicted": "RK457AS",
+    "elapsed_seconds": 0.045528,
+    "detector_elapsed_seconds": 0.028384,
+    "ocr_elapsed_seconds": 0.017144,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.795898,
+        "xyxy": [
+          115.629,
+          266.449,
+          263.162,
+          317.496
+        ],
+        "box_area_ratio": 0.0372901
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK457AS",
+        "confidence": 0.9998532593250274,
+        "raw_text": "RK457AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_078__jpg__8259a897__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_079.jpg",
+    "raw_output": "{\"plates\": [\"RK959AF\"]}",
+    "plates": [
+      "RK959AF"
+    ],
+    "predicted": "RK959AF",
+    "elapsed_seconds": 0.054004,
+    "detector_elapsed_seconds": 0.036069,
+    "ocr_elapsed_seconds": 0.017935,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.767578,
+        "xyxy": [
+          148.02,
+          184.906,
+          264.587,
+          215.025
+        ],
+        "box_area_ratio": 0.01965677
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK959AF",
+        "confidence": 0.9996891379356384,
+        "raw_text": "RK959AF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_079__jpg__4923d8fd__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_080.jpg",
+    "raw_output": "{\"plates\": [\"RK003AB\"]}",
+    "plates": [
+      "RK003AB"
+    ],
+    "predicted": "RK003AB",
+    "elapsed_seconds": 0.047231,
+    "detector_elapsed_seconds": 0.029371,
+    "ocr_elapsed_seconds": 0.01786,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          158.2,
+          198.1,
+          280.7,
+          228.2
+        ],
+        "box_area_ratio": 0.02078401
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK003AB",
+        "confidence": 0.9998849272727967,
+        "raw_text": "RK003AB",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_080__jpg__e6da812f__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_081.jpg",
+    "raw_output": "{\"plates\": [\"RK641AL\"]}",
+    "plates": [
+      "RK641AL"
+    ],
+    "predicted": "RK641AL",
+    "elapsed_seconds": 0.041922,
+    "detector_elapsed_seconds": 0.025954,
+    "ocr_elapsed_seconds": 0.015968,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.789062,
+        "xyxy": [
+          174.819,
+          170.3,
+          298.991,
+          208.616
+        ],
+        "box_area_ratio": 0.02660556
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK641AL",
+        "confidence": 0.9998660445213318,
+        "raw_text": "RK641AL",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_081__jpg__563ff802__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_082.jpg",
+    "raw_output": "{\"plates\": [\"RK891AU\", \"RK641AL\"]}",
+    "plates": [
+      "RK891AU",
+      "RK641AL"
+    ],
+    "predicted": "RK891AU_RK641AL",
+    "elapsed_seconds": 0.055523,
+    "detector_elapsed_seconds": 0.025601,
+    "ocr_elapsed_seconds": 0.029922,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786133,
+        "xyxy": [
+          180.342,
+          243.11,
+          302.545,
+          280.882
+        ],
+        "box_area_ratio": 0.02735411
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.722656,
+        "xyxy": [
+          397.716,
+          86.931,
+          445.116,
+          98.225
+        ],
+        "box_area_ratio": 0.00317262
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK891AU",
+        "confidence": 0.9999074280261994,
+        "raw_text": "RK891AU",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_082__jpg__b977c77d__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "RK641AL",
+        "confidence": 0.9997604370117188,
+        "raw_text": "RK641AL",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_082__jpg__b977c77d__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_083.jpg",
+    "raw_output": "{\"plates\": [\"PD935BG\"]}",
+    "plates": [
+      "PD935BG"
+    ],
+    "predicted": "PD935BG",
+    "elapsed_seconds": 0.043081,
+    "detector_elapsed_seconds": 0.026282,
+    "ocr_elapsed_seconds": 0.016799,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.772461,
+        "xyxy": [
+          324.492,
+          199.723,
+          431.438,
+          230.344
+        ],
+        "box_area_ratio": 0.01517051
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "PD935BG",
+        "confidence": 0.9997443795204163,
+        "raw_text": "PD935BG",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_083__jpg__2ef18166__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_084.jpg",
+    "raw_output": "{\"plates\": [\"PD722BF\"]}",
+    "plates": [
+      "PD722BF"
+    ],
+    "predicted": "PD722BF",
+    "elapsed_seconds": 0.043039,
+    "detector_elapsed_seconds": 0.025864,
+    "ocr_elapsed_seconds": 0.017175,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.780762,
+        "xyxy": [
+          274.199,
+          236.719,
+          375.199,
+          266.703
+        ],
+        "box_area_ratio": 0.01620777
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "PD722BF",
+        "confidence": 0.9997517466545105,
+        "raw_text": "PD722BF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_084__jpg__6642ba4d__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_085.jpg",
+    "raw_output": "{\"plates\": [\"RK959AD\"]}",
+    "plates": [
+      "RK959AD"
+    ],
+    "predicted": "RK959AD",
+    "elapsed_seconds": 0.043917,
+    "detector_elapsed_seconds": 0.025567,
+    "ocr_elapsed_seconds": 0.01835,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.768555,
+        "xyxy": [
+          306.559,
+          226.016,
+          427.375,
+          255.192
+        ],
+        "box_area_ratio": 0.01914712
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK959AD",
+        "confidence": 0.9996264278888702,
+        "raw_text": "RK959AD",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_085__jpg__13df97af__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_086.jpg",
+    "raw_output": "{\"plates\": [\"RK376AF\"]}",
+    "plates": [
+      "RK376AF"
+    ],
+    "predicted": "RK376AF",
+    "elapsed_seconds": 0.045507,
+    "detector_elapsed_seconds": 0.028376,
+    "ocr_elapsed_seconds": 0.017131,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.800293,
+        "xyxy": [
+          131.816,
+          139.453,
+          253.34,
+          175.977
+        ],
+        "box_area_ratio": 0.03126773
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK376AF",
+        "confidence": 0.999827116727829,
+        "raw_text": "RK376AF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_086__jpg__97cfa039__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_087.jpg",
+    "raw_output": "{\"plates\": [\"RK011AM\"]}",
+    "plates": [
+      "RK011AM"
+    ],
+    "predicted": "RK011AM",
+    "elapsed_seconds": 0.047318,
+    "detector_elapsed_seconds": 0.028795,
+    "ocr_elapsed_seconds": 0.018523,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.785156,
+        "xyxy": [
+          194.508,
+          236.668,
+          307.047,
+          266.566
+        ],
+        "box_area_ratio": 0.02385665
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK011AM",
+        "confidence": 0.9999299585819245,
+        "raw_text": "RK011AM",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_087__jpg__e136969a__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_088.jpg",
+    "raw_output": "{\"plates\": [\"LM169AM\"]}",
+    "plates": [
+      "LM169AM"
+    ],
+    "predicted": "LM169AM",
+    "elapsed_seconds": 0.047668,
+    "detector_elapsed_seconds": 0.03043,
+    "ocr_elapsed_seconds": 0.017238,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.786621,
+        "xyxy": [
+          178.221,
+          282.253,
+          309.028,
+          318.697
+        ],
+        "box_area_ratio": 0.02424919
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "LM169AM",
+        "confidence": 0.9998968780040741,
+        "raw_text": "LM169AM",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_088__jpg__dc0c94e1__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_089.jpg",
+    "raw_output": "{\"plates\": [\"RK565AV\"]}",
+    "plates": [
+      "RK565AV"
+    ],
+    "predicted": "RK565AV",
+    "elapsed_seconds": 0.043009,
+    "detector_elapsed_seconds": 0.026651,
+    "ocr_elapsed_seconds": 0.016358,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782715,
+        "xyxy": [
+          232.957,
+          304.88,
+          395.801,
+          351.471
+        ],
+        "box_area_ratio": 0.0297139
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK565AV",
+        "confidence": 0.9997284948825836,
+        "raw_text": "RK565AV",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_089__jpg__33cfb1cf__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_090.jpg",
+    "raw_output": "{\"plates\": [\"RK550AO\"]}",
+    "plates": [
+      "RK550AO"
+    ],
+    "predicted": "RK550AO",
+    "elapsed_seconds": 0.050118,
+    "detector_elapsed_seconds": 0.02961,
+    "ocr_elapsed_seconds": 0.020508,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.771973,
+        "xyxy": [
+          165.089,
+          239.273,
+          312.305,
+          277.327
+        ],
+        "box_area_ratio": 0.02756952
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK550AO",
+        "confidence": 0.9999252557754517,
+        "raw_text": "RK550AO",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_090__jpg__8ff4bd78__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_091.jpg",
+    "raw_output": "{\"plates\": [\"RK977AF\"]}",
+    "plates": [
+      "RK977AF"
+    ],
+    "predicted": "RK977AF",
+    "elapsed_seconds": 0.049397,
+    "detector_elapsed_seconds": 0.032634,
+    "ocr_elapsed_seconds": 0.016763,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.769043,
+        "xyxy": [
+          151.712,
+          201.806,
+          302.352,
+          246.175
+        ],
+        "box_area_ratio": 0.03533453
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK977AF",
+        "confidence": 0.9998404443264007,
+        "raw_text": "RK977AF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_091__jpg__324bba60__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_092.jpg",
+    "raw_output": "{\"plates\": [\"RK373AK\"]}",
+    "plates": [
+      "RK373AK"
+    ],
+    "predicted": "RK373AK",
+    "elapsed_seconds": 0.043778,
+    "detector_elapsed_seconds": 0.027044,
+    "ocr_elapsed_seconds": 0.016734,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.779785,
+        "xyxy": [
+          171.621,
+          252.5,
+          316.02,
+          289.586
+        ],
+        "box_area_ratio": 0.02866016
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK373AK",
+        "confidence": 0.999833059310913,
+        "raw_text": "RK373AK",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_092__jpg__95da67a2__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_093.jpg",
+    "raw_output": "{\"plates\": [\"RK301AH\"]}",
+    "plates": [
+      "RK301AH"
+    ],
+    "predicted": "RK301AH",
+    "elapsed_seconds": 0.04635,
+    "detector_elapsed_seconds": 0.02736,
+    "ocr_elapsed_seconds": 0.01899,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78125,
+        "xyxy": [
+          127.238,
+          175.971,
+          254.067,
+          213.082
+        ],
+        "box_area_ratio": 0.02342025
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK301AH",
+        "confidence": 0.9998786449432373,
+        "raw_text": "RK301AH",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_093__jpg__e0a6fba8__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_094.jpg",
+    "raw_output": "{\"plates\": [\"RK069AV\"]}",
+    "plates": [
+      "RK069AV"
+    ],
+    "predicted": "RK069AV",
+    "elapsed_seconds": 0.047517,
+    "detector_elapsed_seconds": 0.031425,
+    "ocr_elapsed_seconds": 0.016092,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.774414,
+        "xyxy": [
+          167.722,
+          264.729,
+          301.919,
+          301.369
+        ],
+        "box_area_ratio": 0.02660935
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK069AV",
+        "confidence": 0.9998538851737976,
+        "raw_text": "RK069AV",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_094__jpg__ac6fa672__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_095.jpg",
+    "raw_output": "{\"plates\": [\"NO626AT\"]}",
+    "plates": [
+      "NO626AT"
+    ],
+    "predicted": "NO626AT",
+    "elapsed_seconds": 0.046422,
+    "detector_elapsed_seconds": 0.027728,
+    "ocr_elapsed_seconds": 0.018694,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.78418,
+        "xyxy": [
+          196.322,
+          169.499,
+          318.833,
+          204.502
+        ],
+        "box_area_ratio": 0.02386307
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "NO626AT",
+        "confidence": 0.9999277770519257,
+        "raw_text": "NO626AT",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_095__jpg__75221c15__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_096.jpg",
+    "raw_output": "{\"plates\": [\"RK735AS\", \"RK6191\"]}",
+    "plates": [
+      "RK735AS",
+      "RK6191"
+    ],
+    "predicted": "RK735AS_RK6191",
+    "elapsed_seconds": 0.054914,
+    "detector_elapsed_seconds": 0.025843,
+    "ocr_elapsed_seconds": 0.029071,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.782227,
+        "xyxy": [
+          63.949,
+          226.121,
+          163.844,
+          258.305
+        ],
+        "box_area_ratio": 0.01660022
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.726562,
+        "xyxy": [
+          479.828,
+          64.367,
+          535.0,
+          84.43
+        ],
+        "box_area_ratio": 0.00571532
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK735AS",
+        "confidence": 0.9998820662498474,
+        "raw_text": "RK735AS",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_096__jpg__03770077__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": "RK6191",
+        "confidence": 0.9571382939815521,
+        "raw_text": "RK6191",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_096__jpg__03770077__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_097.jpg",
+    "raw_output": "{\"plates\": [\"RK603AV\"]}",
+    "plates": [
+      "RK603AV"
+    ],
+    "predicted": "RK603AV",
+    "elapsed_seconds": 0.048296,
+    "detector_elapsed_seconds": 0.029102,
+    "ocr_elapsed_seconds": 0.019194,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.764648,
+        "xyxy": [
+          111.323,
+          256.406,
+          214.527,
+          282.047
+        ],
+        "box_area_ratio": 0.01234098
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "RK603AV",
+        "confidence": 0.9998929500579834,
+        "raw_text": "RK603AV",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_097__jpg__04f9ceb3__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null
+  }
+]

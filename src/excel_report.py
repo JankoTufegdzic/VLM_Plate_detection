@@ -17,7 +17,11 @@ from src.evaluator import (
     readable_plate_success_rate,
     readable_text_exact_match,
 )
-from src.utils import count_plates, parse_plate_sequence
+from src.utils import (
+    count_plates,
+    format_approach_name,
+    parse_plate_sequence,
+)
 
 
 SUMMARY_COLUMNS = [
@@ -43,6 +47,17 @@ SUMMARY_COLUMNS = [
     ("Expected Plates", "ground_truth_plate_count"),
     ("Detected Plates", "detected_plate_count"),
     ("Plate Count Difference", "plate_count_difference"),
+    ("Stage 1 Output Success", "stage1_output_success_rate"),
+    ("Stage 1 Count Accuracy", "stage1_count_accuracy"),
+    ("Stage 1 Count MAE", "stage1_mean_count_error"),
+    ("Stage 1 Count Bias", "stage1_mean_count_bias"),
+    ("Stage 1 Overcount Rate", "stage1_overcount_rate"),
+    ("Stage 1 Undercount Rate", "stage1_undercount_rate"),
+    ("Count Consistency Rate", "count_consistency_rate"),
+    ("Good | Stage 1 Correct", "good_rate_given_stage1_correct"),
+    ("Good | Stage 1 Incorrect", "good_rate_given_stage1_incorrect"),
+    ("Mean Stage 1 Time (s)", "mean_stage1_elapsed_seconds"),
+    ("Mean Stage 2 Time (s)", "mean_stage2_elapsed_seconds"),
     ("Errors", "n_errors"),
     ("Error Rate", "error_rate"),
     ("Total Time (s)", "total_elapsed_seconds"),
@@ -60,6 +75,13 @@ PERCENT_SUMMARY_KEYS = {
     "std_readable_plate_success",
     "readable_plate_recall",
     "plate_count_accuracy",
+    "stage1_output_success_rate",
+    "stage1_count_accuracy",
+    "stage1_overcount_rate",
+    "stage1_undercount_rate",
+    "count_consistency_rate",
+    "good_rate_given_stage1_correct",
+    "good_rate_given_stage1_incorrect",
     "error_rate",
 }
 
@@ -270,6 +292,12 @@ def _write_per_image(
         "Text Exact Match",
         "Plate Count Match",
         "Time (s)",
+        "Stage 1 Predicted Count",
+        "Stage 1 Count Match",
+        "Stage 1/Final Count Consistent",
+        "Stage 1 Time (s)",
+        "Stage 2 Time (s)",
+        "Stage 1 Raw Output",
         "Raw Model Output",
         "Error",
     ]
@@ -300,10 +328,14 @@ def _write_per_image(
         good_output = (
             not has_error and output_is_good(reference, evaluated_prediction)
         )
+        stage1_count = result.get("stage1_plate_count")
 
         worksheet.append(
             [
-                result["model"],
+                format_approach_name(
+                    result["model"],
+                    result.get("method"),
+                ),
                 filename,
                 "GOOD" if good_output else "NOT GOOD",
                 ", ".join(readable_expected) if readable_expected else None,
@@ -325,6 +357,24 @@ def _write_per_image(
                 "N/A" if text_match is None else ("Yes" if text_match else "No"),
                 "Yes" if not has_error and detected_count == expected_count else "No",
                 result.get("elapsed_seconds"),
+                stage1_count,
+                (
+                    "N/A"
+                    if stage1_count is None
+                    else ("Yes" if stage1_count == expected_count else "No")
+                ),
+                (
+                    "N/A"
+                    if result.get("count_consistent") is None
+                    else (
+                        "Yes"
+                        if result["count_consistent"]
+                        else "No"
+                    )
+                ),
+                result.get("stage1_elapsed_seconds"),
+                result.get("stage2_elapsed_seconds"),
+                result.get("stage1_raw_output"),
                 result.get("raw_output"),
                 result.get("error"),
             ]
@@ -343,8 +393,8 @@ def _write_per_image(
         row[2].fill = quality_fill[row[2].value]
         if isinstance(row[11].value, float):
             row[11].number_format = "0.00%"
-        row[15].alignment = Alignment(wrap_text=True, vertical="top")
-        row[16].alignment = Alignment(wrap_text=True, vertical="top")
+        for cell in row[20:23]:
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
 
 
 def _collect_plate_error_records(
@@ -413,7 +463,10 @@ def _collect_plate_error_records(
             is_one_character_difference = len(differing_positions) == 1
             records.append(
                 {
-                    "model": result["model"],
+                    "model": format_approach_name(
+                        result["model"],
+                        result.get("method"),
+                    ),
                     "filename": filename,
                     "expected": expected_plate,
                     "predicted": predicted_plate,

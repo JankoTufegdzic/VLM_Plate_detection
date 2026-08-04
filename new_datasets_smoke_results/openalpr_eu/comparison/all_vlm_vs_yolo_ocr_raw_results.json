@@ -1,0 +1,88 @@
+[
+  {
+    "filename": "test_071.jpg",
+    "model": "VLM | gemma3:4b",
+    "method": "one_stage",
+    "raw_output": "{\"plates\": [\"1Z75233\"]}",
+    "plates": [
+      "1Z75233"
+    ],
+    "predicted": "1Z75233",
+    "elapsed_seconds": 23.111,
+    "error": null,
+    "fatal_error": false,
+    "stage1_raw_output": null,
+    "stage1_plate_count": null,
+    "stage1_elapsed_seconds": null,
+    "stage2_elapsed_seconds": null,
+    "count_consistent": null,
+    "pipeline": "VLM",
+    "original_model": "gemma3:4b",
+    "source_result_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\openalpr_eu\\vlm\\raw_results.json"
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "test_071.jpg",
+    "raw_output": "{\"plates\": [\"1Z75233\", null]}",
+    "plates": [
+      "1Z75233",
+      null
+    ],
+    "predicted": "1Z75233_",
+    "elapsed_seconds": 0.060451,
+    "detector_elapsed_seconds": 0.02152,
+    "ocr_elapsed_seconds": 0.038931,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.776855,
+        "xyxy": [
+          108.401,
+          116.254,
+          209.931,
+          145.002
+        ],
+        "box_area_ratio": 0.02862784
+      },
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.549805,
+        "xyxy": [
+          10.097,
+          33.06,
+          38.985,
+          42.596
+        ],
+        "box_area_ratio": 0.00270192
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "1Z75233",
+        "confidence": 0.9997923254966736,
+        "raw_text": "1Z75233",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\test_071__jpg__ce18bee9__plate_001.jpg",
+        "below_confidence_threshold": false
+      },
+      {
+        "text": null,
+        "confidence": 0.6898267924785614,
+        "raw_text": "",
+        "error": null,
+        "detection_index": 2,
+        "crop_path": "crops\\test_071__jpg__ce18bee9__plate_002.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null,
+    "pipeline": "YOLO11x + OCR",
+    "original_model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "source_result_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\openalpr_eu\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json"
+  }
+]

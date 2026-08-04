@@ -28,8 +28,7 @@ from src.ocr_report import (
     save_model_report,
 )
 from src.utils import (
-    ground_truth_from_filenames,
-    list_images,
+    dataset_images_and_ground_truth,
     parse_structured_model_output,
 )
 
@@ -207,15 +206,14 @@ def run_backend(
     results_dir: Path,
     model_assets_dir: Path,
     ocr_config: dict[str, Any],
+    detector_name: str,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     print(f"\nInitializing {backend_id} ...", flush=True)
     init_started = time.perf_counter()
     backend = build_backend(backend_id, model_assets_dir, ocr_config)
     init_seconds = time.perf_counter() - init_started
     metadata = backend.metadata()
-    model_name = (
-        f"YOLO11x + {metadata['display_name']}"
-    )
+    model_name = f"{detector_name} + {metadata['display_name']}"
     confidence_floor = float(ocr_config.get("minimum_confidence", 0.0))
     results: list[dict[str, Any]] = []
 
@@ -293,6 +291,7 @@ def enrich_summary(
     summary: dict[str, Any],
     results: list[dict[str, Any]],
     backend_metadata: dict[str, Any],
+    detector_name: str,
 ) -> dict[str, Any]:
     predictions = [
         item
@@ -314,7 +313,7 @@ def enrich_summary(
     )
     summary.update(
         {
-            "detector": "MorseTechLab YOLO11x License Plate",
+            "detector": detector_name,
             "detector_confidence_threshold": 0.25,
             "detector_iou_threshold": 0.45,
             "ocr_backend_id": backend_metadata["backend_id"],
@@ -365,6 +364,10 @@ def main() -> int:
     yolo_results_path = Path(data_config["yolo_results_json"])
     results_dir = Path(output_config["results_dir"])
     results_dir.mkdir(parents=True, exist_ok=True)
+    detector_name = str(
+        data_config.get("detector_name")
+        or "MorseTechLab YOLO11x License Plate"
+    )
 
     os.environ.setdefault(
         "MPLCONFIGDIR", str((results_dir / ".matplotlib").resolve())
@@ -375,7 +378,11 @@ def main() -> int:
     if unknown:
         raise ValueError(f"Unknown OCR backend IDs: {', '.join(unknown)}")
 
-    all_images = list_images(images_dir)
+    all_images, configured_ground_truth = dataset_images_and_ground_truth(
+        images_dir,
+        delimiter=str(data_config.get("filename_delimiter", "_")),
+        ground_truth_manifest=data_config.get("ground_truth_manifest"),
+    )
     yolo_results = load_json(yolo_results_path)
     yolo_by_filename = {row["filename"]: row for row in yolo_results}
     missing = [image.name for image in all_images if image.name not in yolo_by_filename]
@@ -387,10 +394,10 @@ def main() -> int:
     yolo_results = [
         dict(yolo_by_filename[image.name]) for image in selected_images
     ]
-    ground_truth = ground_truth_from_filenames(
-        [image.name for image in selected_images],
-        delimiter=str(data_config.get("filename_delimiter", "_")),
-    )
+    ground_truth = {
+        image.name: configured_ground_truth[image.name]
+        for image in selected_images
+    }
 
     print(
         f"Using {len(selected_images)} images and the frozen YOLO11x boxes "
@@ -421,6 +428,10 @@ def main() -> int:
 
     all_results: list[dict[str, Any]] = []
     summaries: list[dict[str, Any]] = []
+    model_assets_dir = Path(
+        output_config.get("model_assets_dir")
+        or (results_dir / "model_assets")
+    )
     for model_index, backend_id in enumerate(selected_backends, start=1):
         print(
             f"\n[{model_index}/{len(selected_backends)}] {backend_id}",
@@ -432,13 +443,19 @@ def main() -> int:
             backend_id,
             yolo_results,
             results_dir,
-            results_dir / "model_assets",
+            model_assets_dir,
             config["ocr"],
+            detector_name,
         )
         model_name = backend_metadata["pipeline_model_name"]
         summary = evaluate(results, ground_truth)[model_name]
         summary["model"] = model_name
-        enrich_summary(summary, results, backend_metadata)
+        enrich_summary(
+            summary,
+            results,
+            backend_metadata,
+            detector_name,
+        )
 
         save_annotated = bool(
             output_config.get("save_annotated_images", True)

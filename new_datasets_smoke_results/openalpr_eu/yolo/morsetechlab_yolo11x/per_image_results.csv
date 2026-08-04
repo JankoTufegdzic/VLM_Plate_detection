@@ -1,0 +1,2 @@
+﻿model,filename,expected_readable_plates,expected_unreadable_plates,expected_plate_count,detected_plate_count,count_match,count_error,count_bias,mean_confidence,raw_detection_count,elapsed_seconds,preprocess_ms,inference_ms,postprocess_ms,target_classes,annotated_image,error
+MorseTechLab YOLO11x License Plate,test_071.jpg,1Z75233,0,1,2,False,1,1,0.66333,2,0.02152,1.5853,17.1656,1.0676,License_Plate,,

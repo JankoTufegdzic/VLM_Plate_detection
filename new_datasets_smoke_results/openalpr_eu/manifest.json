@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-07-31T16:24:23.015486+00:00",
+  "dataset": "openalpr_eu",
+  "source": {
+    "name": "OpenALPR European benchmark",
+    "split": "complete downloaded benchmark",
+    "annotation_format": "tab-separated image, x, y, width, height, registration",
+    "url": "https://github.com/openalpr/benchmarks/tree/master/endtoend/eu"
+  },
+  "images_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\other_datasets\\OpenALPR-EU",
+  "selection": "random sample of 1 images (seed 42)",
+  "random_seed": 42,
+  "complete_split_image_count": 108,
+  "image_count": 1,
+  "plate_count": 1,
+  "fully_readable_plate_count": 1,
+  "masked_plate_count": 0,
+  "adapter_notes": [],
+  "records": [
+    {
+      "filename": "test_071.jpg",
+      "annotation_file": "test_071.txt",
+      "ground_truth": "1Z75233",
+      "plates": [
+        {
+          "text": "1Z75233",
+          "text_pattern": "1Z75233",
+          "known_text": "1Z75233",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            113,
+            119,
+            210,
+            141
+          ]
+        }
+      ]
+    }
+  ]
+}

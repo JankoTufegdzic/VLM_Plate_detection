@@ -1,0 +1,2074 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-01T16:43:45.544426+00:00",
+  "dataset": "openalpr_eu",
+  "source": {
+    "name": "OpenALPR European benchmark",
+    "split": "complete downloaded benchmark",
+    "annotation_format": "tab-separated image, x, y, width, height, registration",
+    "url": "https://github.com/openalpr/benchmarks/tree/master/endtoend/eu"
+  },
+  "images_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\other_datasets\\OpenALPR-EU",
+  "selection": "complete dataset split",
+  "random_seed": 42,
+  "complete_split_image_count": 108,
+  "image_count": 108,
+  "plate_count": 108,
+  "fully_readable_plate_count": 108,
+  "masked_plate_count": 0,
+  "adapter_notes": [],
+  "records": [
+    {
+      "filename": "eu1.jpg",
+      "annotation_file": "eu1.txt",
+      "ground_truth": "M5XSX",
+      "plates": [
+        {
+          "text": "M5XSX",
+          "text_pattern": "M5XSX",
+          "known_text": "M5XSX",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            396,
+            340,
+            599,
+            386
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu10.jpg",
+      "annotation_file": "eu10.txt",
+      "ground_truth": "WA56660",
+      "plates": [
+        {
+          "text": "WA56660",
+          "text_pattern": "WA56660",
+          "known_text": "WA56660",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            238,
+            314,
+            316,
+            332
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu11.jpg",
+      "annotation_file": "eu11.txt",
+      "ground_truth": "BS47040",
+      "plates": [
+        {
+          "text": "BS47040",
+          "text_pattern": "BS47040",
+          "known_text": "BS47040",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            92,
+            201,
+            214,
+            229
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu2.jpg",
+      "annotation_file": "eu2.txt",
+      "ground_truth": "GWAGEN",
+      "plates": [
+        {
+          "text": "GWAGEN",
+          "text_pattern": "GWAGEN",
+          "known_text": "GWAGEN",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            141,
+            259,
+            280,
+            291
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu3.jpg",
+      "annotation_file": "eu3.txt",
+      "ground_truth": "FWE50",
+      "plates": [
+        {
+          "text": "FWE50",
+          "text_pattern": "FWE50",
+          "known_text": "FWE50",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            348,
+            185,
+            439,
+            206
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu4.jpg",
+      "annotation_file": "eu4.txt",
+      "ground_truth": "BIMMIAN",
+      "plates": [
+        {
+          "text": "BIMMIAN",
+          "text_pattern": "BIMMIAN",
+          "known_text": "BIMMIAN",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            104,
+            210,
+            609,
+            326
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu5.jpg",
+      "annotation_file": "eu5.txt",
+      "ground_truth": "OYO9FEU",
+      "plates": [
+        {
+          "text": "OYO9FEU",
+          "text_pattern": "OYO9FEU",
+          "known_text": "OYO9FEU",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            229,
+            474,
+            412,
+            516
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu6.jpg",
+      "annotation_file": "eu6.txt",
+      "ground_truth": "WOBVWMK4",
+      "plates": [
+        {
+          "text": "WOBVWMK4",
+          "text_pattern": "WOBVWMK4",
+          "known_text": "WOBVWMK4",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            295,
+            221,
+            391,
+            243
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu7.jpg",
+      "annotation_file": "eu7.txt",
+      "ground_truth": "VW4X4WP",
+      "plates": [
+        {
+          "text": "VW4X4WP",
+          "text_pattern": "VW4X4WP",
+          "known_text": "VW4X4WP",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            848,
+            954,
+            1191,
+            1033
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu8.jpg",
+      "annotation_file": "eu8.txt",
+      "ground_truth": "WSQ3021",
+      "plates": [
+        {
+          "text": "WSQ3021",
+          "text_pattern": "WSQ3021",
+          "known_text": "WSQ3021",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            317,
+            540,
+            620,
+            609
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "eu9.jpg",
+      "annotation_file": "eu9.txt",
+      "ground_truth": "W053011",
+      "plates": [
+        {
+          "text": "W053011",
+          "text_pattern": "W053011",
+          "known_text": "W053011",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            391,
+            202,
+            522,
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_001.jpg",
+      "annotation_file": "test_001.txt",
+      "ground_truth": "PP587AO",
+      "plates": [
+        {
+          "text": "PP587AO",
+          "text_pattern": "PP587AO",
+          "known_text": "PP587AO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            188,
+            209,
+            295,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_002.jpg",
+      "annotation_file": "test_002.txt",
+      "ground_truth": "RK755AJ",
+      "plates": [
+        {
+          "text": "RK755AJ",
+          "text_pattern": "RK755AJ",
+          "known_text": "RK755AJ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            213,
+            200,
+            337,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_003.jpg",
+      "annotation_file": "test_003.txt",
+      "ground_truth": "SI819AK",
+      "plates": [
+        {
+          "text": "SI819AK",
+          "text_pattern": "SI819AK",
+          "known_text": "SI819AK",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            181,
+            159,
+            351,
+            198
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_004.jpg",
+      "annotation_file": "test_004.txt",
+      "ground_truth": "RK115AN",
+      "plates": [
+        {
+          "text": "RK115AN",
+          "text_pattern": "RK115AN",
+          "known_text": "RK115AN",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            234,
+            181,
+            368,
+            211
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_005.jpg",
+      "annotation_file": "test_005.txt",
+      "ground_truth": "TS260AK",
+      "plates": [
+        {
+          "text": "TS260AK",
+          "text_pattern": "TS260AK",
+          "known_text": "TS260AK",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            225,
+            250,
+            355,
+            280
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_006.jpg",
+      "annotation_file": "test_006.txt",
+      "ground_truth": "RKO99AN",
+      "plates": [
+        {
+          "text": "RKO99AN",
+          "text_pattern": "RKO99AN",
+          "known_text": "RKO99AN",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            206,
+            271,
+            355,
+            305
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_007.jpg",
+      "annotation_file": "test_007.txt",
+      "ground_truth": "RK828AG",
+      "plates": [
+        {
+          "text": "RK828AG",
+          "text_pattern": "RK828AG",
+          "known_text": "RK828AG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            160,
+            179,
+            308,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_008.jpg",
+      "annotation_file": "test_008.txt",
+      "ground_truth": "LM298AI",
+      "plates": [
+        {
+          "text": "LM298AI",
+          "text_pattern": "LM298AI",
+          "known_text": "LM298AI",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            165,
+            282,
+            289,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_009.jpg",
+      "annotation_file": "test_009.txt",
+      "ground_truth": "1T43213",
+      "plates": [
+        {
+          "text": "1T43213",
+          "text_pattern": "1T43213",
+          "known_text": "1T43213",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            213,
+            214,
+            314,
+            237
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_010.jpg",
+      "annotation_file": "test_010.txt",
+      "ground_truth": "RK248AH",
+      "plates": [
+        {
+          "text": "RK248AH",
+          "text_pattern": "RK248AH",
+          "known_text": "RK248AH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            113,
+            179,
+            250,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_011.jpg",
+      "annotation_file": "test_011.txt",
+      "ground_truth": "RK346AL",
+      "plates": [
+        {
+          "text": "RK346AL",
+          "text_pattern": "RK346AL",
+          "known_text": "RK346AL",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            230,
+            206,
+            346,
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_012.jpg",
+      "annotation_file": "test_012.txt",
+      "ground_truth": "RK291AT",
+      "plates": [
+        {
+          "text": "RK291AT",
+          "text_pattern": "RK291AT",
+          "known_text": "RK291AT",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            249,
+            258,
+            374,
+            286
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_013.jpg",
+      "annotation_file": "test_013.txt",
+      "ground_truth": "RK857AI",
+      "plates": [
+        {
+          "text": "RK857AI",
+          "text_pattern": "RK857AI",
+          "known_text": "RK857AI",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            131,
+            147,
+            246,
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_014.jpg",
+      "annotation_file": "test_014.txt",
+      "ground_truth": "RK576AH",
+      "plates": [
+        {
+          "text": "RK576AH",
+          "text_pattern": "RK576AH",
+          "known_text": "RK576AH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            218,
+            140,
+            327,
+            165
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_015.jpg",
+      "annotation_file": "test_015.txt",
+      "ground_truth": "RK019AF",
+      "plates": [
+        {
+          "text": "RK019AF",
+          "text_pattern": "RK019AF",
+          "known_text": "RK019AF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            225,
+            206,
+            347,
+            234
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_016.jpg",
+      "annotation_file": "test_016.txt",
+      "ground_truth": "BB751BH",
+      "plates": [
+        {
+          "text": "BB751BH",
+          "text_pattern": "BB751BH",
+          "known_text": "BB751BH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            132,
+            172,
+            254,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_017.jpg",
+      "annotation_file": "test_017.txt",
+      "ground_truth": "RK867AD",
+      "plates": [
+        {
+          "text": "RK867AD",
+          "text_pattern": "RK867AD",
+          "known_text": "RK867AD",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            136,
+            236,
+            250,
+            262
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_018.jpg",
+      "annotation_file": "test_018.txt",
+      "ground_truth": "RK884AL",
+      "plates": [
+        {
+          "text": "RK884AL",
+          "text_pattern": "RK884AL",
+          "known_text": "RK884AL",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            128,
+            162,
+            213,
+            181
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_019.jpg",
+      "annotation_file": "test_019.txt",
+      "ground_truth": "RK865AC",
+      "plates": [
+        {
+          "text": "RK865AC",
+          "text_pattern": "RK865AC",
+          "known_text": "RK865AC",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            214,
+            224,
+            341,
+            253
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_020.jpg",
+      "annotation_file": "test_020.txt",
+      "ground_truth": "RK906AJ",
+      "plates": [
+        {
+          "text": "RK906AJ",
+          "text_pattern": "RK906AJ",
+          "known_text": "RK906AJ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            177,
+            219,
+            304,
+            248
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_021.jpg",
+      "annotation_file": "test_021.txt",
+      "ground_truth": "RK855AP",
+      "plates": [
+        {
+          "text": "RK855AP",
+          "text_pattern": "RK855AP",
+          "known_text": "RK855AP",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            153,
+            234,
+            285,
+            264
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_022.jpg",
+      "annotation_file": "test_022.txt",
+      "ground_truth": "RK875AE",
+      "plates": [
+        {
+          "text": "RK875AE",
+          "text_pattern": "RK875AE",
+          "known_text": "RK875AE",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            186,
+            262,
+            308,
+            290
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_023.jpg",
+      "annotation_file": "test_023.txt",
+      "ground_truth": "RK612AL",
+      "plates": [
+        {
+          "text": "RK612AL",
+          "text_pattern": "RK612AL",
+          "known_text": "RK612AL",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            171,
+            289,
+            282,
+            314
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_024.jpg",
+      "annotation_file": "test_024.txt",
+      "ground_truth": "RKO26AJ",
+      "plates": [
+        {
+          "text": "RKO26AJ",
+          "text_pattern": "RKO26AJ",
+          "known_text": "RKO26AJ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            132,
+            235,
+            242,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_025.jpg",
+      "annotation_file": "test_025.txt",
+      "ground_truth": "RK896AO",
+      "plates": [
+        {
+          "text": "RK896AO",
+          "text_pattern": "RK896AO",
+          "known_text": "RK896AO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            154,
+            208,
+            285,
+            238
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_026.jpg",
+      "annotation_file": "test_026.txt",
+      "ground_truth": "RK492AU",
+      "plates": [
+        {
+          "text": "RK492AU",
+          "text_pattern": "RK492AU",
+          "known_text": "RK492AU",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            70,
+            254,
+            183,
+            280
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_027.jpg",
+      "annotation_file": "test_027.txt",
+      "ground_truth": "RK776AI",
+      "plates": [
+        {
+          "text": "RK776AI",
+          "text_pattern": "RK776AI",
+          "known_text": "RK776AI",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            311,
+            206,
+            469,
+            242
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_028.jpg",
+      "annotation_file": "test_028.txt",
+      "ground_truth": "LM633BD",
+      "plates": [
+        {
+          "text": "LM633BD",
+          "text_pattern": "LM633BD",
+          "known_text": "LM633BD",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            165,
+            158,
+            293,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_029.jpg",
+      "annotation_file": "test_029.txt",
+      "ground_truth": "LM010BE",
+      "plates": [
+        {
+          "text": "LM010BE",
+          "text_pattern": "LM010BE",
+          "known_text": "LM010BE",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            273,
+            181,
+            381,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_030.jpg",
+      "annotation_file": "test_030.txt",
+      "ground_truth": "RK819AM",
+      "plates": [
+        {
+          "text": "RK819AM",
+          "text_pattern": "RK819AM",
+          "known_text": "RK819AM",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            178,
+            181,
+            315,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_031.jpg",
+      "annotation_file": "test_031.txt",
+      "ground_truth": "RK619AS",
+      "plates": [
+        {
+          "text": "RK619AS",
+          "text_pattern": "RK619AS",
+          "known_text": "RK619AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            188,
+            170,
+            295,
+            194
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_032.jpg",
+      "annotation_file": "test_032.txt",
+      "ground_truth": "RK763AS",
+      "plates": [
+        {
+          "text": "RK763AS",
+          "text_pattern": "RK763AS",
+          "known_text": "RK763AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            192,
+            168,
+            315,
+            196
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_033.jpg",
+      "annotation_file": "test_033.txt",
+      "ground_truth": "RKO82AL",
+      "plates": [
+        {
+          "text": "RKO82AL",
+          "text_pattern": "RKO82AL",
+          "known_text": "RKO82AL",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            160,
+            136,
+            288,
+            165
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_034.jpg",
+      "annotation_file": "test_034.txt",
+      "ground_truth": "SG47471",
+      "plates": [
+        {
+          "text": "SG47471",
+          "text_pattern": "SG47471",
+          "known_text": "SG47471",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            257,
+            233,
+            345,
+            253
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_035.jpg",
+      "annotation_file": "test_035.txt",
+      "ground_truth": "BA738DE",
+      "plates": [
+        {
+          "text": "BA738DE",
+          "text_pattern": "BA738DE",
+          "known_text": "BA738DE",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            223,
+            184,
+            318,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_036.jpg",
+      "annotation_file": "test_036.txt",
+      "ground_truth": "RK708AI",
+      "plates": [
+        {
+          "text": "RK708AI",
+          "text_pattern": "RK708AI",
+          "known_text": "RK708AI",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            186,
+            205,
+            260,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_037.jpg",
+      "annotation_file": "test_037.txt",
+      "ground_truth": "RK260AR",
+      "plates": [
+        {
+          "text": "RK260AR",
+          "text_pattern": "RK260AR",
+          "known_text": "RK260AR",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            313,
+            225,
+            409,
+            247
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_038.jpg",
+      "annotation_file": "test_038.txt",
+      "ground_truth": "RK340AO",
+      "plates": [
+        {
+          "text": "RK340AO",
+          "text_pattern": "RK340AO",
+          "known_text": "RK340AO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            188,
+            210,
+            320,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_039.jpg",
+      "annotation_file": "test_039.txt",
+      "ground_truth": "RK892AE",
+      "plates": [
+        {
+          "text": "RK892AE",
+          "text_pattern": "RK892AE",
+          "known_text": "RK892AE",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            239,
+            158,
+            309,
+            174
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_040.jpg",
+      "annotation_file": "test_040.txt",
+      "ground_truth": "RK101AO",
+      "plates": [
+        {
+          "text": "RK101AO",
+          "text_pattern": "RK101AO",
+          "known_text": "RK101AO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            305,
+            267,
+            416,
+            292
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_041.jpg",
+      "annotation_file": "test_041.txt",
+      "ground_truth": "LM025BD",
+      "plates": [
+        {
+          "text": "LM025BD",
+          "text_pattern": "LM025BD",
+          "known_text": "LM025BD",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            145,
+            232,
+            254,
+            257
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_042.jpg",
+      "annotation_file": "test_042.txt",
+      "ground_truth": "BA268IM",
+      "plates": [
+        {
+          "text": "BA268IM",
+          "text_pattern": "BA268IM",
+          "known_text": "BA268IM",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            233,
+            130,
+            336,
+            153
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_043.jpg",
+      "annotation_file": "test_043.txt",
+      "ground_truth": "DK641AH",
+      "plates": [
+        {
+          "text": "DK641AH",
+          "text_pattern": "DK641AH",
+          "known_text": "DK641AH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            128,
+            156,
+            215,
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_044.jpg",
+      "annotation_file": "test_044.txt",
+      "ground_truth": "RK878AC",
+      "plates": [
+        {
+          "text": "RK878AC",
+          "text_pattern": "RK878AC",
+          "known_text": "RK878AC",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            239,
+            167,
+            329,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_045.jpg",
+      "annotation_file": "test_045.txt",
+      "ground_truth": "RK878AC",
+      "plates": [
+        {
+          "text": "RK878AC",
+          "text_pattern": "RK878AC",
+          "known_text": "RK878AC",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            266,
+            238,
+            368,
+            261
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_046.jpg",
+      "annotation_file": "test_046.txt",
+      "ground_truth": "RK143AT",
+      "plates": [
+        {
+          "text": "RK143AT",
+          "text_pattern": "RK143AT",
+          "known_text": "RK143AT",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            212,
+            144,
+            354,
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_047.jpg",
+      "annotation_file": "test_047.txt",
+      "ground_truth": "RK161AG",
+      "plates": [
+        {
+          "text": "RK161AG",
+          "text_pattern": "RK161AG",
+          "known_text": "RK161AG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            192,
+            250,
+            303,
+            275
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_048.jpg",
+      "annotation_file": "test_048.txt",
+      "ground_truth": "RK161AG",
+      "plates": [
+        {
+          "text": "RK161AG",
+          "text_pattern": "RK161AG",
+          "known_text": "RK161AG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            126,
+            196,
+            247,
+            223
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_049.jpg",
+      "annotation_file": "test_049.txt",
+      "ground_truth": "KMBORAK",
+      "plates": [
+        {
+          "text": "KMBORAK",
+          "text_pattern": "KMBORAK",
+          "known_text": "KMBORAK",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            236,
+            177,
+            349,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_050.jpg",
+      "annotation_file": "test_050.txt",
+      "ground_truth": "BB135BO",
+      "plates": [
+        {
+          "text": "BB135BO",
+          "text_pattern": "BB135BO",
+          "known_text": "BB135BO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            190,
+            193,
+            319,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_051.jpg",
+      "annotation_file": "test_051.txt",
+      "ground_truth": "RK6O5AB",
+      "plates": [
+        {
+          "text": "RK6O5AB",
+          "text_pattern": "RK6O5AB",
+          "known_text": "RK6O5AB",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            102,
+            230,
+            200,
+            252
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_052.jpg",
+      "annotation_file": "test_052.txt",
+      "ground_truth": "BY649AG",
+      "plates": [
+        {
+          "text": "BY649AG",
+          "text_pattern": "BY649AG",
+          "known_text": "BY649AG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            98,
+            128,
+            169,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_053.jpg",
+      "annotation_file": "test_053.txt",
+      "ground_truth": "RK715AA",
+      "plates": [
+        {
+          "text": "RK715AA",
+          "text_pattern": "RK715AA",
+          "known_text": "RK715AA",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            238,
+            183,
+            330,
+            204
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_054.jpg",
+      "annotation_file": "test_054.txt",
+      "ground_truth": "RK262AH",
+      "plates": [
+        {
+          "text": "RK262AH",
+          "text_pattern": "RK262AH",
+          "known_text": "RK262AH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            79,
+            181,
+            158,
+            199
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_055.jpg",
+      "annotation_file": "test_055.txt",
+      "ground_truth": "NO450AM",
+      "plates": [
+        {
+          "text": "NO450AM",
+          "text_pattern": "NO450AM",
+          "known_text": "NO450AM",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            123,
+            152,
+            213,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_056.jpg",
+      "annotation_file": "test_056.txt",
+      "ground_truth": "RK3OOAG",
+      "plates": [
+        {
+          "text": "RK3OOAG",
+          "text_pattern": "RK3OOAG",
+          "known_text": "RK3OOAG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            165,
+            166,
+            238,
+            182
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_057.jpg",
+      "annotation_file": "test_057.txt",
+      "ground_truth": "RK300AS",
+      "plates": [
+        {
+          "text": "RK300AS",
+          "text_pattern": "RK300AS",
+          "known_text": "RK300AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            147,
+            222,
+            249,
+            245
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_058.jpg",
+      "annotation_file": "test_058.txt",
+      "ground_truth": "RK485AF",
+      "plates": [
+        {
+          "text": "RK485AF",
+          "text_pattern": "RK485AF",
+          "known_text": "RK485AF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            216,
+            167,
+            316,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_059.jpg",
+      "annotation_file": "test_059.txt",
+      "ground_truth": "BA302OZ",
+      "plates": [
+        {
+          "text": "BA302OZ",
+          "text_pattern": "BA302OZ",
+          "known_text": "BA302OZ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            162,
+            155,
+            262,
+            178
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_060.jpg",
+      "annotation_file": "test_060.txt",
+      "ground_truth": "BA302OZ",
+      "plates": [
+        {
+          "text": "BA302OZ",
+          "text_pattern": "BA302OZ",
+          "known_text": "BA302OZ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            254,
+            109,
+            342,
+            129
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_061.jpg",
+      "annotation_file": "test_061.txt",
+      "ground_truth": "MT456BJ",
+      "plates": [
+        {
+          "text": "MT456BJ",
+          "text_pattern": "MT456BJ",
+          "known_text": "MT456BJ",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            180,
+            90,
+            278,
+            112
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_062.jpg",
+      "annotation_file": "test_062.txt",
+      "ground_truth": "1B80338",
+      "plates": [
+        {
+          "text": "1B80338",
+          "text_pattern": "1B80338",
+          "known_text": "1B80338",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            229,
+            177,
+            312,
+            196
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_063.jpg",
+      "annotation_file": "test_063.txt",
+      "ground_truth": "1B25790",
+      "plates": [
+        {
+          "text": "1B25790",
+          "text_pattern": "1B25790",
+          "known_text": "1B25790",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            96,
+            163,
+            201,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_064.jpg",
+      "annotation_file": "test_064.txt",
+      "ground_truth": "BZM2227",
+      "plates": [
+        {
+          "text": "BZM2227",
+          "text_pattern": "BZM2227",
+          "known_text": "BZM2227",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            158,
+            143,
+            268,
+            168
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_065.jpg",
+      "annotation_file": "test_065.txt",
+      "ground_truth": "4BO4979",
+      "plates": [
+        {
+          "text": "4BO4979",
+          "text_pattern": "4BO4979",
+          "known_text": "4BO4979",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            123,
+            139,
+            231,
+            163
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_066.jpg",
+      "annotation_file": "test_066.txt",
+      "ground_truth": "BSE5579",
+      "plates": [
+        {
+          "text": "BSE5579",
+          "text_pattern": "BSE5579",
+          "known_text": "BSE5579",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            135,
+            164,
+            248,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_067.jpg",
+      "annotation_file": "test_067.txt",
+      "ground_truth": "1B70440",
+      "plates": [
+        {
+          "text": "1B70440",
+          "text_pattern": "1B70440",
+          "known_text": "1B70440",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            153,
+            224,
+            268,
+            250
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_068.jpg",
+      "annotation_file": "test_068.txt",
+      "ground_truth": "1B19839",
+      "plates": [
+        {
+          "text": "1B19839",
+          "text_pattern": "1B19839",
+          "known_text": "1B19839",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            160,
+            177,
+            275,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_069.jpg",
+      "annotation_file": "test_069.txt",
+      "ground_truth": "4B40262",
+      "plates": [
+        {
+          "text": "4B40262",
+          "text_pattern": "4B40262",
+          "known_text": "4B40262",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            127,
+            149,
+            234,
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_070.jpg",
+      "annotation_file": "test_070.txt",
+      "ground_truth": "2T40211",
+      "plates": [
+        {
+          "text": "2T40211",
+          "text_pattern": "2T40211",
+          "known_text": "2T40211",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            121,
+            131,
+            225,
+            155
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_071.jpg",
+      "annotation_file": "test_071.txt",
+      "ground_truth": "1Z75233",
+      "plates": [
+        {
+          "text": "1Z75233",
+          "text_pattern": "1Z75233",
+          "known_text": "1Z75233",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            113,
+            119,
+            210,
+            141
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_072.jpg",
+      "annotation_file": "test_072.txt",
+      "ground_truth": "4B39376",
+      "plates": [
+        {
+          "text": "4B39376",
+          "text_pattern": "4B39376",
+          "known_text": "4B39376",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            103,
+            139,
+            198,
+            160
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_073.jpg",
+      "annotation_file": "test_073.txt",
+      "ground_truth": "3B97236",
+      "plates": [
+        {
+          "text": "3B97236",
+          "text_pattern": "3B97236",
+          "known_text": "3B97236",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            115,
+            164,
+            233,
+            191
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_074.jpg",
+      "annotation_file": "test_074.txt",
+      "ground_truth": "3B29485",
+      "plates": [
+        {
+          "text": "3B29485",
+          "text_pattern": "3B29485",
+          "known_text": "3B29485",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            160,
+            211,
+            264,
+            235
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_075.jpg",
+      "annotation_file": "test_075.txt",
+      "ground_truth": "ZA834CO",
+      "plates": [
+        {
+          "text": "ZA834CO",
+          "text_pattern": "ZA834CO",
+          "known_text": "ZA834CO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            113,
+            180,
+            201,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_076.jpg",
+      "annotation_file": "test_076.txt",
+      "ground_truth": "4B21875",
+      "plates": [
+        {
+          "text": "4B21875",
+          "text_pattern": "4B21875",
+          "known_text": "4B21875",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            91,
+            147,
+            189,
+            169
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_077.jpg",
+      "annotation_file": "test_077.txt",
+      "ground_truth": "RK735AS",
+      "plates": [
+        {
+          "text": "RK735AS",
+          "text_pattern": "RK735AS",
+          "known_text": "RK735AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            177,
+            227,
+            288,
+            252
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_078.jpg",
+      "annotation_file": "test_078.txt",
+      "ground_truth": "RK457AS",
+      "plates": [
+        {
+          "text": "RK457AS",
+          "text_pattern": "RK457AS",
+          "known_text": "RK457AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            119,
+            272,
+            262,
+            305
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_079.jpg",
+      "annotation_file": "test_079.txt",
+      "ground_truth": "RK959AF",
+      "plates": [
+        {
+          "text": "RK959AF",
+          "text_pattern": "RK959AF",
+          "known_text": "RK959AF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            153,
+            187,
+            262,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_080.jpg",
+      "annotation_file": "test_080.txt",
+      "ground_truth": "RK003AB",
+      "plates": [
+        {
+          "text": "RK003AB",
+          "text_pattern": "RK003AB",
+          "known_text": "RK003AB",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            161,
+            200,
+            278,
+            227
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_081.jpg",
+      "annotation_file": "test_081.txt",
+      "ground_truth": "RK641AL",
+      "plates": [
+        {
+          "text": "RK641AL",
+          "text_pattern": "RK641AL",
+          "known_text": "RK641AL",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            177,
+            173,
+            294,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_082.jpg",
+      "annotation_file": "test_082.txt",
+      "ground_truth": "RK891AU",
+      "plates": [
+        {
+          "text": "RK891AU",
+          "text_pattern": "RK891AU",
+          "known_text": "RK891AU",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            185,
+            246,
+            299,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_083.jpg",
+      "annotation_file": "test_083.txt",
+      "ground_truth": "PD935BG",
+      "plates": [
+        {
+          "text": "PD935BG",
+          "text_pattern": "PD935BG",
+          "known_text": "PD935BG",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            327,
+            202,
+            431,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_084.jpg",
+      "annotation_file": "test_084.txt",
+      "ground_truth": "PD722BF",
+      "plates": [
+        {
+          "text": "PD722BF",
+          "text_pattern": "PD722BF",
+          "known_text": "PD722BF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            277,
+            239,
+            373,
+            261
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_085.jpg",
+      "annotation_file": "test_085.txt",
+      "ground_truth": "RK959AD",
+      "plates": [
+        {
+          "text": "RK959AD",
+          "text_pattern": "RK959AD",
+          "known_text": "RK959AD",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            309,
+            228,
+            425,
+            254
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_086.jpg",
+      "annotation_file": "test_086.txt",
+      "ground_truth": "RK376AF",
+      "plates": [
+        {
+          "text": "RK376AF",
+          "text_pattern": "RK376AF",
+          "known_text": "RK376AF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            134,
+            141,
+            249,
+            167
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_087.jpg",
+      "annotation_file": "test_087.txt",
+      "ground_truth": "RK011AM",
+      "plates": [
+        {
+          "text": "RK011AM",
+          "text_pattern": "RK011AM",
+          "known_text": "RK011AM",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            197,
+            238,
+            304,
+            262
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_088.jpg",
+      "annotation_file": "test_088.txt",
+      "ground_truth": "LM169AM",
+      "plates": [
+        {
+          "text": "LM169AM",
+          "text_pattern": "LM169AM",
+          "known_text": "LM169AM",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            181,
+            285,
+            305,
+            313
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_089.jpg",
+      "annotation_file": "test_089.txt",
+      "ground_truth": "RK565AV",
+      "plates": [
+        {
+          "text": "RK565AV",
+          "text_pattern": "RK565AV",
+          "known_text": "RK565AV",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            238,
+            311,
+            391,
+            346
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_090.jpg",
+      "annotation_file": "test_090.txt",
+      "ground_truth": "RK550AO",
+      "plates": [
+        {
+          "text": "RK550AO",
+          "text_pattern": "RK550AO",
+          "known_text": "RK550AO",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            164,
+            240,
+            310,
+            273
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_091.jpg",
+      "annotation_file": "test_091.txt",
+      "ground_truth": "RK977AF",
+      "plates": [
+        {
+          "text": "RK977AF",
+          "text_pattern": "RK977AF",
+          "known_text": "RK977AF",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            155,
+            205,
+            298,
+            238
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_092.jpg",
+      "annotation_file": "test_092.txt",
+      "ground_truth": "RK373AK",
+      "plates": [
+        {
+          "text": "RK373AK",
+          "text_pattern": "RK373AK",
+          "known_text": "RK373AK",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            174,
+            254,
+            315,
+            286
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_093.jpg",
+      "annotation_file": "test_093.txt",
+      "ground_truth": "RK301AH",
+      "plates": [
+        {
+          "text": "RK301AH",
+          "text_pattern": "RK301AH",
+          "known_text": "RK301AH",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            129,
+            179,
+            250,
+            206
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_094.jpg",
+      "annotation_file": "test_094.txt",
+      "ground_truth": "RK069AV",
+      "plates": [
+        {
+          "text": "RK069AV",
+          "text_pattern": "RK069AV",
+          "known_text": "RK069AV",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            171,
+            266,
+            300,
+            295
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_095.jpg",
+      "annotation_file": "test_095.txt",
+      "ground_truth": "NO626AT",
+      "plates": [
+        {
+          "text": "NO626AT",
+          "text_pattern": "NO626AT",
+          "known_text": "NO626AT",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            195,
+            172,
+            317,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_096.jpg",
+      "annotation_file": "test_096.txt",
+      "ground_truth": "RK735AS",
+      "plates": [
+        {
+          "text": "RK735AS",
+          "text_pattern": "RK735AS",
+          "known_text": "RK735AS",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            67,
+            231,
+            163,
+            253
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "test_097.jpg",
+      "annotation_file": "test_097.txt",
+      "ground_truth": "RK603AV",
+      "plates": [
+        {
+          "text": "RK603AV",
+          "text_pattern": "RK603AV",
+          "known_text": "RK603AV",
+          "is_fully_readable": true,
+          "bbox_xyxy": [
+            113,
+            256,
+            214,
+            279
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "started_at_utc": "2026-07-31T16:25:04.118644+00:00",
+  "repository_root": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition",
+  "output_root": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results",
+  "dry_run": false,
+  "force": false,
+  "max_images": 1,
+  "random_seed": 42,
+  "datasets": [
+    {
+      "dataset": "uc3m_lp",
+      "dataset_root": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp",
+      "manifest": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\manifest.json",
+      "image_count": 1,
+      "plate_count": 2,
+      "fully_readable_plate_count": 0,
+      "masked_plate_count": 2,
+      "vlm_models": [
+        "gemma3:4b"
+      ],
+      "vlm_methods": [
+        "one_stage"
+      ],
+      "yolo_model": "MorseTechLab YOLO11x License Plate",
+      "ocr_backend": "fastplateocr_cct_s_v2_global",
+      "steps": [
+        "vlm",
+        "yolo",
+        "ocr",
+        "compare"
+      ]
+    }
+  ],
+  "finished_at_utc": "2026-07-31T16:25:18.524887+00:00"
+}

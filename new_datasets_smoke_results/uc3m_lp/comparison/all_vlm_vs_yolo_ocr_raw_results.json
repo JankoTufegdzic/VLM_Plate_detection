@@ -1,0 +1,66 @@
+[
+  {
+    "filename": "01651.jpg",
+    "model": "VLM | gemma3:4b",
+    "method": "one_stage",
+    "raw_output": "{\"plates\": [\"286817E\"]}",
+    "plates": [
+      "286817E"
+    ],
+    "predicted": "286817E",
+    "elapsed_seconds": 4.04,
+    "error": null,
+    "fatal_error": false,
+    "stage1_raw_output": null,
+    "stage1_plate_count": null,
+    "stage1_elapsed_seconds": null,
+    "stage2_elapsed_seconds": null,
+    "count_consistent": null,
+    "pipeline": "VLM",
+    "original_model": "gemma3:4b",
+    "source_result_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\vlm\\raw_results.json"
+  },
+  {
+    "model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "model_slug": "fastplateocr_cct_s_v2_global",
+    "filename": "01651.jpg",
+    "raw_output": "{\"plates\": [\"266JJF\"]}",
+    "plates": [
+      "266JJF"
+    ],
+    "predicted": "266JJF",
+    "elapsed_seconds": 0.231344,
+    "detector_elapsed_seconds": 0.207416,
+    "ocr_elapsed_seconds": 0.023928,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "License_Plate",
+        "confidence": 0.688477,
+        "xyxy": [
+          2354.438,
+          4002.0,
+          2876.438,
+          4306.5
+        ],
+        "box_area_ratio": 0.00492188
+      }
+    ],
+    "ocr_predictions": [
+      {
+        "text": "266JJF",
+        "confidence": 0.905279016494751,
+        "raw_text": "266JJF",
+        "error": null,
+        "detection_index": 1,
+        "crop_path": "crops\\01651__jpg__02ae350c__plate_001.jpg",
+        "below_confidence_threshold": false
+      }
+    ],
+    "annotated_image": null,
+    "error": null,
+    "pipeline": "YOLO11x + OCR",
+    "original_model": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+    "source_result_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json"
+  }
+]

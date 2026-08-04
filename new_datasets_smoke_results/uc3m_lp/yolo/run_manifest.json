@@ -1,0 +1,55 @@
+{
+  "started_at_utc": "2026-07-31T16:25:11.971040+00:00",
+  "mode": "inference_only",
+  "training_or_finetuning_performed": false,
+  "config_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_smoke_results\\uc3m_lp\\generated_configs\\yolo.yaml",
+  "dataset_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\other_datasets\\UC3M-LP\\UC3M-LP\\test",
+  "dataset_image_count": 1,
+  "dataset_ground_truth_plate_count": 2,
+  "selection": "all images",
+  "selected_filenames": [
+    "01651.jpg"
+  ],
+  "inference": {
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.45,
+    "image_size": 640,
+    "max_detections": 1000,
+    "device": "auto",
+    "half_precision": true,
+    "warmup": true
+  },
+  "runtime": {
+    "python": "3.13.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.13.0+cu130",
+    "ultralytics": "8.4.110",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GeForce RTX 3060",
+    "device_argument": 0,
+    "half_precision": true
+  },
+  "models_csv": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\license_plate_yolo_models.csv",
+  "models": [
+    {
+      "name": "MorseTechLab YOLO11x License Plate",
+      "slug": "morsetechlab_yolo11x",
+      "Model link": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/blob/main/license-plate-finetune-v1x.pt",
+      "download_url": "https://huggingface.co/morsetechlab/yolov11-license-plate-detection/resolve/main/license-plate-finetune-v1x.pt?download=true",
+      "weights_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_results\\morsetechlab_yolo11x\\weights\\license-plate-finetune-v1x.pt",
+      "weights_sha256": "bf87430a3b2d0d0511a153a58eb73e97da6212861d258016cbad65a105068a14",
+      "framework": "Ultralytics YOLO11",
+      "plate_specific": true,
+      "class_names": {
+        "0": "License_Plate"
+      },
+      "plate_class_ids": [
+        0
+      ],
+      "plate_class_note": "Plate class(es): 0=License_Plate",
+      "inference_backend": "ultralytics"
+    }
+  ],
+  "completed_at_utc": "2026-07-31T16:25:15.744884+00:00",
+  "completed_model_count": 1
+}
