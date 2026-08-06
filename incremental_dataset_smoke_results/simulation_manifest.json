@@ -1,0 +1,388 @@
+{
+  "created_at_utc": "2026-08-04T09:00:06.723064+00:00",
+  "analysis_type": "repeated nested evaluation-subset simulation",
+  "inference_repeated": false,
+  "training_or_finetuning_performed": false,
+  "repeats": 3,
+  "base_seed": 20260804,
+  "vlm_methods": [
+    "one_stage",
+    "two_stage_count_conditioned"
+  ],
+  "classical_pipeline": "MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model",
+  "metrics": [
+    "good_output_rate",
+    "exact_match",
+    "mean_cer",
+    "readable_plate_recall",
+    "plate_count_accuracy",
+    "mean_plate_count_error",
+    "known_character_recall",
+    "masked_pattern_compatible_rate",
+    "localization_precision_iou50",
+    "localization_recall_iou50",
+    "localization_f1_iou50",
+    "localization_ap50",
+    "mean_elapsed_seconds",
+    "error_rate"
+  ],
+  "confidence_interval": "Normal-approximation 95% Monte Carlo CI: mean +/- 1.96 * SD/sqrt(R).",
+  "interpretation_warning": "Changing the labeled evaluation subset size estimates metric and ranking stability. It is not a learning curve and does not show model training performance with fewer training examples because all evaluated models are frozen and pretrained.",
+  "datasets": [
+    {
+      "dataset": "serbian",
+      "display_name": "Serbian local dataset",
+      "images": 410,
+      "approaches": 13,
+      "source_files": [
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\results_vlm_prompt_ablation\\raw_results.json",
+          "sha256": "38c00446c192d11bfa5a432b599b6820751d3c604b3e0af57dd272f4ef6660f0"
+        },
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_results\\morsetechlab_yolo11x\\ocr_results\\fastplateocr_cct_s_v2_global\\raw_results.json",
+          "sha256": "b7909d0cd681cd25a5492cfa11d014799bec8af90ceb19a0c01569b79fb94bc6"
+        }
+      ]
+    },
+    {
+      "dataset": "openalpr_eu",
+      "display_name": "OpenALPR-EU",
+      "images": 108,
+      "approaches": 13,
+      "source_files": [
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\openalpr_eu\\manifest.json",
+          "sha256": "b71fbd1d7e0bf47812325c50edbd4846c42a4481490a490a701832034073927f"
+        },
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\openalpr_eu\\vlm\\raw_results.json",
+          "sha256": "70beff73b7ef7da67fb88e8acdac2c064e5883b784d17ba025687dd0d116ef26"
+        },
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\openalpr_eu\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json",
+          "sha256": "3d75d08227122aeb346963a457164a1b10637d08b9e75f07826eb33e4dac0664"
+        }
+      ]
+    },
+    {
+      "dataset": "uc3m_lp",
+      "display_name": "UC3M-LP test split",
+      "images": 395,
+      "approaches": 13,
+      "source_files": [
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\uc3m_lp\\manifest.json",
+          "sha256": "6891c3b63e8c83bf189ad88b3e530b34455686b3277c430b51dd9e1a6eb4368b"
+        },
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\uc3m_lp\\vlm\\raw_results.json",
+          "sha256": "40cbd5fe5841acb6a5c8ada81e5d222b57d34e6db91b0b251d9536cb8d4e748a"
+        },
+        {
+          "path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\new_datasets_results_\\uc3m_lp\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json",
+          "sha256": "af0b11f56a6a2185d34cb1f55fe25540c9ba8714ef2fc1b414f2a276ea8fc761"
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "level": 1,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 50,
+      "target_fraction": 0.12195121951219512,
+      "target_percent": 12.195121951219512,
+      "sample_size": 50,
+      "actual_fraction": 0.12195121951219512,
+      "actual_percent": 12.195121951219512
+    },
+    {
+      "level": 1,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 50,
+      "target_fraction": 0.12195121951219512,
+      "target_percent": 12.195121951219512,
+      "sample_size": 13,
+      "actual_fraction": 0.12037037037037036,
+      "actual_percent": 12.037037037037036
+    },
+    {
+      "level": 1,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 50,
+      "target_fraction": 0.12195121951219512,
+      "target_percent": 12.195121951219512,
+      "sample_size": 48,
+      "actual_fraction": 0.12151898734177215,
+      "actual_percent": 12.151898734177214
+    },
+    {
+      "level": 2,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 100,
+      "target_fraction": 0.24390243902439024,
+      "target_percent": 24.390243902439025,
+      "sample_size": 100,
+      "actual_fraction": 0.24390243902439024,
+      "actual_percent": 24.390243902439025
+    },
+    {
+      "level": 2,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 100,
+      "target_fraction": 0.24390243902439024,
+      "target_percent": 24.390243902439025,
+      "sample_size": 26,
+      "actual_fraction": 0.24074074074074073,
+      "actual_percent": 24.074074074074073
+    },
+    {
+      "level": 2,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 100,
+      "target_fraction": 0.24390243902439024,
+      "target_percent": 24.390243902439025,
+      "sample_size": 96,
+      "actual_fraction": 0.2430379746835443,
+      "actual_percent": 24.30379746835443
+    },
+    {
+      "level": 3,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 150,
+      "target_fraction": 0.36585365853658536,
+      "target_percent": 36.58536585365854,
+      "sample_size": 150,
+      "actual_fraction": 0.36585365853658536,
+      "actual_percent": 36.58536585365854
+    },
+    {
+      "level": 3,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 150,
+      "target_fraction": 0.36585365853658536,
+      "target_percent": 36.58536585365854,
+      "sample_size": 40,
+      "actual_fraction": 0.37037037037037035,
+      "actual_percent": 37.03703703703704
+    },
+    {
+      "level": 3,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 150,
+      "target_fraction": 0.36585365853658536,
+      "target_percent": 36.58536585365854,
+      "sample_size": 145,
+      "actual_fraction": 0.3670886075949367,
+      "actual_percent": 36.708860759493675
+    },
+    {
+      "level": 4,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 200,
+      "target_fraction": 0.4878048780487805,
+      "target_percent": 48.78048780487805,
+      "sample_size": 200,
+      "actual_fraction": 0.4878048780487805,
+      "actual_percent": 48.78048780487805
+    },
+    {
+      "level": 4,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 200,
+      "target_fraction": 0.4878048780487805,
+      "target_percent": 48.78048780487805,
+      "sample_size": 53,
+      "actual_fraction": 0.49074074074074076,
+      "actual_percent": 49.074074074074076
+    },
+    {
+      "level": 4,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 200,
+      "target_fraction": 0.4878048780487805,
+      "target_percent": 48.78048780487805,
+      "sample_size": 193,
+      "actual_fraction": 0.48860759493670886,
+      "actual_percent": 48.860759493670884
+    },
+    {
+      "level": 5,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 250,
+      "target_fraction": 0.6097560975609756,
+      "target_percent": 60.97560975609756,
+      "sample_size": 250,
+      "actual_fraction": 0.6097560975609756,
+      "actual_percent": 60.97560975609756
+    },
+    {
+      "level": 5,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 250,
+      "target_fraction": 0.6097560975609756,
+      "target_percent": 60.97560975609756,
+      "sample_size": 66,
+      "actual_fraction": 0.6111111111111112,
+      "actual_percent": 61.111111111111114
+    },
+    {
+      "level": 5,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 250,
+      "target_fraction": 0.6097560975609756,
+      "target_percent": 60.97560975609756,
+      "sample_size": 241,
+      "actual_fraction": 0.610126582278481,
+      "actual_percent": 61.01265822784811
+    },
+    {
+      "level": 6,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 300,
+      "target_fraction": 0.7317073170731707,
+      "target_percent": 73.17073170731707,
+      "sample_size": 300,
+      "actual_fraction": 0.7317073170731707,
+      "actual_percent": 73.17073170731707
+    },
+    {
+      "level": 6,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 300,
+      "target_fraction": 0.7317073170731707,
+      "target_percent": 73.17073170731707,
+      "sample_size": 79,
+      "actual_fraction": 0.7314814814814815,
+      "actual_percent": 73.14814814814815
+    },
+    {
+      "level": 6,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 300,
+      "target_fraction": 0.7317073170731707,
+      "target_percent": 73.17073170731707,
+      "sample_size": 289,
+      "actual_fraction": 0.7316455696202532,
+      "actual_percent": 73.16455696202532
+    },
+    {
+      "level": 7,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 350,
+      "target_fraction": 0.8536585365853658,
+      "target_percent": 85.36585365853658,
+      "sample_size": 350,
+      "actual_fraction": 0.8536585365853658,
+      "actual_percent": 85.36585365853658
+    },
+    {
+      "level": 7,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 350,
+      "target_fraction": 0.8536585365853658,
+      "target_percent": 85.36585365853658,
+      "sample_size": 92,
+      "actual_fraction": 0.8518518518518519,
+      "actual_percent": 85.18518518518519
+    },
+    {
+      "level": 7,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 350,
+      "target_fraction": 0.8536585365853658,
+      "target_percent": 85.36585365853658,
+      "sample_size": 337,
+      "actual_fraction": 0.8531645569620253,
+      "actual_percent": 85.31645569620252
+    },
+    {
+      "level": 8,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 400,
+      "target_fraction": 0.975609756097561,
+      "target_percent": 97.5609756097561,
+      "sample_size": 400,
+      "actual_fraction": 0.975609756097561,
+      "actual_percent": 97.5609756097561
+    },
+    {
+      "level": 8,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 400,
+      "target_fraction": 0.975609756097561,
+      "target_percent": 97.5609756097561,
+      "sample_size": 105,
+      "actual_fraction": 0.9722222222222222,
+      "actual_percent": 97.22222222222221
+    },
+    {
+      "level": 8,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 400,
+      "target_fraction": 0.975609756097561,
+      "target_percent": 97.5609756097561,
+      "sample_size": 385,
+      "actual_fraction": 0.9746835443037974,
+      "actual_percent": 97.46835443037975
+    },
+    {
+      "level": 9,
+      "dataset": "serbian",
+      "dataset_images": 410,
+      "serbian_reference_size": 410,
+      "target_fraction": 1.0,
+      "target_percent": 100.0,
+      "sample_size": 410,
+      "actual_fraction": 1.0,
+      "actual_percent": 100.0
+    },
+    {
+      "level": 9,
+      "dataset": "openalpr_eu",
+      "dataset_images": 108,
+      "serbian_reference_size": 410,
+      "target_fraction": 1.0,
+      "target_percent": 100.0,
+      "sample_size": 108,
+      "actual_fraction": 1.0,
+      "actual_percent": 100.0
+    },
+    {
+      "level": 9,
+      "dataset": "uc3m_lp",
+      "dataset_images": 395,
+      "serbian_reference_size": 410,
+      "target_fraction": 1.0,
+      "target_percent": 100.0,
+      "sample_size": 395,
+      "actual_fraction": 1.0,
+      "actual_percent": 100.0
+    }
+  ]
+}

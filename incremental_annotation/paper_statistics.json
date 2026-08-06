@@ -1,0 +1,35 @@
+{
+  "test_images": 395,
+  "count_accuracy_final_yolo_vs_qwen_one_stage": {
+    "both_correct": 354,
+    "yolo_only_correct": 8,
+    "qwen_only_correct": 23,
+    "both_wrong": 10,
+    "discordant_pairs": 31,
+    "exact_mcnemar_p": 0.01067384
+  },
+  "known_character_recall_final_yolo_minus_qwen_one_stage": {
+    "difference": 0.010985,
+    "difference_percentage_points": 1.098,
+    "paired_image_bootstrap_repeats": 20000,
+    "bootstrap_seed": 42,
+    "ci95_low": -0.00254,
+    "ci95_high": 0.02499,
+    "ci95_percentage_points": [
+      -0.254,
+      2.499
+    ]
+  },
+  "known_character_recall_final_yolo_minus_qwen_two_stage": {
+    "difference": 0.010578,
+    "difference_percentage_points": 1.058,
+    "paired_image_bootstrap_repeats": 20000,
+    "bootstrap_seed": 42,
+    "ci95_low": -0.004169,
+    "ci95_high": 0.026567,
+    "ci95_percentage_points": [
+      -0.417,
+      2.657
+    ]
+  }
+}

@@ -1,0 +1,951 @@
+\documentclass[electronics,article,submit,pdftex,moreauthors]{Definitions/mdpi} 
+
+%=================================================================
+% ----- Pacgakges ----- 
+% Add packages and commands here. The following packages are loaded in our class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, float, amsmath, amssymb, lineno, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, colortbl, soul, multirow, microtype, tikz, totcount, changepage, attrib, upgreek, array, tabularx, pbox, ragged2e, tocloft, marginnote, marginfix, enotez, amsthm, natbib, hyperref, cleveref, scrextend, url, geometry, newfloat, caption, draftwatermark, seqsplit
+% cleveref: load \crefname definitions after \begin{document}
+
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{comment}
+\usepackage{threeparttable}
+
+% ----- MDPI Listing Style (C/C++/CUDA) -----
+\lstdefinestyle{mdpi}{
+    language=C++,
+    basicstyle=\ttfamily\small,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    numbersep=8pt,
+    stepnumber=1,
+    backgroundcolor=\color{gray!5},
+    frame=single,
+    rulecolor=\color{gray!50},
+    framerule=0.5pt,
+    breaklines=true,
+    breakatwhitespace=true,
+    tabsize=4,
+    captionpos=b,
+    keepspaces=true,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    keywordstyle=\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!60!black},
+    columns=fullflexible
+}
+
+% ----- Bash Command Style -----
+\lstdefinestyle{bash}{
+    language=bash,
+    basicstyle=\ttfamily\small,
+    backgroundcolor=\color{gray!5},
+    frame=single,
+    rulecolor=\color{gray!50},
+    framerule=0.5pt,
+    breaklines=true,
+    breakatwhitespace=true,
+    showstringspaces=false,
+    keywordstyle=\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!60!black}
+}
+
+%---------
+% pdftex
+%---------
+% The option pdftex is for use with pdfLaTeX. Remove "pdftex" for (1) compiling with LaTeX & dvi2pdf (if eps figures are used) or for (2) compiling with XeLaTeX.
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+%\externaleditor{Firstname Lastname} % More than 1 editor, please add `` and '' before the last editor name
+\datereceived{ } 
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ } 
+\datepublished{ } 
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{} % For retracted papers: "Retracted: XXX" date in the original paper.
+\hreflink{https://doi.org/} % If needed use \linebreak
+%\doinum{}
+%\pdfoutput=1 % Uncommented for upload to arXiv.org
+%\CorrStatement{yes}  % For updates
+%\longauthorlist{yes} % For many authors that exceed the left citation part
+%\IsAssociation{yes} % For association journals
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{YOLO–OCR vs. Vision-Language Models under Limited Data Availability: A Car-Plate Recognition Case Study}
+
+% MDPI internal command: Title for citation in the left column
+\TitleCitation{YOLO–OCR vs. Vision-Language Models under Limited Data Availability: A Car-Plate Recognition Case Study}
+
+% Author Orchid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0009-0001-7439-7034} 
+\newcommand{\orcidauthorB}{0009-0005-2795-5709}
+\newcommand{\orcidauthorD}{0000-0002-7140-5043}
+\newcommand{\orcidauthorE}{0000-0003-1063-0340}
+
+% Authors, for the paper (full first names)
+\Author{Janko Tufegdžić $^{1,*}$\orcidA{}, Matija Dodović $^{1}$\orcidB{}, Ana Ivković $^{1}$, Vladimir Jocović $^{1}$\orcidD{} and Miloš Cvetanović $^{1}$\orcidE{}}
+
+%\longauthorlist{yes}
+
+\AuthorNames{Janko Tufegdžić, Matija Dodović, Ana Ivković, Vladimir Jocović and Miloš Cvetanović}
+
+
+\isAPAStyle{%
+    \AuthorCitation{Tufegdžić, J., Dodović, M., Ivković, A., Jocović, V., \& Cvetanović, M.}
+}{%
+\isChicagoStyle{%
+    \AuthorCitation{Tufegdžić, Janko, Matija Dodović, Ana Ivković, Vladimir Jocović, and Miloš Cvetanović.}    
+}{%
+\AuthorCitation{Tufegdžić, J.; Dodović, M.; Ivković, A.; Jocović, V.; Cvetanović, M.}
+    }
+}
+
+
+% Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
+\address{%
+$^{1}$ \quad University of Belgrade, School of Electrical Engineering, Bulevar Kralja Aleksandra 73, 11000 Belgrade, Serbia %\\
+%$^{2}$ \quad Affiliation 2; e-mail@e-mail.com
+}
+
+% Contact information of the corresponding author
+\corres{Correspondence: janko@etf.bg.ac.rs}
+
+% Abstract (Do not insert blank lines, i.e. \\) 
+\abstract{...
+}
+
+% Keywords
+\keyword{1,2,3} 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\endnote{This is an endnote.} % To use endnotes, please un-comment \printendnotes below (before References). Only journal Laws uses \footnote.
+
+
+
+\section{Introduction}
+\label{sec:Introduction}
+
+Automatic license-plate recognition (ALPR) is widely used in intelligent transportation systems, including traffic monitoring, parking management, access control, automated toll collection, and vehicle tracking~\cite{du2013automatic}. Despite considerable progress, recognizing license plates in unconstrained images remains challenging because of variations in illumination, viewing angle, distance, motion blur, occlusion, and image resolution. Images containing multiple vehicles or partially readable plates create additional difficulties because a system must correctly determine both the number of plates and their alphanumeric content~\cite{silva2018license}.
+Modern ALPR systems commonly employ a multi-stage architecture in which a You Only Look Once (YOLO) detector first localizes license plates and an optical character recognition (OCR) model subsequently transcribes the cropped regions~\cite{redmon2016you,laroca2021efficient,xu2018towards}. YOLO-based pipelines are attractive because of their speed and suitability for real-time processing. However, their performance depends on the reliability of both stages: missed or inaccurate detections directly affect recognition, while OCR remains sensitive to small, blurred, or distorted characters. Moreover, adapting such systems to a specific country generally requires representative images annotated with plate locations and registration text. These data may be difficult to obtain for less frequently studied plate formats.
+Vision–language models (VLMs) provide a possible alternative when target-domain training data are limited. Through large-scale image–text pretraining, VLMs acquire visual recognition, text-reading, and instruction-following capabilities that can be applied to new tasks through prompting~\cite{radford2021learning,li2023blip,alayrac2022flamingo}. A VLM may therefore count and transcribe license plates directly from a complete image without target-specific training or explicit bounding-box annotations. Locally hosted VLMs also allow images to be processed without transmission to external cloud services. Nevertheless, license-plate recognition remains difficult for these models because registrations are short, non-semantic character sequences, and a single incorrect character can invalidate the complete prediction. VLMs may also omit distant plates, hallucinate plausible characters, or produce inconsistent plate counts~\cite{liu2024ocrbench}.
+Although YOLO-based ALPR has been studied extensively, direct system-level comparisons between conventional detector–OCR pipelines and locally hosted VLMs remain limited. Recent research has begun to examine VLMs as zero-shot alternatives for license-plate recognition\cite{tijjani2026evaluating}, but further evidence is needed for European plate formats, multi-plate scenes, and resource-constrained local deployment. Importantly, YOLO and VLMs are not compared as identical model types: YOLO performs localization, whereas a VLM can jointly count and transcribe plates. The relevant comparison is therefore between a complete YOLO–OCR pipeline and direct VLM-based recognition.
+This study evaluates these approaches under an inference-only setting in which no model is trained or fine-tuned on the target images. Its main contributions are:
+\begin{itemize}
+\item A controlled comparison of six locally hosted VLMs with a plate-specific YOLO11x detector combined with four OCR backends.
+
+\item An evaluation on 410 Serbian road-scene images containing 645 visible plates, including readable, unreadable, single-plate, multi-plate, and no-plate cases.
+
+\item A comparison of direct one-stage VLM recognition with a two-stage, count-conditioned prompting strategy.
+
+\item  A unified evaluation using exact-match accuracy, character error rate, readable-plate recall, plate-count accuracy, latency, and throughput.
+\end{itemize}
+
+The remainder of the paper is organized as follows. Section 2 reviews conventional ALPR approaches, YOLO-based detection, OCR methods, and VLMs. \textcolor{red}{Section 3 describes the dataset, evaluated models, inference configurations, and experimental environment. Section 4 presents the evaluation protocol and performance metrics. Section 5 reports and analyzes the experimental results. Section 6 discusses the principal findings, practical implications, and study limitations}. The paper ends with the conclusion.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Related Work}
+
+This section reviews the main methodological developments relevant to automatic license-plate recognition. It covers conventional detection techniques, YOLO-based localization, OCR and plate-recognition methods, and the recent use of vision–language models under limited target-domain data availability.
+
+\subsection{Conventional License-Plate Detection}
+
+Early automatic license-plate recognition systems relied on handcrafted image-processing techniques. Plate candidates were commonly identified using color thresholds, edge density, connected components, morphological operations, or combinations of these features. Geometric constraints, including the expected rectangular shape and aspect ratio of a plate, were then applied to reject false detections~\cite{du2013alpr}. These approaches were computationally efficient but sensitive to illumination changes, complex backgrounds, motion blur, and non-frontal viewing angles.
+
+Hsu et al.~\cite{hsu2013aolp} divided license-plate recognition into access-control, law-enforcement, and road-patrol scenarios, demonstrating that different acquisition conditions require different parameter configurations. This application dependence limits the transferability of conventional methods to unconstrained road scenes. Later work consequently introduced learning-based localization and rectification. Silva and Jung~\cite{silva2018unconstrained} developed a convolutional approach for detecting and rectifying distorted plates, while Xu et al.~\cite{xu2018ccpd} proposed a unified detection and recognition model together with the large-scale CCPD dataset. Although these developments improved robustness, they also increased dependence on representative, geographically relevant training data.
+
+\subsection{YOLO-Based Plate Detection}
+
+The YOLO architecture reformulated object detection as a single regression problem, enabling bounding boxes and class probabilities to be predicted in one forward pass~\cite{redmon2016yolo}. Its favorable speed--accuracy trade-off has made it a common detector in real-time ALPR systems. In this architecture, YOLO usually localizes the plate, after which a separate recognition model processes the detected crop.
+
+Laroca et al.~\cite{laroca2018robust} proposed a multi-stage YOLO-based system for vehicle detection, plate localization, and character recognition and introduced the UFPR-ALPR dataset for evaluation under realistic acquisition conditions. Their later layout-independent system combined YOLO detection, plate-layout classification, and recognition across datasets from several geographic regions~\cite{laroca2021efficient}. More recent studies have applied YOLOv8 to regional ALPR tasks, including the detection and recognition of Qatari plate layouts under adverse environmental conditions~\cite{alhasan2024yolov8}.
+
+These studies demonstrate the effectiveness of YOLO-based ALPR, particularly when sufficient domain-specific annotations are available. However, a generic YOLO checkpoint trained on datasets such as COCO does not contain a license-plate class. Successful deployment therefore normally requires a plate-specific checkpoint or additional fine-tuning. Furthermore, YOLO performs localization rather than transcription, meaning that its end-to-end performance must be evaluated together with the subsequent OCR component.
+
+\subsection{License-Plate Recognition and OCR}
+
+Following plate localization, the registration is commonly extracted using an OCR or plate-specific recognition model. Traditional OCR engines such as Tesseract combine image segmentation with statistical character recognition and language-model components~\cite{smith2007tesseract}. Although suitable for general printed text, these systems may struggle with small, blurred, oblique, or tightly spaced plate characters.
+
+Deep sequence-recognition methods reduced the dependence on explicit character segmentation. The convolutional recurrent neural network proposed by Shi et al.~\cite{shi2017crnn} combined convolutional feature extraction, recurrent sequence modeling, and connectionist temporal classification in an end-to-end architecture. LPRNet adapted this principle to license plates and directly predicted character sequences without preliminary character segmentation~\cite{zherzdev2018lprnet}. Wang et al.~\cite{wang2022highperforming} subsequently proposed a cascaded framework in which plate vertices are estimated for rectification before a dedicated convolutional network recognizes the registration.
+
+General-purpose deep OCR frameworks have also emphasized efficient deployment. PP-OCR, for example, combines lightweight text detection, orientation classification, and text recognition models~\cite{du2020ppocr}. Nevertheless, general OCR models do not necessarily exploit the restricted alphabet and layout rules of license plates, whereas plate-specific recognizers may generalize poorly across national formats. In a detector--recognizer pipeline, errors introduced during localization can propagate to downstream transcription \cite{li2019endtoend}; consequently, a missed or inaccurately cropped plate cannot be recovered by the recognition stage.
+
+\subsection{Vision--Language Models}
+
+Vision--language pretraining provides an alternative to task-specific detection and OCR. CLIP demonstrated that representations learned from large-scale image--text pairs can transfer to downstream tasks without dataset-specific training~\cite{radford2021clip}. Flamingo extended this concept to generative few-shot learning~\cite{alayrac2022flamingo}, while BLIP-2 connected pretrained image encoders with frozen large language models through a lightweight Querying Transformer~\cite{li2023blip2}. Visual instruction tuning, as investigated through the LLaVA framework, further enabled multimodal models to follow natural-language instructions and generate task-specific responses~\cite{liu2024llava}.
+
+Recent open-weight VLMs have increasingly targeted local and resource-efficient deployment. MiniCPM-V~\cite{yao2024minicpmv} emphasizes high-resolution perception and OCR capabilities in a compact model; Gemma 3~\cite{gemmateam2025gemma3} provides multimodal and multilingual capabilities across several model sizes; and Qwen3-VL~\cite{bai2025qwen3vl} supports dynamic visual processing, structured generation, and multimodal reasoning. These properties make VLMs potential zero-shot alternatives for situations in which target-domain bounding-box and transcription annotations are unavailable.
+
+However, general multimodal ability does not guarantee reliable license-plate recognition. OCRBench~\cite{liu2024ocrbench} identified continuing limitations in visual text recognition, multilingual text, and non-semantic character sequences. License plates are particularly demanding because they occupy small image regions and a single substituted, inserted, or deleted character may invalidate the complete result. A recent study compared several VLMs with a YOLO--OCR workflow using 88 Nigerian road-scene images~\cite{tijjani2026vlmplates}. Nevertheless, evidence remains limited for compact locally hosted VLMs, European plate formats, multi-plate images, and evaluations performed without target-domain fine-tuning. The present study addresses this gap through a controlled comparison of direct VLM recognition and a complete YOLO--OCR pipeline on the same Serbian image collection.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Dataset}
+\label{sec:Dataset}
+
+The availability, size, and annotation structure of license-plate datasets vary considerably across regions. This regional dependence is particularly relevant because plate layouts, character sets, fonts, and image-acquisition conditions directly affect the transferability of detection and recognition models.
+
+Table~\ref{tab:public_alpr_datasets} summarizes representative datasets commonly used for license-plate detection and recognition. The datasets differ not only in size but also in annotation granularity and accessibility. The comparison demonstrates a substantial geographic imbalance. Large and comprehensively annotated benchmarks are available for Chinese, Taiwanese, Brazilian, and selected European plate formats. Crucially, to the best of our knowledge, no established public Serbian license-plate dataset is available for reproducible ALPR research. In particular, no Serbian benchmark was identified that jointly provides verified plate-localization annotations, plate transcriptions, documented evaluation splits, and a peer-reviewed acquisition protocol. This absence limits the direct training and evaluation of models specifically adapted to Serbian plates.
+
+\begin{table}[H]
+\caption{Representative datasets for license-plate detection and recognition.}
+\label{tab:public_alpr_datasets}
+
+\begin{adjustwidth}{-\extralength}{0cm}
+
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\fulllength}{CCCCCC}
+\toprule
+\textbf{Dataset} &
+\textbf{Size} &
+\textbf{Region} &
+\textbf{Detection annotations} &
+\textbf{Text labels} &
+\textbf{Access} \\
+\midrule
+
+AOLP~\cite{hsu2013aolp}
+& 2,049 images
+& Taiwan
+& Plate bounding boxes
+& Full transcription
+& Public research benchmark \\
+
+OpenALPR-EU~\cite{openalpr2016benchmarks}
+& 108 images
+& Europe
+& Rectangular bounding boxes
+& Full transcription
+& Public GitHub repository \\
+
+UFPR-ALPR~\cite{laroca2018robust}
+& 4,500 images
+& Brazil
+& Vehicle, plate, and character bounding boxes
+& Full transcription
+& Public for research \\
+
+CCPD~\cite{xu2018ccpd}
+& $>$250,000 images
+& China
+& Bounding boxes and four plate vertices
+& Full transcription
+& Public, MIT license \\
+
+RodoSol-ALPR~\cite{laroca2022cross}
+& 20,000 images
+& Brazil/Mercosur
+& Four plate vertices
+& Full transcription
+& Academic, non-commercial; access on request \\
+
+UC3M-LP~\cite{ramajo2024dual}
+& 1,975 images; 2,547 plates
+& Spain
+& Polygon and bounding-box annotations
+& Partially anonymized transcription
+& Open repository, CC BY 4.0 \\
+
+\bottomrule
+\end{tabularx}
+
+\end{adjustwidth}
+\end{table}
+
+
+\subsection{Serbian License-Plate Dataset Used in This Study}
+
+To address this evaluation gap, we assembled a study-specific dataset containing 410 images of Serbian license plates. The images contain 645 visible plate instances, of which 446 are readable and assigned exact registration labels, while 199 are marked as visible but unreadable. The readable instances represent 285 distinct registration strings.
+
+Of the 410 images, 350 contain at least one readable plate, 50 contain visible plates for which no complete registration can be read, and 10 contain no license plate. Regarding scene composition, 260 images contain exactly one visible plate, whereas 140 contain between two and nine visible plates. Thus, the dataset covers negative examples, single-plate scenes, multi-plate scenes, and cases with unreadable registrations.
+
+Ground truth was defined at the image level. Each annotation records the number of visible plates and the exact transcription of every readable plate, while dedicated markers represent unreadable plates and images without plates. For images containing multiple plates, recognition is evaluated independently of their ordering.
+
+The dataset does not contain ground-truth bounding boxes. Consequently, it supports image-level plate-counting and end-to-end transcription evaluation, but it cannot be used to calculate isolated localization measures such as intersection over union or mean average precision. All images were used exclusively for evaluation; none were employed to train or fine-tune the compared YOLO, OCR, or vision--language models. This evaluation-only setting reflects the practical limited-data scenario considered in this study.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Results}
+\label{sec:Results}
+
+The models were evaluated using image-level end-to-end success, transcription accuracy, character error rate (CER), readable-plate recall, plate-count accuracy, and inference time. All approaches were tested without training or fine-tuning on the Serbian dataset.
+
+\subsection{Results on the Serbian Dataset}
+
+Table~\ref{tab:serbian_results} reports performance on the Serbian dataset. Strict denotes strict end-to-end success, EM denotes exact match, RR denotes readable-plate recall, and CA denotes plate-count accuracy. EM and CER are calculated over the 350 images containing readable registrations, whereas RR is calculated over 446 readable plate instances. All metrics except inference time are expressed as percentages.
+
+% \begin{table*}[ht]
+% \caption{Results on the Serbian dataset.}
+% \label{tab:serbian_results}
+% \centering
+% \scriptsize
+% \setlength{\tabcolsep}{5pt}
+% \begin{tabularx}{\textwidth}{@{}X c c c c c c@{}}
+% \toprule
+% \textbf{Approach} &
+% \textbf{Strict} &
+% \textbf{EM} &
+% \textbf{CER} &
+% \textbf{RR} &
+% \textbf{CA} &
+% \textbf{Time (s)} \\
+% \midrule
+% YOLO11x + FastPlateOCR
+% & \textbf{49.02} & \textbf{57.71} & \textbf{15.49}
+% & \textbf{61.43} & 71.71 & 0.139 \\
+
+% Qwen3-VL 8B Instruct
+% & 40.24 & 40.57 & 17.63
+% & 43.72 & \textbf{79.76} & 2.784 \\
+
+% Qwen3.5
+% & 32.20 & 31.71 & 24.30
+% & 33.18 & 76.34 & 2.449 \\
+
+% Ministral 3 14B
+% & 26.59 & 27.43 & 40.32
+% & 27.35 & 65.85 & 1.985 \\
+
+% Gemma 3 4B
+% & 25.61 & 32.00 & 31.61
+% & 29.15 & 50.98 & 1.929 \\
+
+% MiniCPM-V 8B
+% & 16.59 & 19.14 & 40.12
+% & 19.73 & 45.37 & 1.671 \\
+
+% GLM-OCR
+% & 12.44 & 10.29 & 56.25
+% & 11.88 & 28.78 & 1.061 \\
+
+% YOLO11x + PaddleOCR
+% & 12.44 & 7.43 & 51.16
+% & 8.97 & 71.71 & \textbf{0.131} \\
+
+% YOLO11x + Tesseract 5
+% & 8.05 & 0.57 & 90.19
+% & 0.45 & 71.71 & 0.293 \\
+
+% YOLO11x + EasyOCR
+% & 7.56 & 0.00 & 91.78
+% & 0.00 & 71.71 & 0.149 \\
+% \bottomrule
+% \end{tabularx}
+% \end{table*}
+
+
+\begin{table*}[ht]
+\caption{Results on the Serbian dataset.}
+\label{tab:serbian_results}
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Approach} &
+\textbf{Strict} &
+\textbf{EM} &
+\textbf{CER} &
+\textbf{RR} &
+\textbf{CA} &
+\textbf{Time (s)} \\
+\midrule
+
+YOLO11x + FastPlateOCR
+& \textbf{49.02}
+& \textbf{57.71}
+& \textbf{15.49}
+& \textbf{61.43}
+& 71.71
+& 0.139 \\
+
+Qwen3-VL 8B Instruct
+& 40.24
+& 40.57
+& 17.63
+& 43.72
+& \textbf{79.76}
+& 2.784 \\
+
+Qwen3.5
+& 32.20
+& 31.71
+& 24.30
+& 33.18
+& 76.34
+& 2.449 \\
+
+Ministral 3 14B
+& 26.59
+& 27.43
+& 40.32
+& 27.35
+& 65.85
+& 1.985 \\
+
+Gemma 3 4B
+& 25.61
+& 32.00
+& 31.61
+& 29.15
+& 50.98
+& 1.929 \\
+
+MiniCPM-V 8B
+& 16.59
+& 19.14
+& 40.12
+& 19.73
+& 45.37
+& 1.671 \\
+
+GLM-OCR
+& 12.44
+& 10.29
+& 56.25
+& 11.88
+& 28.78
+& 1.061 \\
+
+YOLO11x + PaddleOCR
+& 12.44
+& 7.43
+& 51.16
+& 8.97
+& 71.71
+& \textbf{0.131} \\
+
+YOLO11x + Tesseract 5
+& 8.05
+& 0.57
+& 90.19
+& 0.45
+& 71.71
+& 0.293 \\
+
+YOLO11x + EasyOCR
+& 7.56
+& 0.00
+& 91.78
+& 0.00
+& 71.71
+& 0.149 \\
+
+\bottomrule
+\end{tabular}
+
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Abbreviations:}
+Strict, strict end-to-end success;
+EM, exact match;
+CER, character error rate;
+RR, readable-plate recall;
+CA, plate-count accuracy.
+Time is the average inference time per image in seconds.
+All metrics except time are reported as percentages.
+\end{tablenotes}
+
+\end{table*}
+
+
+The ranking of the approaches depends on the evaluated task. YOLO11x with FastPlateOCR achieved the strongest transcription performance, while Qwen3-VL achieved the highest plate-count accuracy. This distinction suggests that the VLM benefits from reasoning over the complete scene when estimating the number of visible plates, whereas the specialized recognizer is more effective at resolving small alphanumeric details after localization.
+
+The paired comparison confirms that neither advantage results only from different subsets of easy images. YOLO11x with FastPlateOCR uniquely produced a strict correct result on 69 images for which Qwen3-VL failed, while Qwen3-VL uniquely succeeded on 33 images. For exact transcription, the corresponding numbers were 75 and 15 images. Conversely, Qwen3-VL uniquely predicted the correct plate count on 54 images, compared with 21 images for YOLO11x. The differences in strict success, exact transcription, and count accuracy were significant under the exact McNemar test ($p<0.001$), although the preferred approach changed with the evaluated metric.
+
+A more detailed analysis shows that the counting advantage of Qwen3-VL was concentrated primarily in single-plate scenes. For the 260 images containing one visible plate, Qwen3-VL achieved a count accuracy of 96.15\%, compared with 82.69\% for YOLO11x. However, both approaches obtained a count accuracy of only 50.00\% on the 140 multi-plate images. Therefore, the VLM advantage should not be interpreted as uniformly stronger counting in crowded scenes.
+
+Scene complexity also affected transcription. Among readable single-plate images, exact-match accuracy was 70.82\% for YOLO11x with FastPlateOCR and 50.64\% for Qwen3-VL. On multi-plate images, these values decreased to 31.62\% and 20.51\%, respectively. Strict success similarly decreased to 20.71\% for YOLO11x and 14.29\% for Qwen3-VL. These results indicate that errors accumulate rapidly when several plates must be localized, counted, and transcribed within the same image.
+
+The results on the 10 no-plate images provide a limited indication of false-positive behavior. YOLO11x correctly returned no plate in 90.00\% of these images, compared with 70.00\% for Qwen3-VL. However, this subset is too small to support a strong conclusion and should be expanded in future versions of the dataset.
+
+The difference between CER and exact match is also important. YOLO11x with FastPlateOCR and Qwen3-VL obtained relatively similar CER values of 15.49\% and 17.63\%, respectively, but their exact-match accuracies differed by 17.14 percentage points. This occurs because a prediction containing only one incorrect character contributes a relatively small CER but is considered entirely incorrect under exact matching. For applications such as access control or vehicle identification, exact match is consequently more representative of operational reliability than CER alone.
+
+The OCR backend had a larger effect than the detector configuration. All four YOLO11x combinations used the same detections and therefore obtained the same count accuracy of 71.71\%. Nevertheless, strict success ranged from 49.02\% with FastPlateOCR to 7.56\% with EasyOCR. The strong performance of FastPlateOCR indicates that recognition models trained specifically on license-plate text transfer more effectively than general-purpose OCR systems, even when none is adapted specifically to the Serbian dataset.
+
+Performance was also not determined solely by model size. Qwen3-VL 8B substantially outperformed Ministral 3 14B, while Gemma 3 4B achieved higher exact-match accuracy than several larger models. Multimodal pretraining, visual resolution handling, and the ability to follow structured recognition instructions therefore appear more important than parameter count alone.
+
+Aggregate plate totals can also conceal per-image counting errors. For example, Ministral 3 reported 643 plates, close to the ground-truth total of 645, but achieved a count accuracy of only 65.85\%. Overcounting in some images and undercounting in others can cancel at the dataset level; therefore, per-image count accuracy and MAE are more informative than the overall number of predicted plates.
+
+
+\subsection{External Validation}
+
+Table~\ref{tab:external_results} presents external validation on OpenALPR-EU and UC3M-LP. EU and UC denote OpenALPR-EU and UC3M-LP, respectively. OpenALPR-EU contains 108 images with readable registrations, while the evaluated UC3M-LP split contains 395 images and 491 plates. Because the UC3M-LP transcriptions are partially anonymized, only plate-count results are reported for that dataset. MAE denotes the mean absolute plate-count error, and the reported times are seconds per image.
+
+\begin{table*}[ht]
+\caption{External validation results.}
+\label{tab:external_results}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Approach} &
+\textbf{EU Strict} &
+\textbf{EU EM} &
+\textbf{EU CER} &
+\textbf{EU CA} &
+\textbf{UC CA} &
+\textbf{UC MAE} &
+\textbf{Time EU/UC} \\
+\midrule
+
+YOLO11x + FastPlateOCR
+& 85.19
+& \textbf{92.59}
+& \textbf{1.19}
+& 90.74
+& 88.10
+& 0.1443
+& \textbf{0.151/0.263} \\
+
+Qwen3-VL 8B Instruct
+& \textbf{87.04}
+& 90.74
+& 1.59
+& \textbf{94.44}
+& \textbf{95.44}
+& \textbf{0.0506}
+& 2.299/6.047 \\
+
+Qwen3.5
+& 71.30
+& 75.93
+& 4.23
+& 92.59
+& 93.42
+& 0.0810
+& 1.321/6.199 \\
+
+Ministral 3 14B
+& 75.00
+& 80.56
+& 3.57
+& 92.59
+& 71.90
+& 0.3342
+& 1.381/2.285 \\
+
+Gemma 3 4B
+& 70.37
+& 79.63
+& 3.17
+& 87.96
+& 78.48
+& 0.4582
+& 1.742/1.817 \\
+
+MiniCPM-V 8B
+& 56.48
+& 68.52
+& 6.60
+& 81.48
+& 66.33
+& 0.6278
+& 1.068/2.228 \\
+
+GLM-OCR
+& 64.81
+& 65.74
+& 12.04
+& 92.59
+& 82.78
+& 0.2354
+& 0.564/2.723 \\
+
+\bottomrule
+\end{tabular}
+
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Abbreviations:} EU, OpenALPR-EU; UC, UC3M-LP;
+Strict, strict end-to-end success; EM, exact match;
+CER, character error rate; CA, plate-count accuracy;
+MAE, mean absolute error. Time is the average inference time
+per image in seconds, reported as EU/UC.
+\end{tablenotes}
+
+\end{table*}
+
+
+The OpenALPR-EU results reproduce the same division observed on the Serbian dataset. Qwen3-VL obtained higher strict success and count accuracy, while YOLO11x with FastPlateOCR obtained higher transcription accuracy and a lower CER. The difference between their strict success rates was only 1.85 percentage points, indicating that both approaches perform competitively when each image contains a single, clearly defined European plate.
+
+The higher scores on OpenALPR-EU do not necessarily indicate that the models transfer better to non-Serbian plates. The dataset contains one fully readable plate per image and does not include the same proportion of unreadable, negative, and multi-plate cases as the Serbian dataset. The external results therefore primarily demonstrate that both approaches operate effectively under conventional single-plate conditions.
+
+The UC3M-LP results provide further evidence that Qwen3-VL is particularly effective at image-level plate counting. Its count accuracy of 95.44\% exceeded the 88.10\% obtained by YOLO11x, while its MAE was approximately three times lower. Qwen3.5 produced a similarly high count accuracy of 93.42\%, suggesting that the counting advantage is not limited to a single VLM. However, because transcription was not evaluated on UC3M-LP, these results cannot be used to infer recognition superiority on that dataset.
+
+The external evaluation also reveals model-dependent generalization. Ministral 3 achieved relatively strong OpenALPR-EU transcription results but considerably lower counting accuracy on UC3M-LP. Gemma 3 showed a similar decline. In contrast, Qwen3-VL and Qwen3.5 remained strong across both datasets. This suggests that evaluation on a single public benchmark may provide an incomplete representation of model robustness.
+
+\subsection{Accuracy--Efficiency Trade-Off}
+
+Accuracy must be considered together with computational cost. YOLO11x with FastPlateOCR required an average of 0.139~s per Serbian image, corresponding to approximately 431 images per minute. Qwen3-VL required 2.784~s per image, corresponding to approximately 22 images per minute. The conventional pipeline was therefore approximately 20 times faster while also providing higher Serbian transcription accuracy.
+
+The same difference was observed during external validation. YOLO11x with FastPlateOCR was approximately 15 times faster than Qwen3-VL on OpenALPR-EU and 23 times faster on UC3M-LP. Although GLM-OCR was the fastest VLM, its lower recognition accuracy illustrates that reduced latency alone does not provide a competitive operational solution.
+
+For applications requiring real-time processing, the YOLO11x and FastPlateOCR combination provides the stronger balance between transcription accuracy and speed. Qwen3-VL may be more attractive when labeled regional data are unavailable and image-level reasoning, flexible output, or plate counting is more important than throughput.
+
+\subsection{Discussion}
+
+The results do not identify a universal winner between the evaluated model families. Instead, they reveal complementary strengths. The specialized pipeline is more effective at precise character transcription, while the strongest VLMs are more reliable at determining whether a plate is present in relatively simple scenes. The VLM advantage decreases in multi-plate images, where both model families experience a substantial performance decline.
+
+This finding is relevant under limited data availability. A pretrained VLM can provide useful results without regional training data or a separate OCR configuration, but its flexibility does not automatically translate into reliable registration transcription. Conversely, the conventional approach can achieve stronger accuracy and substantially higher throughput when an appropriate plate-specific recognizer is available.
+
+The results also demonstrate that comparing only a YOLO detector with a VLM would be insufficient. End-to-end performance depends strongly on the recognizer following detection. The difference between FastPlateOCR and general-purpose OCR systems was considerably larger than the difference between several detector and VLM alternatives. Consequently, both localization and transcription components must be reported when comparing complete ALPR systems.
+
+Several limitations should be considered. First, the Serbian dataset does not contain ground-truth bounding boxes, so localization errors cannot be separated formally from recognition errors using IoU or mAP. Second, only 10 no-plate images are available, limiting the reliability of false-positive analysis. Third, repeated observations of some registrations may reduce the independence of individual samples. Finally, the UC3M-LP evaluation measures counting but not transcription. Future work should therefore expand the Serbian dataset, include bounding-box annotations, increase the number of negative and difficult examples, and report results on a larger independently collected test set.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Target-Domain Annotation Budget Study}
+\label{sec:TargetDomainAnnotationBudgetStudy}
+
+The preceding experiments compare pretrained systems without adaptation to the
+target evaluation images. To examine whether the relative advantage of a
+zero-shot vision--language model changes when target-domain annotations become
+available, we conducted a separate data-efficiency study on UC3M-LP. The study
+addresses the following question: how many target-domain localization
+annotations are required for a pretrained YOLO11x--OCR pipeline to match or
+surpass a zero-shot VLM? In this context, zero target-domain labels does not
+mean that either system was trained from scratch. YOLO11x, FastPlateOCR, and the
+VLMs were all pretrained; the annotation budget refers exclusively to labeled
+UC3M-LP images used for additional YOLO11x fine-tuning.
+
+UC3M-LP provides an official training split of 1,580 images and an official
+test split of 395 images containing 491 plates. We retained 158 images from the
+official training split as a fixed validation set, leaving 1,422 images in the
+fine-tuning pool. A deterministic ordering was generated once with random seed
+42, and nested prefixes of 50, 100, 150, 200, 400, 800, 1,200, and 1,422 images
+were used as the training subsets. These subsets contain 62, 125, 182, 247,
+525, 1,036, 1,572, and 1,858 annotated plate instances, respectively. Thus,
+each larger subset contains every image from the preceding smaller subset.
+
+Each fine-tuning run started independently from the same MorseTechLab YOLO11x
+license-plate checkpoint; weights were not carried from one annotation budget
+to the next. Training used 640-pixel inputs, a batch size of two, the AdamW
+optimizer, an initial learning rate of 0.001, at most 30 epochs, and early
+stopping with a patience of eight epochs. The checkpoint with the best fixed
+validation-set fitness was used for testing. FastPlateOCR
+\texttt{cct-s-v2-global-model} remained frozen, as did all VLMs. Consequently,
+changes in end-to-end YOLO--OCR performance reflect adaptation of the plate
+detector and the resulting changes in the plate crops supplied to the fixed OCR
+model. The official 395-image test split was not used for training, early
+stopping, or checkpoint selection.
+
+Figure~\ref{fig:uc3m_annotation_budget_workflow} summarizes the complete experimental workflow, from the nested UC3M-LP training subsets to independent YOLO11x fine-tuning, frozen OCR processing, fixed test-set evaluation, and comparison with zero-shot VLMs.
+
+\begin{figure*}[ht]
+\centering
+\includegraphics[width=\textwidth]{incremental_annotation/diagram.png}
+\caption{Overview of the incremental target-domain annotation-budget experiment on UC3M-LP. Independent YOLO11x models are fine-tuned at each annotation budget, combined with the frozen FastPlateOCR recognizer, evaluated on the fixed UC3M-LP test set, and compared with zero-shot VLM predictions.}
+\label{fig:uc3m_annotation_budget_workflow}
+\end{figure*}
+
+Because every test registration in UC3M-LP contains at least one
+GDPR-anonymized character, full-string exact match, CER, and conventional
+readable-plate recall are not defined. We therefore report known-character
+recall (KCR), calculated over the 2,458 visible labeled characters, and masked
+pattern compatibility (MPC), which requires a prediction to have the correct
+length and to match every visible character while treating anonymized
+positions as wildcards. Plate-count accuracy (CA) and mean absolute count error
+(MAE) measure end-to-end detection behavior. Localization is evaluated with
+precision, recall, and F1 at an intersection-over-union threshold of 0.50,
+image-level AP50, and mean IoU over matched detections.
+
+\begin{table*}[ht]
+\caption{End-to-end performance as the UC3M-LP target-domain annotation budget
+increases. The $N=0$ row denotes the original pretrained YOLO11x checkpoint
+without UC3M-LP fine-tuning. CA, KCR, and MPC are percentages; MAE is plates per
+image. Full-string exact match and CER are unavailable because all 491 test
+plates contain anonymized characters.}
+\label{tab:uc3m_annotation_budget_end_to_end}
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Training images} &
+\textbf{Annotated plates} &
+\textbf{CA} &
+\textbf{MAE} &
+\textbf{KCR} &
+\textbf{MPC} \\
+\midrule
+0     & 0     & 88.10 & 0.1443 & 88.49 & 1.43 \\
+50    & 62    & 86.33 & 0.1595 & 93.33 & 1.43 \\
+100   & 125   & 82.78 & 0.2127 & 93.90 & 1.02 \\
+150   & 182   & 87.85 & 0.1418 & 95.44 & 0.81 \\
+200   & 247   & 90.13 & 0.1139 & 95.08 & 0.81 \\
+400   & 525   & 88.61 & 0.1291 & 96.75 & 1.22 \\
+800   & 1,036 & 90.63 & 0.1114 & 96.75 & 0.81 \\
+1,200 & 1,572 & \textbf{91.65} & \textbf{0.0937} & 96.66 & 0.81 \\
+1,422 & 1,858 & \textbf{91.65} & \textbf{0.0937} & \textbf{97.07} & 0.61 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/end_to_end_learning_curves.pdf}
+\caption{End-to-end UC3M-LP learning curves for YOLO11x with frozen
+FastPlateOCR. The horizontal references are zero-shot Qwen3-VL results on the
+same fixed test split. For known-character recall, the narrow reference band
+spans the one-stage and two-stage Qwen3-VL results. The evaluated annotation
+budgets are shown at equal horizontal spacing; their numeric sizes are given by
+the tick labels.}
+\label{fig:uc3m_end_to_end_learning_curves}
+\end{figure*}
+
+Table~\ref{tab:uc3m_annotation_budget_end_to_end} and
+Figure~\ref{fig:uc3m_end_to_end_learning_curves} show that localization
+adaptation affects counting and transcription differently. With only 50
+fine-tuning images, known-character recall increased by 4.84 percentage points,
+from 88.49\% to 93.33\%. However, count accuracy decreased from 88.10\% to
+86.33\%. At 100 images, the detector reached a localization recall of 95.32\%
+but a precision of only 86.51\%, and count accuracy decreased further to
+82.78\%. These results indicate that very small fine-tuning subsets initially
+favor detector sensitivity: more true plates are localized and passed to the
+OCR model, but additional false-positive crops reduce image-level count
+accuracy.
+
+The balance improved once 200 labeled images, corresponding to 247 plate
+annotations, were available. At this budget, count accuracy reached 90.13\%,
+exceeding the original checkpoint, while localization F1 increased to 94.29\%.
+Known-character recall was not monotonic at every adjacent budget, but it
+reached 96.75\% with 400 images. This is the first observed point at which the
+YOLO11x--FastPlateOCR pipeline numerically exceeded both the 95.97\% one-stage
+and 96.01\% two-stage known-character recall of Qwen3-VL. In contrast, count
+accuracy remained below the Qwen3-VL one-stage result of 95.44\% at every
+fine-tuning budget.
+
+\begin{table*}[ht]
+\caption{Localization performance of the independently fine-tuned YOLO11x
+detectors on the fixed UC3M-LP test split. All values are percentages.}
+\label{tab:uc3m_annotation_budget_localization}
+\centering
+\small
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Training images} &
+\textbf{Precision@0.50} &
+\textbf{Recall@0.50} &
+\textbf{F1@0.50} &
+\textbf{AP50} &
+\textbf{Mean matched IoU} \\
+\midrule
+0     & 90.17 & 85.95 & 88.01 & 83.87 & 68.11 \\
+50    & 89.00 & 93.89 & 91.38 & 92.42 & 84.34 \\
+100   & 86.51 & 95.32 & 90.70 & 94.52 & 88.51 \\
+150   & 90.44 & 96.33 & 93.29 & 95.66 & 89.71 \\
+200   & 92.72 & 95.93 & 94.29 & 95.42 & 89.82 \\
+400   & 90.60 & 98.17 & 94.23 & 97.66 & 90.78 \\
+800   & 92.03 & \textbf{98.78} & 95.28 & 98.42 & 91.48 \\
+1,200 & \textbf{94.14} & 98.17 & 96.11 & 97.91 & 92.29 \\
+1,422 & 93.63 & \textbf{98.78} & \textbf{96.13} & \textbf{98.43} & \textbf{92.49} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[ht]
+\centering
+\includegraphics[width=\textwidth]{figures/localization_learning_curves.pdf}
+\caption{Localization performance as the number of labeled UC3M-LP training
+images increases. The $N=0$ point is the original plate-specific checkpoint;
+the evaluated annotation budgets are displayed at equal horizontal spacing.}
+\label{fig:uc3m_localization_learning_curves}
+\end{figure*}
+
+The localization results in Table~\ref{tab:uc3m_annotation_budget_localization}
+and Figure~\ref{fig:uc3m_localization_learning_curves} demonstrate that most of
+the adaptation benefit came from improved recall and box quality. Relative to
+the original detector, the final 1,422-image checkpoint increased localization
+recall by 12.83 percentage points, F1 by 8.12 points, AP50 by 14.56 points, and
+mean matched IoU by 24.38 points. The corresponding precision increase was more
+moderate at 3.46 points. AP50 was already 98.42\% at 800 images and reached
+98.43\% at 1,422 images, indicating that ranking and localization quality had
+largely saturated by the 800-image budget. Between 800 and 1,422 images,
+known-character recall increased by only 0.32 points and count accuracy by 1.02
+points, further suggesting diminishing returns.
+
+At the complete 1,422-image budget, YOLO11x with FastPlateOCR achieved 91.65\%
+count accuracy and 97.07\% known-character recall. Qwen3-VL one-stage retained
+higher count accuracy at 95.44\%. In a paired comparison, Qwen3-VL alone
+predicted the correct count on 23 images for which the final YOLO pipeline was
+incorrect, whereas the reverse occurred on eight images; the exact McNemar
+test gave $p=0.0107$. Thus, the remaining counting advantage of Qwen3-VL was
+statistically detectable on this test split. The final YOLO pipeline
+numerically exceeded Qwen3-VL one-stage known-character recall by 1.10
+percentage points. However, a paired image-level bootstrap with 20,000
+resamples produced a 95\% interval from $-0.25$ to $2.50$ percentage points.
+The interval includes zero, so this numerical text crossover should not be
+interpreted as conclusive statistical superiority.
+
+Known-character recall must also be interpreted together with masked pattern
+compatibility. Although fine-tuning increased recovery of visible characters,
+MPC remained between 0.61\% and 1.43\% and did not improve relative to the
+original checkpoint. KCR awards partial credit for correctly recovered visible
+characters, whereas MPC requires a complete length-consistent prediction with
+every visible position correct. The difference demonstrates that high partial
+character recovery does not imply reliable full-registration transcription.
+Because the anonymized UC3M-LP labels do not permit conventional exact-match or
+CER evaluation, no claim about complete registration accuracy is made from
+this experiment.
+
+Overall, the annotation-budget study identifies a task-dependent crossover
+rather than a universal winner. Qwen3-VL provides the stronger solution when
+no UC3M-LP annotations are available and image-level plate counting is the
+primary objective. Fine-tuning the plate-specific YOLO detector with a few
+hundred target-domain localization annotations substantially improves
+localization and visible-character recovery, while retaining the efficiency of
+the conventional detector--OCR architecture. Even with the full fine-tuning
+pool, however, the adapted pipeline did not match the zero-shot VLM's count
+accuracy. The appropriate choice therefore depends jointly on annotation
+availability and the operational metric: zero-shot scene-level counting favors
+the VLM, whereas target-adapted localization and partial character recovery
+favor the conventional pipeline once several hundred bounding-box annotations
+are available.
+
+These findings are descriptive results from one deterministic nested subset
+order and one training seed per budget. The non-monotonic behavior at several
+adjacent budgets shows that subset composition and optimization variability
+remain relevant, particularly in the smallest-data regime. Repeated training
+with multiple subset orders and random seeds would be required to estimate
+training-set variance and to make a general claim about the precise crossover
+budget. Furthermore, both compared systems incorporate substantial prior
+training, only the detector was adapted, and UC3M-LP represents one national
+plate domain. The observed crossover should consequently be interpreted as a
+case-study result rather than a universal annotation threshold for ALPR.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusion}
+
+...
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{6pt} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Supplementary
+% \supplementary{The following supporting information can be downloaded at: \linksupplementary{s1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\authorcontributions{
+	Conceptualization, J.T., M.D., V.J. and M.C.; methodology, J.T., M.D. and M.C.; software, J.T. and M.D.; validation, V.J. and M.C.; formal analysis, J.T., M.D., A.I., V.J. and M.C.; investigation, J.T., M.D., V.J. and M.C.; resources, A.I.; data curation, J.T., M.D. and A.I.; writing---original draft preparation, J.T., M.D., V.J. and M.C.; writing---review and editing, J.T., M.D., V.J. and M.C.; visualization, J.T. and M.D.; supervision, M.C.; project administration, J.T., M.D., and M.C.; funding acquisition, M.C. All authors have read and approved the final manuscript.
+}
+
+\funding{\textcolor{red}{This work was partially financially supported by the Ministry of Science, Technological Development and Innovation of the Republic of Serbia under contract number: 451-03-137/2025-03/200103}. The research was partially conducted in the premises of the Palace of Science, Miodrag Kostić Endowment.}
+
+\institutionalreview{
+    Not applicable.
+}
+
+\dataavailability{
+    All applications and datasets used in this research are available upon reasonable request to the corresponding author.
+} 
+
+\acknowledgments{
+    Not applicable.
+}
+
+\conflictsofinterest{
+	The authors declare that they have no conflict of interest.
+} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\abbreviations{Abbreviations}{
+The following abbreviations are used in this manuscript:
+\\
+
+\noindent 
+\begin{tabular}{@{}ll}
+LLM & Large Language Model\\
+\end{tabular}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Optional
+\begin{comment}
+\appendixtitles{yes}
+\appendixstart
+\appendix
+
+\section[\appendixname~\thesection]{Implementation Details}
+\label{appendix:implementation-details}
+
+This appendix provides details of the experimental setup, CUDA kernel implementations, compiler configuration, and execution parameters used in the study. These details are included for reproducibility and are separated from the main text to maintain clarity of the Results section.
+
+\end{comment}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\isPreprints{}{% This command is only used for ``preprints''.
+\begin{adjustwidth}{-\extralength}{0cm}
+%} % If the paper is ``preprints'', please uncomment this parenthesis.
+%\printendnotes[custom] % Un-comment to print a list of endnotes
+
+\reftitle{References}
+
+% Please provide either the correct journal abbreviation (e.g. according to the “List of Title Word Abbreviations” http://www.issn.org/services/online-services/access-to-the-ltwa/) or the full name of the journal.
+% Citations and References in Supplementary files are permitted provided that they also appear in the reference list here. 
+
+%=====================================
+% References, variant A: external bibliography
+%=====================================
+\externalbibliography{yes}
+\bibliography{literature}
+
+%=====================================
+% References, variant B: internal bibliography
+%=====================================
+
+% --- Paste inside \begin{thebibliography}{999} ... \end{thebibliography} ---
+
+
+% If authors have biography, please use the format below
+%\section*{Short Biography of Authors}
+%\bio
+%{\raisebox{-0.35cm}{\includegraphics[width=3.5cm,height=5.3cm,clip,keepaspectratio]{Definitions/author1.pdf}}}
+%{\textbf{Firstname Lastname} Biography of first author}
+%
+%\bio
+%{\raisebox{-0.35cm}{\includegraphics[width=3.5cm,height=5.3cm,clip,keepaspectratio]{Definitions/author2.jpg}}}
+%{\textbf{Firstname Lastname} Biography of second author}
+
+% For the MDPI journals use author-date citation, please follow the formatting guidelines on http://www.mdpi.com/authors/references
+% To cite two works by the same author:~\citeauthor{ref-journal-1a} (\citeyear{ref-journal-1a},~\citeyear{ref-journal-1b}). This produces: Whittaker (1967, 1975)
+% To cite two works by the same author with specific pages:~\citeauthor{ref-journal-3a} (\citeyear{ref-journal-3a}, p. 328;~\citeyear{ref-journal-3b}, p.475). This produces: Wong (1999, p. 328; 2000, p. 475)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% for journal Sci
+%\reviewreports{\\
+%Reviewer 1 comments and authors’ response\\
+%Reviewer 2 comments and authors’ response\\
+%Reviewer 3 comments and authors’ response
+%}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\PublishersNote{}
+%\isPreprints{}{% This command is only used for ``preprints''.
+\end{adjustwidth}
+%} % If the paper is ``preprints'', please uncomment this parenthesis.
+\end{document}
