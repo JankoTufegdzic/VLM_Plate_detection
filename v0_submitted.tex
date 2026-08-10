@@ -462,52 +462,52 @@ YOLO11x + FastPlateOCR
 & 90.74
 & 88.10
 & 0.1443
-& \textbf{0.151 / 0.263} \\
+& \textbf{0.172 / 0.277} \\
 
 Qwen3-VL 8B Instruct
-& \textbf{87.04}
+& \textbf{86.39}
 & 90.74
-& 1.59
-& \textbf{94.44}
-& \textbf{95.44}
-& \textbf{0.0506}
-& 2.299 /6.047 \\
+& 1.69
+& 93.80
+& \textbf{95.29}
+& \textbf{0.0521}
+& 2.290 / 6.075 \\
 
 Qwen3.5
-& 71.30
-& 75.93
-& 4.23
-& 92.59
-& 93.42
-& 0.0810
-& 1.321/6.199 \\
+& 72.87
+& 76.39
+& 4.81
+& \textbf{94.72}
+& 92.61
+& 0.0848
+& 1.316 / 6.221 \\
 
 Ministral 3 14B
-& 75.00
-& 80.56
-& 3.57
-& 92.59
-& 71.90
-& 0.3342
-& 1.381/2.285 \\
+& 75.09
+& 80.65
+& 3.61
+& 92.50
+& 70.00
+& 0.3511
+& 1.416 / 2.295 \\
 
 Gemma 3 4B
-& 70.37
-& 79.63
-& 3.17
-& 87.96
-& 78.48
-& 0.4582
-& 1.742/1.817 \\
+& 70.00
+& 79.07
+& 3.56
+& 88.70
+& 79.09
+& 0.4499
+& 1.814 / 1.807 \\
 
 MiniCPM-V 8B
-& 56.48
-& 68.52
-& 6.60
-& 81.48
-& 66.33
-& 0.6278
-& 1.068/2.228 \\
+& 57.87
+& 69.07
+& 5.90
+& 81.11
+& 64.46
+& 0.5975
+& 1.178 / 2.268 \\
 
 GLM-OCR
 & 64.81
@@ -516,7 +516,7 @@ GLM-OCR
 & 92.59
 & 82.78
 & 0.2354
-& 0.564/2.723 \\
+& 0.487 / 2.752 \\
 
 \bottomrule
 \end{tabular}
@@ -533,19 +533,19 @@ per image in seconds, reported as EU/UC.
 \end{table*}
 
 
-The OpenALPR-EU results reproduce the same division observed on the Serbian dataset. Qwen3-VL obtained higher strict success and count accuracy, while YOLO11x with FastPlateOCR obtained higher transcription accuracy and a lower CER. The difference between their strict success rates was only 1.85 percentage points, indicating that both approaches perform competitively when each image contains a single, clearly defined European plate.
+\textcolor{blue}{The OpenALPR-EU results reproduce the task-dependent division observed on the Serbian dataset. Qwen3-VL achieved the highest strict success at 86.39\%, while Qwen3.5 achieved the highest count accuracy at 94.72\%. YOLO11x with FastPlateOCR retained the highest exact-match accuracy and the lowest CER. The strict-success difference between Qwen3-VL and YOLO11x with FastPlateOCR was only 1.20 percentage points, indicating that both approaches perform competitively when each image contains a single, clearly defined European plate.}
 
 The higher scores on OpenALPR-EU do not necessarily indicate that the models transfer better to non-Serbian plates. The dataset contains one fully readable plate per image and does not include the same proportion of unreadable, negative, and multi-plate cases as the Serbian dataset. The external results therefore primarily demonstrate that both approaches operate effectively under conventional single-plate conditions.
 
-The UC3M-LP results provide further evidence that Qwen3-VL is particularly effective at image-level plate counting. Its count accuracy of 95.44\% exceeded the 88.10\% obtained by YOLO11x, while its MAE was approximately three times lower. Qwen3.5 produced a similarly high count accuracy of 93.42\%, suggesting that the counting advantage is not limited to a single VLM. However, because transcription was not evaluated on UC3M-LP, these results cannot be used to infer recognition superiority on that dataset.
+\textcolor{blue}{The UC3M-LP results provide further evidence that Qwen3-VL is particularly effective at image-level plate counting. Its count accuracy of 95.29\% exceeded the 88.10\% obtained by YOLO11x, while its MAE of 0.0521 was approximately one third of the YOLO11x value of 0.1443. Qwen3.5 also achieved a high count accuracy of 92.61\%, suggesting that the counting advantage is not limited to a single VLM. However, because full-string transcription cannot be evaluated on the anonymized UC3M-LP labels, these results cannot be used to infer recognition superiority on that dataset.}
 
-The external evaluation also reveals model-dependent generalization. Ministral 3 achieved relatively strong OpenALPR-EU transcription results but considerably lower counting accuracy on UC3M-LP. Gemma 3 showed a similar decline. In contrast, Qwen3-VL and Qwen3.5 remained strong across both datasets. This suggests that evaluation on a single public benchmark may provide an incomplete representation of model robustness.
+\textcolor{blue}{The external evaluation also reveals model-dependent generalization. Ministral 3 achieved relatively strong OpenALPR-EU transcription results but only 70.00\% count accuracy on UC3M-LP, and Gemma 3 showed a similar cross-dataset decline. In contrast, Qwen3-VL maintained high count accuracy on both datasets. Qwen3.5 achieved the highest OpenALPR-EU count accuracy and remained competitive on UC3M-LP, although its OpenALPR-EU transcription accuracy was lower than that of Qwen3-VL and YOLO11x with FastPlateOCR. This suggests that evaluation on a single public benchmark may provide an incomplete representation of model robustness.}
 
 \subsection{Accuracy--Efficiency Trade-Off}
 
 Accuracy must be considered together with computational cost. YOLO11x with FastPlateOCR required an average of \textcolor{blue}{0.172~s} per Serbian image, corresponding to approximately 349 images per minute. Qwen3-VL required \textcolor{blue}{2.785~s} per image, corresponding to approximately 22 images per minute. The conventional pipeline was therefore approximately \textcolor{blue}{16} times faster while also providing higher Serbian transcription accuracy.
 
-The same difference was observed during external validation. YOLO11x with FastPlateOCR was approximately 15 times faster than Qwen3-VL on OpenALPR-EU and 23 times faster on UC3M-LP. Although GLM-OCR was the fastest VLM, its lower recognition accuracy illustrates that reduced latency alone does not provide a competitive operational solution.
+\textcolor{blue}{The same difference was observed during external validation. YOLO11x with FastPlateOCR was approximately 13 times faster than Qwen3-VL on OpenALPR-EU and 22 times faster on UC3M-LP. GLM-OCR was the fastest VLM on OpenALPR-EU, while Gemma 3 was the fastest VLM on UC3M-LP; however, neither matched the speed of the YOLO11x pipeline, and their lower task accuracy illustrates that reduced latency alone does not provide a competitive operational solution.}
 
 For applications requiring real-time processing, the YOLO11x and FastPlateOCR combination provides the stronger balance between transcription accuracy and speed. Qwen3-VL may be more attractive when labeled regional data are unavailable and image-level reasoning, flexible output, or plate counting is more important than throughput.
 
@@ -634,7 +634,7 @@ the tick labels.}
 
 Table~\ref{tab:uc3m_annotation_budget_end_to_end} and Figure~\ref{fig:uc3m_end_to_end_learning_curves} show that localization adaptation affects counting and transcription differently. With only 50 fine-tuning images, known-character recall increased by 4.84 percentage points, from 88.49\% to 93.33\%. However, count accuracy decreased from 88.10\% to 86.33\%. At 100 images, the detector reached a localization recall of 95.32\% but a precision of only 86.51\%, and count accuracy decreased further to 82.78\%. These results indicate that very small fine-tuning subsets initially favor detector sensitivity: more true plates are localized and passed to the OCR model, but additional false-positive crops reduce image-level count accuracy.
 
-The balance improved once 200 labeled images, corresponding to 247 plate annotations, were available. At this budget, count accuracy reached 90.13\%, exceeding the original checkpoint, while localization F1 increased to 94.29\%. Known-character recall was not monotonic at every adjacent budget, but it reached 96.75\% with 400 images. This is the first observed point at which the YOLO11x--FastPlateOCR pipeline numerically exceeded both the 95.97\% one-stage and 96.01\% two-stage known-character recall of Qwen3-VL. In contrast, count accuracy remained below the Qwen3-VL one-stage result of 95.44\% at every fine-tuning budget.
+The balance improved once 200 labeled images, corresponding to 247 plate annotations, were available. At this budget, count accuracy reached 90.13\%, exceeding the original checkpoint, while localization F1 increased to 94.29\%. Known-character recall was not monotonic at every adjacent budget, but it reached 96.75\% with 400 images. This is the first observed point at which the YOLO11x--FastPlateOCR pipeline numerically exceeded both the \textcolor{blue}{95.96\%} one-stage and 96.01\% two-stage known-character recall of Qwen3-VL. In contrast, count accuracy remained below the Qwen3-VL one-stage result of \textcolor{blue}{95.29\%} at every fine-tuning budget.
 
 \begin{table*}[ht]
 \caption{Localization performance of the independently fine-tuned YOLO11x
@@ -676,7 +676,7 @@ the evaluated annotation budgets are displayed at equal horizontal spacing.}
 
 The localization results in Table~\ref{tab:uc3m_annotation_budget_localization} and Figure~\ref{fig:uc3m_localization_learning_curves} demonstrate that most of the adaptation benefit came from improved recall and box quality. Relative to the original detector, the final 1,422-image checkpoint increased localization recall by 12.83 percentage points, F1 by 8.12 points, AP50 by 14.56 points, and mean matched IoU by 24.38 points. The corresponding precision increase was more moderate at 3.46 points. AP50 was already 98.42\% at 800 images and reached 98.43\% at 1,422 images, indicating that ranking and localization quality had largely saturated by the 800-image budget. Between 800 and 1,422 images, known-character recall increased by only 0.32 points and count accuracy by 1.02 points, further suggesting diminishing returns.
 
-At the complete 1,422-image budget, YOLO11x with FastPlateOCR achieved 91.65\% count accuracy and 97.07\% known-character recall. Qwen3-VL one-stage retained higher count accuracy at 95.44\%. In a paired comparison, Qwen3-VL alone predicted the correct count on 23 images for which the final YOLO pipeline was incorrect, whereas the reverse occurred on eight images; the exact McNemar test gave $p=0.0107$. Thus, the remaining counting advantage of Qwen3-VL was statistically detectable on this test split. The final YOLO pipeline numerically exceeded Qwen3-VL one-stage known-character recall by 1.10 percentage points. However, a paired image-level bootstrap with 20,000 resamples produced a 95\% interval from $-0.25$ to $2.50$ percentage points. The interval includes zero, so this numerical text crossover should not be interpreted as conclusive statistical superiority. Inference time remained essentially unchanged across annotation budgets, ranging from 0.2424 to 0.2449 s per image, indicating that detector fine-tuning improved accuracy without materially affecting deployment-time computational cost.
+\textcolor{blue}{At the complete 1,422-image budget, YOLO11x with FastPlateOCR achieved 91.65\% count accuracy and 97.07\% known-character recall. Qwen3-VL one-stage retained higher count accuracy at 95.29\%, a difference of 3.64 percentage points. Conversely, the final YOLO pipeline numerically exceeded the 95.96\% one-stage known-character recall of Qwen3-VL by 1.11 points. These results reinforce the task-dependent crossover: the VLM retained the advantage in image-level counting, while the adapted conventional pipeline achieved higher partial character recovery. Inference time remained essentially unchanged across annotation budgets, ranging from 0.2424 to 0.2449 s per image, indicating that detector fine-tuning improved accuracy without materially affecting deployment-time computational cost.}
 
 Known-character recall must also be interpreted together with masked pattern compatibility. Although fine-tuning increased recovery of visible characters, MPC remained between 0.61\% and 1.43\% and did not improve relative to the original checkpoint. KCR awards partial credit for correctly recovered visible characters, whereas MPC requires a complete length-consistent prediction with every visible position correct. The difference demonstrates that high partial character recovery does not imply reliable full-registration transcription. Because the anonymized UC3M-LP labels do not permit conventional exact-match or CER evaluation, no claim about complete registration accuracy is made from this experiment.
 
