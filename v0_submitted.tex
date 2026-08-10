@@ -429,9 +429,6 @@ Performance was also not determined solely by model size. Qwen3-VL 8B substantia
 \textcolor{blue}{Aggregate plate totals can also conceal per-image counting errors. For example, Ministral 3 predicted approximately 645 plates in aggregate, closely matching the ground-truth total, but achieved a count accuracy of only 65.10\%. Overcounting in some images and undercounting in others can cancel at the dataset level; therefore, per-image count accuracy is more informative than the overall number of predicted plates.}
 
 
-
-
-
 \subsection{External Validation}
 
 Table~\ref{tab:external_results} presents external validation on OpenALPR-EU and UC3M-LP. EU and UC denote OpenALPR-EU and UC3M-LP, respectively. OpenALPR-EU contains 108 images with readable registrations, while the evaluated UC3M-LP split contains 395 images and 491 plates. Because the UC3M-LP transcriptions are partially anonymized, only plate-count results are reported for that dataset. MAE denotes the mean absolute plate-count error, and the reported times are seconds per image.
@@ -635,6 +632,7 @@ the tick labels.}
 Table~\ref{tab:uc3m_annotation_budget_end_to_end} and Figure~\ref{fig:uc3m_end_to_end_learning_curves} show that localization adaptation affects counting and transcription differently. With only 50 fine-tuning images, known-character recall increased by 4.84 percentage points, from 88.49\% to 93.33\%. However, count accuracy decreased from 88.10\% to 86.33\%. At 100 images, the detector reached a localization recall of 95.32\% but a precision of only 86.51\%, and count accuracy decreased further to 82.78\%. These results indicate that very small fine-tuning subsets initially favor detector sensitivity: more true plates are localized and passed to the OCR model, but additional false-positive crops reduce image-level count accuracy.
 
 The balance improved once 200 labeled images, corresponding to 247 plate annotations, were available. At this budget, count accuracy reached 90.13\%, exceeding the original checkpoint, while localization F1 increased to 94.29\%. Known-character recall was not monotonic at every adjacent budget, but it reached 96.75\% with 400 images. This is the first observed point at which the YOLO11x--FastPlateOCR pipeline numerically exceeded both the \textcolor{blue}{95.96\%} one-stage and 96.01\% two-stage known-character recall of Qwen3-VL. In contrast, count accuracy remained below the Qwen3-VL one-stage result of \textcolor{blue}{95.29\%} at every fine-tuning budget.
+
 
 \begin{table*}[ht]
 \caption{Localization performance of the independently fine-tuned YOLO11x
