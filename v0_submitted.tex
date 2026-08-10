@@ -420,13 +420,16 @@ All metrics except time are reported as percentages.
 
 \textcolor{blue}{The results on the 10 no-plate images provide only a limited indication of false-positive behavior. YOLO11x correctly returned no plate in nine images, while Qwen3-VL produced more false-positive plate predictions. This subset is too small to support a strong comparative conclusion and should be expanded in future versions of the dataset.}
 
-The difference between CER and exact match is also important. YOLO11x with FastPlateOCR and Qwen3-VL obtained relatively similar CER values of 15.49\% and \textcolor{blue}{17.51\%}, respectively, but their exact-match accuracies differed by \textcolor{blue}{17.40 percentage points}. This occurs because a prediction containing only one incorrect character contributes a relatively small CER but is considered entirely incorrect under exact matching. For applications such as access control or vehicle identification, exact match is consequently more representative of operational reliability than CER alone.
+The difference between CER and exact match is also important. YOLO11x with FastPlateOCR and Qwen3-VL obtained relatively similar CER values of 15.49\% and \textcolor{blue}{17.51\%}, respectively, but their exact-match accuracies differed by \textcolor{blue}{17.40\%}. This occurs because a prediction containing only one incorrect character contributes a relatively small CER but is considered entirely incorrect under exact matching. For applications such as access control or vehicle identification, exact match is consequently more representative of operational reliability than CER alone.
 
 The OCR backend had a larger effect than the detector configuration. All four YOLO11x combinations used the same detections and therefore obtained the same count accuracy of 71.71\%. Nevertheless, strict success ranged from 49.02\% with FastPlateOCR to 7.56\% with EasyOCR. The strong performance of FastPlateOCR indicates that recognition models trained specifically on license-plate text transfer more effectively than general-purpose OCR systems, even when none is adapted specifically to the Serbian dataset.
 
 Performance was also not determined solely by model size. Qwen3-VL 8B substantially outperformed Ministral 3 14B, while Gemma 3 4B achieved higher exact-match accuracy than several larger models. Multimodal pretraining, visual resolution handling, and the ability to follow structured recognition instructions therefore appear more important than parameter count alone.
 
 \textcolor{blue}{Aggregate plate totals can also conceal per-image counting errors. For example, Ministral 3 predicted approximately 645 plates in aggregate, closely matching the ground-truth total, but achieved a count accuracy of only 65.10\%. Overcounting in some images and undercounting in others can cancel at the dataset level; therefore, per-image count accuracy is more informative than the overall number of predicted plates.}
+
+
+
 
 
 \subsection{External Validation}
@@ -547,6 +550,7 @@ The same difference was observed during external validation. YOLO11x with FastPl
 For applications requiring real-time processing, the YOLO11x and FastPlateOCR combination provides the stronger balance between transcription accuracy and speed. Qwen3-VL may be more attractive when labeled regional data are unavailable and image-level reasoning, flexible output, or plate counting is more important than throughput.
 
 \subsection{Discussion}
+
 
 \textcolor{blue}{The results do not identify a universal winner between the evaluated model families. Instead, they reveal complementary strengths. The specialized pipeline is more effective at precise character transcription, while the strongest VLM achieved higher image-level plate-count accuracy, particularly in single-plate scenes. This counting advantage did not extend to multi-plate images, where both model families experienced a substantial performance decline.}
 
@@ -679,7 +683,6 @@ Known-character recall must also be interpreted together with masked pattern com
 Overall, the annotation-budget study identifies a task-dependent crossover rather than a universal winner. Qwen3-VL provides the stronger solution when no UC3M-LP annotations are available and image-level plate counting is the primary objective. Fine-tuning the plate-specific YOLO detector with a few hundred target-domain localization annotations substantially improves localization and visible-character recovery, while retaining the efficiency of the conventional detector--OCR architecture. Even with the full fine-tuning pool, however, the adapted pipeline did not match the zero-shot VLM's count accuracy. The appropriate choice therefore depends jointly on annotation availability and the operational metric: zero-shot scene-level counting favors the VLM, whereas target-adapted localization and partial character recovery favor the conventional pipeline once several hundred bounding-box annotations are available.
 
 These findings are descriptive results from one deterministic nested subset order and one training seed per budget. The non-monotonic behavior at several adjacent budgets shows that subset composition and optimization variability remain relevant, particularly in the smallest-data regime. Repeated training with multiple subset orders and random seeds would be required to estimate training-set variance and to make a general claim about the precise crossover budget. Furthermore, both compared systems incorporate substantial prior training, only the detector was adapted, and UC3M-LP represents one national plate domain. The observed crossover should consequently be interpreted as a case-study result rather than a universal annotation threshold for ALPR.
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Conclusion}
