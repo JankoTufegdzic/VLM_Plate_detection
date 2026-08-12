@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPOSITORY_ROOT = SCRIPT_DIR.parents[1]
+REPOSITORY_ROOT = SCRIPT_DIR.parent
 os.environ.setdefault("MPLCONFIGDIR", str(SCRIPT_DIR / ".matplotlib"))
 
 import matplotlib.pyplot as plt
@@ -81,9 +81,13 @@ def main() -> int:
         qwen_high,
         color="#1f77b4",
         alpha=0.25,
+    )
+    axes[1].axhline(
+        (qwen_low + qwen_high) / 2,
+        color="#1f77b4",
+        linestyle="--",
         label="Qwen3-VL one-/two-stage range (zero-shot)",
     )
-    axes[1].axhline((qwen_low + qwen_high) / 2, color="#1f77b4", linestyle="--")
     axes[1].set_title("Known-character recall")
     axes[1].set_ylim(0.86, 0.985)
 
