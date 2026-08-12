@@ -266,21 +266,27 @@ UC3M-LP~\cite{ramajo2024dual}
 & Partially anonymized transcription
 & Open repository, CC BY 4.0 \\
 
-SLP (Serbian Licence Plates)
+SLP (Serbian Licence Plates)\textsuperscript{\textdagger}
 & 410 images; 645 plates
 & Serbia
 & Image-level plate counts; no bounding boxes
 & Full transcription for readable plates
-& Available on reasonable request \\
+& Available on request \\
 
 \bottomrule
 \end{tabularx}
+
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item[] \textsuperscript{\textdagger} Newly proposed dataset described in the following Section~\ref{subsec:SerbianLicensePlateDatasetUsedinThisStudy}.
+\end{tablenotes}
 
 \end{adjustwidth}
 \end{table}
 
 
 \subsection{Serbian License-Plate Dataset Used in This Study}
+\label{subsec:SerbianLicensePlateDatasetUsedinThisStudy}
 
 To address this evaluation gap, we assembled a study-specific dataset containing 410 images of Serbian license plates. The images contain 645 visible plate instances, of which 446 are readable and assigned exact registration labels, while 199 are marked as visible but unreadable. The readable instances represent 285 distinct registration strings.
 
@@ -547,7 +553,7 @@ The higher scores on OpenALPR-EU do not necessarily indicate that the models tra
 
 The UC3M-LP results provide further evidence that Qwen3-VL is particularly effective at image-level plate counting. Its count accuracy of 95.29\% exceeded the 88.10\% obtained by YOLO11x, while its MAE of 0.0521 was approximately one third of the YOLO11x value of 0.1443. Qwen3.5 also achieved a high count accuracy of 92.61\%, suggesting that the counting advantage is not limited to a single VLM. However, because full-string transcription cannot be evaluated on the anonymized UC3M-LP labels, these results cannot be used to infer recognition superiority on that dataset.
 
-Viewed across datasets, the rankings were broadly consistent at the top, although not identical. For transcription on SLP and OpenALPR-EU, YOLO11x with FastPlateOCR ranked first for exact match and CER, and Qwen3-VL ranked second on both measures. Between these two approaches, the strict-success ordering reversed on OpenALPR-EU, where Qwen3-VL led YOLO11x with FastPlateOCR by 1.20 percentage points. For plate counting, SLP and UC3M-LP produced the same top-three order---Qwen3-VL, Qwen3.5, and YOLO11x---whereas OpenALPR-EU ranked Qwen3.5 first and Qwen3-VL second, with greater changes among the remaining methods. Thus, the external datasets confirm the main performance pattern observed on SLP: the specialized pipeline leads precise transcription, while the Qwen models lead image-level counting, even though the complete ranking varies with the dataset and metric.
+Viewed across datasets, the rankings were broadly consistent at the top, although not identical. For transcription on SLP and OpenALPR-EU, YOLO11x with FastPlateOCR ranked first for exact match and CER, and Qwen3-VL ranked second on both measures. Between these two approaches, the strict-success ordering reversed on OpenALPR-EU, where Qwen3-VL led YOLO11x with FastPlateOCR by 1.20 percentage points. For plate counting, SLP and UC3M-LP produced the same top-three order: Qwen3-VL, Qwen3.5, and YOLO11x, whereas OpenALPR-EU ranked Qwen3.5 first and Qwen3-VL second, with greater changes among the remaining methods. Thus, the external datasets confirm the main performance pattern observed on SLP: the specialized pipeline leads precise transcription, while the Qwen models lead image-level counting, even though the complete ranking varies with the dataset and metric.
 
 The external evaluation also reveals model-dependent generalization. Ministral 3 achieved relatively strong OpenALPR-EU transcription results but only 70.00\% count accuracy on UC3M-LP, and Gemma 3 showed a similar cross-dataset decline. In contrast, Qwen3-VL maintained high count accuracy on both datasets. Qwen3.5 achieved the highest OpenALPR-EU count accuracy and remained competitive on UC3M-LP, although its OpenALPR-EU transcription accuracy was lower than that of Qwen3-VL and YOLO11x with FastPlateOCR. This suggests that evaluation on a single public benchmark may provide an incomplete representation of model robustness.
 
