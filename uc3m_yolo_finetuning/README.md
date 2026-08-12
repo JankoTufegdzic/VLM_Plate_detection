@@ -49,3 +49,42 @@ Durable progress files:
 - `results/experiment.log`
 
 Final aggregate outputs are written under `results/aggregate/`.
+
+## Repeat detections only
+
+To evaluate the original checkpoint and all eight already fine-tuned paper
+checkpoints 10 times without any additional training or dataset preparation:
+
+```powershell
+.\.venv\Scripts\python.exe uc3m_yolo_finetuning\run_repeated_detections.py
+```
+
+The command sequentially repeats YOLO detection, frozen FastPlateOCR
+recognition, and metric calculation on the fixed 395-image UC3M-LP test split.
+It is resumable and never calls `run_training.py` or `prepare_dataset.py`.
+
+Inspect all commands without running inference:
+
+```powershell
+.\.venv\Scripts\python.exe uc3m_yolo_finetuning\run_repeated_detections.py --dry-run
+```
+
+For a short check using only the original and 50-image checkpoints:
+
+```powershell
+.\.venv\Scripts\python.exe uc3m_yolo_finetuning\run_repeated_detections.py `
+  --repeats 2 --sizes 50 `
+  --output-root uc3m_yolo_finetuning\repeated_detection_smoke_results
+```
+
+Final outputs under `repeated_detection_results/aggregate/` include:
+
+- `repeat_metrics.csv`: every checkpoint and repeat;
+- `detection_metrics_mean_sd.csv`: paper-ready mean $\pm$ sample SD;
+- `detection_metrics_statistics.csv`: numeric means, SDs, and sample counts;
+- `detection_metrics_mean_sd.json` and `.xlsx`: structured and spreadsheet
+  versions of the same results.
+
+Accuracy and localization metrics are reported as percentages. Because the
+checkpoint and test set are fixed and inference is intended to be
+deterministic, accuracy SDs may be zero; timing can still vary between repeats.

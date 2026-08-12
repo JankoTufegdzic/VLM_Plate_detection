@@ -230,6 +230,25 @@ __marimo__/
 # Generated external-dataset manifests, configs, crops, and reports.
 external_validation/
 
+# Generated reports from repeated inference of the UC3M paper checkpoints.
+uc3m_yolo_finetuning/repeated_detection_results/
+uc3m_yolo_finetuning/repeated_detection_smoke_results/
+
+# Generated multi-day inference repeats for paper Tables 2 and 3.
+repeated_paper_tables_results/
+repeated_paper_tables_smoke_results/
+repeated_table2_results/
+repeated_table3_results/
+repeated_table4_results/
+repeated_table5_results/
+separate_table_runs_status.json
+separate_table_runs_launcher.*.log
+separate_table_runs_launcher.pid
+table3_after_table2.*.log
+table3_after_table2.pid
+table2_resume.*.log
+table2_resume.pid
+
 # Downloaded third-party datasets (keep adapters and download metadata).
 other_datasets/OpenALPR-EU/
 other_datasets/UC3M-LP/

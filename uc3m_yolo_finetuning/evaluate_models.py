@@ -59,6 +59,14 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepared", type=Path, default=SCRIPT_DIR / "prepared")
     parser.add_argument("--output-root", type=Path, default=SCRIPT_DIR / "results")
+    parser.add_argument(
+        "--checkpoints-root",
+        type=Path,
+        help=(
+            "Read fine-tuned checkpoints from this experiment root while writing "
+            "evaluation outputs under --output-root (default: --output-root)"
+        ),
+    )
     parser.add_argument("--base-model", type=Path, default=DEFAULT_BASE)
     parser.add_argument("--sizes", type=int, nargs="*")
     parser.add_argument("--skip-baseline", action="store_true")
@@ -67,6 +75,9 @@ def main() -> int:
 
     prepared = args.prepared.resolve()
     output_root = args.output_root.resolve()
+    checkpoints_root = (
+        args.checkpoints_root.resolve() if args.checkpoints_root else output_root
+    )
     manifest = load_json(prepared / "manifest.json")
     sizes = args.sizes or [int(value) for value in manifest["subset_sizes"]]
     if args.only_baseline:
@@ -115,7 +126,7 @@ def main() -> int:
             checkpoint = (
                 args.base_model.resolve()
                 if size == 0
-                else output_root / "training" / f"n{size:04d}" / "weights" / "best.pt"
+                else checkpoints_root / "training" / f"n{size:04d}" / "weights" / "best.pt"
             )
             if not checkpoint.is_file():
                 raise FileNotFoundError(f"Missing checkpoint for n={size}: {checkpoint}")
