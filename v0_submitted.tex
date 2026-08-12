@@ -295,6 +295,8 @@ The dataset does not contain ground-truth bounding boxes. Consequently, it suppo
 \section{Results}
 \label{sec:Results}
 
+To account for stochastic variation in model outputs and runtime measurements, each inference evaluation was repeated ten times under identical configurations. All performance metrics and inference times reported in the following tables are arithmetic means across these ten runs.
+
 The models were evaluated using image-level end-to-end success, transcription accuracy, character error rate (CER), readable-plate recall, plate-count accuracy, and inference time. All approaches were tested without training or fine-tuning on the Serbian dataset.
 
 \subsection{Results on the Serbian Dataset}
