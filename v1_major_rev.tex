@@ -296,7 +296,6 @@ Ground truth was defined at the image level. Each annotation records the number 
 
 \textcolor{blue}{In addition to the image-level annotations, the dataset provides axis-aligned plate bounding boxes in YOLO format with a single plate class. A box is drawn for a plate when that plate is visible under the same criterion that governs the image-level count, so the number of boxes equals the annotated plate count; plates too small or too distant to be registered by the counting protocol are consequently not delineated. Bounding boxes are provided for every plate that can be delineated reliably, yielding 534 boxes across 384 of the 410 images, which constitute the localization subset. The remaining images contain plates that are visible enough to be counted but too small or too degraded to support a reproducible box, and therefore contribute to the counting and transcription evaluation only. The localization subset therefore supports intersection-over-union and mean-average-precision measurement and allows localization errors to be separated from recognition errors.} All images were used exclusively for evaluation; none were employed to train or fine-tune the compared YOLO, OCR, or vision--language models. This evaluation-only setting reflects the practical limited-data scenario considered in this study.
 
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Results}
 \label{sec:Results}
@@ -444,7 +443,6 @@ GLM-OCR is included among the evaluated models because it is deployed and prompt
 Performance was also not determined solely by model size. Qwen3-VL 8B substantially outperformed Ministral 3 14B, while Gemma 3 4B achieved higher exact-match accuracy than several larger models. Multimodal pretraining, visual resolution handling, and the ability to follow structured recognition instructions therefore appear more important than parameter count alone.
 
 Aggregate plate totals can also conceal per-image counting errors. For example, Ministral 3 predicted approximately 645 plates in aggregate, closely matching the ground-truth total\textcolor{blue}{ of 643}, but achieved a count accuracy of only \textcolor{blue}{64.85}\%. Overcounting in some images and undercounting in others can cancel at the dataset level; therefore, per-image count accuracy is more informative than the overall number of predicted plates.
-
 
 \subsection{External Validation}
 
