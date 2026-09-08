@@ -91,7 +91,14 @@ def main() -> int:
     append_log(log_path, f"Experiment launcher PID={os.getpid()} started/resumed")
 
     try:
-        run_command([python, "-u", str(SCRIPT_DIR / "prepare_dataset.py")], log_path, env)
+        run_command(
+            [
+                python, "-u", str(SCRIPT_DIR / "prepare_dataset.py"),
+                "--seed", str(args.seed),
+            ],
+            log_path,
+            env,
+        )
         manifest = json.loads((SCRIPT_DIR / "prepared" / "manifest.json").read_text(encoding="utf-8"))
         available_sizes = [int(value) for value in manifest["subset_sizes"]]
         sizes = args.sizes or available_sizes

@@ -206,7 +206,7 @@ def create_table2_configs(repeat_root: Path) -> dict[str, Path]:
     vlm["models"] = VLM_MODELS
     vlm.setdefault("inference", {})["methods"] = ["one_stage"]
     vlm["data"] = {
-        "images_dir": str((ROOT / "dataset").resolve()),
+        "images_dir": str((ROOT / "dataset" / "images").resolve()),
         "filename_delimiter": "_",
         "max_images": None,
         "random_seed": 42,
@@ -217,7 +217,7 @@ def create_table2_configs(repeat_root: Path) -> dict[str, Path]:
 
     yolo = load_yaml(ROOT / "yolo_config.yaml")
     yolo["data"] = {
-        "images_dir": str((ROOT / "dataset").resolve()),
+        "images_dir": str((ROOT / "dataset" / "images").resolve()),
         "filename_delimiter": "_",
         "max_images": None,
         "random_seed": 42,
@@ -234,7 +234,7 @@ def create_table2_configs(repeat_root: Path) -> dict[str, Path]:
 
     ocr = load_yaml(ROOT / "yolo_ocr_config.yaml")
     ocr["data"] = {
-        "images_dir": str((ROOT / "dataset").resolve()),
+        "images_dir": str((ROOT / "dataset" / "images").resolve()),
         "filename_delimiter": "_",
         "yolo_results_json": str(
             (repeat_root / "table2" / "yolo" / YOLO_SLUG / "raw_results.json").resolve()
@@ -705,7 +705,14 @@ def main() -> int:
         "training_or_finetuning": False,
     }
     if 2 in tables:
-        settings["table2_dataset"] = "Serbian (410 images)"
+        slp_images = len(
+            [
+                path
+                for path in (ROOT / "dataset" / "images").iterdir()
+                if path.suffix.lower() in {".jpg", ".jpeg", ".png"}
+            ]
+        )
+        settings["table2_dataset"] = f"Serbian ({slp_images} images)"
     if 3 in tables:
         settings["table3_datasets"] = ["OpenALPR-EU", "UC3M-LP test"]
     if manifest_path.is_file():

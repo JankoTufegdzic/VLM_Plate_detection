@@ -43,7 +43,7 @@ two_stage:
     Use uppercase letters and digits without spaces or hyphens. Do not include explanations or additional fields.
 
 data:
-  images_dir: dataset
+  images_dir: dataset/images
   filename_delimiter: "_"
   #max_images: 5
   random_seed: 42
