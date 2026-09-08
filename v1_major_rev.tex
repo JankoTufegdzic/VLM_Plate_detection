@@ -693,6 +693,44 @@ The localization results in Table~\ref{tab:uc3m_annotation_budget_localization} 
 
 At the complete 1,422-image budget, YOLO11x with FastPlateOCR achieved 91.65\% count accuracy and 97.07\% known-character recall. Qwen3-VL one-stage retained higher count accuracy at 95.29\%, a difference of 3.64 percentage points. Conversely, the final YOLO pipeline numerically exceeded the 95.96\% one-stage known-character recall of Qwen3-VL by 1.11 points. These results reinforce the task-dependent crossover: the VLM retained the advantage in image-level counting, while the adapted conventional pipeline achieved higher partial character recovery. Inference time remained essentially unchanged across annotation budgets, ranging from 0.2424 to 0.2449 s per image, indicating that detector fine-tuning improved accuracy without materially affecting deployment-time computational cost.
 
+\textcolor{blue}{The two systems reach their count accuracies through different error profiles. Table~\ref{tab:uc3m_count_error_decomposition} separates image-level count errors into over-counting, in which more plates are predicted than are present, and under-counting, in which fewer are predicted. Before target-domain adaptation, the dominant failure of the detector was under-counting, affecting 7.85\% of test images. Fine-tuning on the full 1,422-image budget reduced under-counting to 1.27\%, which is below the 1.72\% of zero-shot Qwen3-VL, while over-counting increased from 4.05\% to 7.09\%. The residual count-accuracy gap is therefore attributable almost entirely to false-positive detections rather than to missed plates: the adapted detector localizes more true plates than the vision--language model but also proposes spurious regions that the model does not. The advantage of Qwen3-VL in this task is consequently better interpreted as stronger suppression of false positives than as a superior ability to count. Over-counting also dominates the errors of the weaker vision--language models, reaching 18.03\% for Gemma 3 and 31.32\% for MiniCPM-V.}
+
+\begin{table}[H]
+\caption{\textcolor{blue}{Decomposition of image-level count errors on the UC3M-LP test split.}}
+\label{tab:uc3m_count_error_decomposition}
+\centering
+\small
+\setlength{\tabcolsep}{7pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccc}
+\toprule
+\textbf{\textcolor{blue}{Approach}} &
+\textbf{\textcolor{blue}{CA}} &
+\textbf{\textcolor{blue}{Over-count}} &
+\textbf{\textcolor{blue}{Under-count}} \\
+\midrule
+\textcolor{blue}{YOLO11x + FastPlateOCR, no fine-tuning}
+& \textcolor{blue}{88.10}
+& \textcolor{blue}{4.05}
+& \textcolor{blue}{7.85} \\
+\textcolor{blue}{YOLO11x + FastPlateOCR, 1,422 images}
+& \textcolor{blue}{91.65}
+& \textcolor{blue}{7.09}
+& \textcolor{blue}{1.27} \\
+\textcolor{blue}{Qwen3-VL 8B Instruct, zero-shot}
+& \textcolor{blue}{95.29}
+& \textcolor{blue}{2.99}
+& \textcolor{blue}{1.72} \\
+\bottomrule
+\end{tabular}
+
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textcolor{blue}{CA, plate-count accuracy. Over-count and under-count give the percentage of the 395 test images in which the predicted number of plates exceeds or falls below the annotated number, respectively. All values are percentages and the three columns sum to 100 for each approach up to rounding.}
+\end{tablenotes}
+
+\end{table}
+
 Known-character recall must also be interpreted together with masked pattern compatibility. Although fine-tuning increased recovery of visible characters, MPC remained between 0.61\% and 1.43\% and did not improve relative to the original checkpoint. KCR awards partial credit for correctly recovered visible characters, whereas MPC requires a complete length-consistent prediction with every visible position correct. The difference demonstrates that high partial character recovery does not imply reliable full-registration transcription. Because the anonymized UC3M-LP labels do not permit conventional exact-match or CER evaluation, no claim about complete registration accuracy is made from this experiment.
 
 Overall, the annotation-budget study identifies a task-dependent crossover rather than a universal winner. Qwen3-VL provides the stronger solution when no UC3M-LP annotations are available and image-level plate counting is the primary objective. Fine-tuning the plate-specific YOLO detector with a few hundred target-domain localization annotations substantially improves localization and visible-character recovery, while retaining the efficiency of the conventional detector--OCR architecture. Even with the full fine-tuning pool, however, the adapted pipeline did not match the zero-shot VLM's count accuracy. The appropriate choice therefore depends jointly on annotation availability and the operational metric: zero-shot scene-level counting favors the VLM, whereas target-adapted localization and partial character recovery favor the conventional pipeline once several hundred bounding-box annotations are available.
