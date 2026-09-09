@@ -4,7 +4,6 @@ models:
   - minicpm-v:8b
   - qwen3-vl:8b-instruct
   - qwen3.5:latest
-  - glm-ocr:latest
   - ministral-3:14b
 
 prompt: |

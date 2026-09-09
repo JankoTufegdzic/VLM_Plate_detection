@@ -309,7 +309,7 @@ Ground truth was defined at the image level. Each annotation records the number 
 \section{Results}
 \label{sec:Results}
 
-To account for stochastic variation in model outputs and runtime measurements, each inference evaluation was repeated ten times under identical configurations. All performance metrics and inference times reported in the following tables are arithmetic means across these ten runs\textcolor{blue}{, and Table~\ref{tab:serbian_results} additionally reports the sample standard deviation of each metric over the ten repeats. The deterministic components of the pipeline reproduce exactly, so every YOLO11x--OCR combination has a standard deviation of zero on all accuracy metrics, whereas the vision--language models vary between repeats by up to 2.05 percentage points}.
+To account for stochastic variation in model outputs and runtime measurements, each inference evaluation was repeated ten times under identical configurations\textcolor{blue}{ within each experiment}. All performance metrics and inference times reported in the following tables are arithmetic means across these ten runs\textcolor{blue}{, and Table~\ref{tab:serbian_results} additionally reports the sample standard deviation of each metric over the ten repeats. The deterministic components of the pipeline reproduce exactly, so every YOLO11x--OCR combination has a standard deviation of zero on all accuracy metrics, whereas the vision--language models vary between repeats by up to 2.05 percentage points}.
 
 The models were evaluated using image-level end-to-end success, transcription accuracy, character error rate (CER), readable-plate recall, plate-count accuracy, and inference time. All approaches were tested without training or fine-tuning on the Serbian dataset.
 
