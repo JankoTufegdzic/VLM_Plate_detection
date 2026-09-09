@@ -1,0 +1,25 @@
+models_csv: license_plate_ocr_models.csv
+data:
+  images_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\dataset\images
+  filename_delimiter: _
+  yolo_results_json: C:\Users\mdodovic\Desktop\CV_Plate_recognition\repeated_table2_results_435\runs\repeat_04\table2\yolo\morsetechlab_yolo11x\raw_results.json
+  detector_name: MorseTechLab YOLO11x License Plate
+crop:
+  horizontal_padding_ratio: 0.08
+  vertical_padding_ratio: 0.15
+  jpeg_quality: 95
+ocr:
+  minimum_confidence: 0.0
+  fastplateocr_device: auto
+  paddleocr_engine: onnxruntime
+  paddleocr_device: cpu
+  easyocr_gpu: true
+  tesseract_executable: C:/Program Files/Tesseract-OCR/tesseract.exe
+output:
+  results_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\repeated_table2_results_435\runs\repeat_04\table2\yolo_ocr
+  save_annotated_images: false
+  save_crop_contact_sheets: false
+  per_image_table_rows: 40
+  crops_per_contact_sheet: 30
+  vlm_summary_path: C:\Users\mdodovic\Desktop\CV_Plate_recognition\repeated_table2_results_435\runs\repeat_04\table2\vlm\evaluation_summary.json
+  model_assets_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\yolo_results\morsetechlab_yolo11x\ocr_results\model_assets

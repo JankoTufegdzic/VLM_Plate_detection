@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-09-08T08:58:13.635071+00:00",
+  "repeats": 10,
+  "tables": [
+    2
+  ],
+  "inference_method": "one_stage",
+  "vlm_models": [
+    "qwen3-vl:8b-instruct",
+    "qwen3.5:latest",
+    "ministral-3:14b",
+    "gemma3:4b",
+    "minicpm-v:8b",
+    "glm-ocr:latest"
+  ],
+  "training_or_finetuning": false,
+  "table2_dataset": "Serbian (435 images)"
+}

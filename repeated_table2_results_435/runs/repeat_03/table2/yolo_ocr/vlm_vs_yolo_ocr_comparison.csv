@@ -1,0 +1,11 @@
+﻿pipeline,model,good_output_rate,exact_match,mean_cer,mean_readable_plate_success,readable_plate_recall,plate_count_accuracy,mean_plate_count_error,ground_truth_plate_count,detected_plate_count,matched_readable_plate_count,readable_plate_count,mean_elapsed_seconds,median_elapsed_seconds,p95_elapsed_seconds,throughput_images_per_minute,mean_ocr_seconds_per_detected_crop,mean_ocr_confidence,ocr_failure_count,n_images,n_errors
+VLM,qwen3-vl:8b-instruct [one stage],0.4483,0.42,0.1652,0.4752,0.4595,0.7977,0.3586,643,543,204,444,2.676,1.958,6.082,22.421,,,,435,0
+VLM,qwen3.5:latest [one stage],0.3885,0.3829,0.2087,0.4279,0.4144,0.7609,0.4115,643,614,184,444,2.238,1.482,6.137,26.806,,,,435,0
+VLM,ministral-3:14b [one stage],0.3149,0.2771,0.3862,0.316,0.2905,0.6943,0.5586,643,628,129,444,1.626,1.73,2.167,36.899,,,,435,0
+VLM,gemma3:4b [one stage],0.2621,0.3143,0.3295,0.3348,0.286,0.492,2.0437,643,1446,127,444,1.352,1.256,1.649,44.393,,,,435,0
+VLM,minicpm-v:8b [one stage],0.2345,0.2771,0.3077,0.311,0.286,0.4828,1.1977,643,1062,127,444,1.569,1.342,2.383,38.252,,,,435,0
+VLM,glm-ocr:latest [one stage],0.108,0.0343,0.8664,0.0476,0.0653,0.1954,1.177,643,183,29,444,0.937,0.622,2.667,64.009,,,,435,0
+YOLO11x + OCR,MorseTechLab YOLO11x License Plate + FastPlateOCR cct-s-v2-global-model,0.5218,0.58,0.1521,0.6469,0.6216,0.7379,0.3839,643,564,276,444,0.128,0.055,1.084,468.586,0.011887,0.8787,0,435,0
+YOLO11x + OCR,MorseTechLab YOLO11x License Plate + PaddleOCR en_PP-OCRv5_mobile_rec,0.1747,0.0743,0.5092,0.0912,0.0901,0.7379,0.3839,643,564,40,444,0.121,0.049,1.079,496.557,0.006324,0.5398,0,435,0
+YOLO11x + OCR,MorseTechLab YOLO11x License Plate + EasyOCR English recognition model,0.1287,0.0,0.9171,0.0,0.0,0.7379,0.3839,643,564,0,444,0.126,0.053,1.08,475.194,0.010513,0.1814,0,435,0
+YOLO11x + OCR,MorseTechLab YOLO11x License Plate + Tesseract 5 LSTM English tessdata_best,0.1333,0.0057,0.9004,0.0057,0.0045,0.7379,0.3839,643,564,2,444,0.257,0.158,1.181,233.478,0.111334,0.1013,0,435,0
