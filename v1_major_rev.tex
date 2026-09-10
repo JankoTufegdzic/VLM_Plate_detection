@@ -305,6 +305,13 @@ Ground truth was defined at the image level. Each annotation records the number 
 
 \textcolor{blue}{The published model card for the \texttt{v2} global models documents the architecture, inference latency and validation results, but it does not disclose the composition of the training corpus; the earlier legacy models of the same project are documented as being trained on European and worldwide plate collections. The training data of the recognizer used here therefore cannot be enumerated, and overlap with the public evaluation benchmarks cannot be excluded by inspection alone. This limitation does not apply to the Serbian dataset: it was newly collected for this study and has never been publicly released, so it cannot have formed part of any pretraining corpus, and the Serbian results are consequently free of contamination by construction.}
 
+\subsection{\textcolor{blue}{Vision--Language Model Prompting and Output Parsing}}
+\label{subsec:VLMPrompting}
+
+\textcolor{blue}{All vision--language models were served locally through the Ollama runtime and received an identical instruction, so that differences between them reflect the models rather than model-specific prompt engineering. The prompt defines the task as license-plate recognition, requires every visible plate to be detected and every legible registration to be read, specifies that a plate whose text occupies several rows is read from top to bottom and left to right within each row and concatenated without a separator, and fixes the response format: a single JSON object with one \texttt{plates} list, given in visual reading order, holding the registration string for each readable plate and a null entry for a plate that is visible but whose registration cannot be read, and an empty list when no plate is present. Registrations are required as uppercase alphanumeric characters without spaces or hyphens, and no explanatory text or additional fields are permitted.}
+
+\textcolor{blue}{The generation settings were held constant across models: a context window of 8{,}192 tokens, a per-request timeout of 120~s, and images rescaled so that the longer side does not exceed 1{,}920 pixels. Output parsing is deterministic and identical for every model. The \texttt{plates} list is read from the JSON response, null entries are counted as visible but unreadable plates and their text is never scored, and the predicted plate count is the length of the list. A response that cannot be parsed is recorded as an inference error rather than silently as an empty prediction; such errors were negligible, affecting at most one image for any single model in the evaluations reported here.}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Results}
 \label{sec:Results}
@@ -445,6 +452,10 @@ Scene complexity also affected transcription. Among readable single-plate images
 \textcolor{blue}{False-positive behavior is quantified on samples larger than the no-plate subset. On the 409-image localization subset, YOLO11x produced 55 false-positive detections against 464 true positives at an intersection-over-union threshold of 0.50, corresponding to a precision of 89.40\% and a recall of 86.89\%. At the image level, the over-count rate, defined as the proportion of images in which a model predicts more plates than are present, ranged from 4.16\% for Qwen3-VL and 9.20\% for YOLO11x with FastPlateOCR to 43.93\% for MiniCPM-V and 44.48\% for Gemma 3. Models therefore differ markedly in their tendency to hallucinate plates, and this tendency is not predicted by transcription accuracy: Gemma 3 and MiniCPM-V remain within nine percentage points of Qwen3.5 in exact match while over-counting more than three times as often.}
 
 \textcolor{blue}{The expanded no-plate subset measures the same behavior directly. Across the 35 images containing no license plate, YOLO11x with FastPlateOCR returned an empty prediction in 97.14\% of evaluations, Ministral 3 in 80.29\%, and Qwen3-VL in 78.29\%, whereas Qwen3.5 did so in 49.14\% and MiniCPM-V in 8.00\%. Gemma 3 proposed at least one registration in every negative image and therefore never produced a correct empty output. The two statistics agree at both extremes, since Gemma 3 and MiniCPM-V are simultaneously the weakest on negatives and the most prone to over-counting, while Qwen3-VL and the detector pipeline are the most conservative on both measures; they order the three most conservative systems differently, which is expected given that 35 images resolve differences of only a few percentage points.}
+
+\textcolor{blue}{Because vision--language model performance can depend on how the task is posed, the evaluation was repeated on the same 435 images with a second prompting strategy. In the count-conditioned two-stage strategy the model is first asked only to count the visible plates, and a second request then supplies that count and asks for exactly that many registrations. The alternative strategy does not improve the results. Strict end-to-end success falls for four of the five models, by 2.46 points for Qwen3-VL, 6.33 for Gemma 3, 7.74 for Qwen3.5 and 9.33 for Ministral 3, and rises only for MiniCPM-V, by 7.22 points, while the character error rate worsens for all five. Qwen3-VL remains the strongest model on both strict success and exact match under either strategy, so the ranking at the top of the comparison is not an artifact of the prompt, although the middle of the ranking reorders and MiniCPM-V moves from last to third.}
+
+\textcolor{blue}{The stage-level diagnostics explain why conditioning on a count is harmful. Every model returned exactly the number of registrations requested by the first stage in every image, so the second stage cannot recover from an incorrect count: across the five models, between 40.4\% and 54.1\% of images are answered correctly when the first stage counts correctly, and none at all when it does not. Models that count poorly are therefore penalized twice, which is clearest for Gemma 3, whose first stage over-counts in 62.30\% of images and whose plate-count accuracy falls from 49.24\% to 36.55\%. Because the one-stage strategy is the better of the two for the models that lead the comparison, and because it is the strategy used everywhere else in this paper, the reported figures are not the product of a favorable prompting choice.}
 
 The difference between CER and exact match is also important. YOLO11x with FastPlateOCR and Qwen3-VL obtained relatively similar CER values of \textcolor{blue}{15.21}\% and \textcolor{blue}{16.36}\%, respectively, but their exact-match accuracies differed by \textcolor{blue}{16.49} percentage points. This occurs because a prediction containing only one incorrect character contributes a relatively small CER but is considered entirely incorrect under exact matching. For applications such as access control or vehicle identification, exact match is consequently more representative of operational reliability than CER alone.
 
@@ -871,9 +882,91 @@ At the complete 1,422-image budget, YOLO11x with FastPlateOCR achieved 91.65\% c
 
 Known-character recall must also be interpreted together with masked pattern compatibility. Although fine-tuning increased recovery of visible characters, MPC remained between 0.61\% and 1.43\% and did not improve relative to the original checkpoint. KCR awards partial credit for correctly recovered visible characters, whereas MPC requires a complete length-consistent prediction with every visible position correct. The difference demonstrates that high partial character recovery does not imply reliable full-registration transcription. \textcolor{blue}{Decomposing the 491 masked test plates at the 1,422-image budget shows that this gap is structural rather than a recognition failure: 95.93\% of the plates fail MPC because the predicted string differs in length from the ground-truth pattern, only 2.44\% have the correct length with an incorrect visible character, and 1.02\% receive no prediction at all. The length mismatch arises because UC3M-LP anonymizes characters in the images themselves, so the recognizer returns only the legible characters: predicted strings contain five or six characters where the ground-truth pattern retains its full length of seven. For 258 of the 486 matched plates the prediction has exactly the number of visible characters, and for 217 it reproduces them exactly, yet every such case is counted as an MPC failure because the anonymized positions are absent. MPC on this dataset therefore measures conformity to the full plate length rather than transcription quality, and it cannot be satisfied without fabricating the concealed characters.} Because the anonymized UC3M-LP labels do not permit conventional exact-match or CER evaluation, no claim about complete registration accuracy is made from this experiment\textcolor{blue}{, and the known-character recall crossover must not be read as evidence that complete plate recognition has surpassed the vision--language model}.
 
+\textcolor{blue}{To establish whether these values reflect the annotation budget rather than the particular subset order, the fine-tuning experiment was repeated with three independent random subset orders, seeds 7, 13 and 21, at budgets of 50, 200, 400 and 1,422 images. Each seed reshuffles the UC3M-LP training pool before the nested prefixes are drawn, so the seeds differ in subset membership and not only in optimization noise: at the 50-image budget the three subsets share no images at all, and at 200 and 400 images they differ in 171 and 299 of their members respectively. The validation split is drawn from the same shuffle and therefore also varies, whereas the official test split is identical for every seed. Table~\ref{tab:uc3m_seed_sweep} reports the mean and sample standard deviation over the three seeds.}
+
+\textcolor{blue}{Cross-seed variability is largest in the smallest-data regime and decreases as the budget grows, the standard deviation of plate-count accuracy falling from 2.42 percentage points at 50 images to 1.40 at the full budget. It is of the same magnitude as the non-monotonic behavior visible in Table~\ref{tab:uc3m_annotation_budget_end_to_end}: at the 400-image budget alone the three seeds give plate-count accuracies of 87.85\%, 90.13\% and 88.10\%, a spread that covers the fluctuation between adjacent budgets in the single-seed curve. Averaged over the three orders the curve is monotonic in the budget, so that fluctuation is attributable to subset composition rather than to the amount of annotation. The single-seed values reported in Table~\ref{tab:uc3m_annotation_budget_end_to_end} lie within one standard deviation of the corresponding means, so the earlier measurements are consistent with the repeated experiment.}
+
+\textcolor{blue}{Two conclusions of the study survive the repetition and one is qualified. Known-character recall rises from 88.49\% without adaptation to 96.95 $\pm$ 0.22\% at the full budget, and localization recall from 85.95\% to 98.78 $\pm$ 0.21\%, both with standard deviations far smaller than the gains, so the improvement in visible-character recovery and in localization is not an artifact of subset selection. The count-accuracy advantage of the zero-shot vision--language model also survives, since its 95.29\% exceeds the adapted mean of 91.48\% by more than two standard deviations. The qualification concerns the smallest budgets, where adaptation is actively harmful to counting: mean count accuracy is 80.25\% at 50 images and 85.99\% at 200, both below the 88.10\% of the un-adapted checkpoint, even though localization recall has already risen to 94.02\% at 50 images. Fine-tuning the detector on a small target-domain sample therefore improves where plates are found while degrading how many are reported, and the count accuracy of the original checkpoint is not recovered until several hundred annotated images are available.}
+
+\begin{table*}[ht]
+\caption{\textcolor{blue}{Annotation-budget study repeated over three independent subset orders (seeds 7, 13 and 21). Values are mean $\pm$ sample standard deviation across the three seeds.}}
+\label{tab:uc3m_seed_sweep}
+
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{threeparttable}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{\textcolor{blue}{Training images}} &
+\textbf{\textcolor{blue}{CA}} &
+\textbf{\textcolor{blue}{MAE}} &
+\textbf{\textcolor{blue}{KCR}} &
+\textbf{\textcolor{blue}{MPC}} &
+\textbf{\textcolor{blue}{Precision@0.50}} &
+\textbf{\textcolor{blue}{Recall@0.50}} \\
+\midrule
+
+\textcolor{blue}{0}
+& \textcolor{blue}{88.10 $\pm$ 0.00}
+& \textcolor{blue}{0.1443 $\pm$ 0.0000}
+& \textcolor{blue}{88.49 $\pm$ 0.00}
+& \textcolor{blue}{1.43 $\pm$ 0.00}
+& \textcolor{blue}{90.17 $\pm$ 0.00}
+& \textcolor{blue}{85.95 $\pm$ 0.00} \\
+
+\textcolor{blue}{50}
+& \textcolor{blue}{80.25 $\pm$ 2.42}
+& \textcolor{blue}{0.2278 $\pm$ 0.0225}
+& \textcolor{blue}{92.23 $\pm$ 0.63}
+& \textcolor{blue}{1.56 $\pm$ 0.47}
+& \textcolor{blue}{86.89 $\pm$ 2.58}
+& \textcolor{blue}{94.02 $\pm$ 0.51} \\
+
+\textcolor{blue}{200}
+& \textcolor{blue}{85.99 $\pm$ 1.69}
+& \textcolor{blue}{0.1696 $\pm$ 0.0317}
+& \textcolor{blue}{95.47 $\pm$ 1.05}
+& \textcolor{blue}{1.09 $\pm$ 0.32}
+& \textcolor{blue}{89.01 $\pm$ 1.95}
+& \textcolor{blue}{97.01 $\pm$ 0.77} \\
+
+\textcolor{blue}{400}
+& \textcolor{blue}{88.69 $\pm$ 1.25}
+& \textcolor{blue}{0.1333 $\pm$ 0.0130}
+& \textcolor{blue}{96.20 $\pm$ 0.72}
+& \textcolor{blue}{1.22 $\pm$ 0.61}
+& \textcolor{blue}{91.16 $\pm$ 1.38}
+& \textcolor{blue}{97.83 $\pm$ 0.71} \\
+
+\textcolor{blue}{1,422}
+& \textcolor{blue}{91.48 $\pm$ 1.40}
+& \textcolor{blue}{0.1021 $\pm$ 0.0149}
+& \textcolor{blue}{96.95 $\pm$ 0.22}
+& \textcolor{blue}{1.09 $\pm$ 0.12}
+& \textcolor{blue}{92.92 $\pm$ 0.78}
+& \textcolor{blue}{98.78 $\pm$ 0.21} \\
+
+\bottomrule
+\end{tabular}
+
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{\textcolor{blue}{Abbreviations:}}
+\textcolor{blue}{CA, plate-count accuracy; MAE, mean absolute plate-count error in plates per image;
+KCR, known-character recall; MPC, masked pattern compatibility. All values except MAE are
+percentages. The $N=0$ row is the original pretrained checkpoint, which is not trained and
+therefore has no cross-seed variance.}
+\end{tablenotes}
+\end{threeparttable}
+
+\end{table*}
+
 Overall, the annotation-budget study identifies a task-dependent crossover rather than a universal winner. Qwen3-VL provides the stronger solution when no UC3M-LP annotations are available and image-level plate counting is the primary objective. Fine-tuning the plate-specific YOLO detector with a few hundred target-domain localization annotations substantially improves localization and visible-character recovery, while retaining the efficiency of the conventional detector--OCR architecture. Even with the full fine-tuning pool, however, the adapted pipeline did not match the zero-shot VLM's count accuracy. The appropriate choice therefore depends jointly on annotation availability and the operational metric: zero-shot scene-level counting favors the VLM, whereas target-adapted localization and partial character recovery favor the conventional pipeline once several hundred bounding-box annotations are available.
 
-These findings are descriptive results from one deterministic nested subset order and one training seed per budget. The non-monotonic behavior at several adjacent budgets shows that subset composition and optimization variability remain relevant, particularly in the smallest-data regime. Repeated training with multiple subset orders and random seeds would be required to estimate training-set variance and to make a general claim about the precise crossover budget. Furthermore, both compared systems incorporate substantial prior training, only the detector was adapted, and UC3M-LP represents one national plate domain. The observed crossover should consequently be interpreted as a case-study result rather than a universal annotation threshold for ALPR.
+\textcolor{blue}{The repeated experiment covers three subset orders at four of the eight evaluated budgets, so it characterizes the spread of the curve descriptively and is not a significance test of the precise crossover budget, for which a larger number of orders would be required.} Furthermore, both compared systems incorporate substantial prior training, only the detector was adapted, and UC3M-LP represents one national plate domain. The observed crossover should consequently be interpreted as a case-study result rather than a universal annotation threshold for ALPR.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Conclusion}
