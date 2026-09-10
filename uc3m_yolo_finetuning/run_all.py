@@ -12,6 +12,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from checkpoint_retention import discard_checkpoints
+
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPOSITORY_ROOT = SCRIPT_DIR.parent
@@ -59,6 +61,7 @@ def main() -> int:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--sizes", type=int, nargs="*")
     parser.add_argument("--output-root", type=Path, default=SCRIPT_DIR / "results")
+    parser.add_argument("--discard-checkpoints", action="store_true", help="Remove seed-sweep weights after verified evaluation; retain raw results")
     args = parser.parse_args()
 
     output_root = args.output_root.resolve()
@@ -100,6 +103,17 @@ def main() -> int:
             env,
         )
         manifest = json.loads((SCRIPT_DIR / "prepared" / "manifest.json").read_text(encoding="utf-8"))
+        if manifest["seed"] != args.seed:
+            raise RuntimeError("Prepared dataset seed differs from the requested seed")
+        snapshot_path = output_root / "prepared_manifest.json"
+        if snapshot_path.is_file():
+            snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
+            for key in ("seed", "nested_training_order", "validation_ids", "test_ids", "records"):
+                if snapshot[key] != manifest[key]:
+                    raise RuntimeError(f"Prepared dataset differs from saved snapshot: {key}")
+        else:
+            atomic_json(manifest, snapshot_path)
+        append_log(log_path, f"Verified dataset snapshot: {snapshot_path}")
         available_sizes = [int(value) for value in manifest["subset_sizes"]]
         sizes = args.sizes or available_sizes
         unknown = sorted(set(sizes) - set(available_sizes))
@@ -121,6 +135,9 @@ def main() -> int:
             log_path,
             env,
         )
+
+        if args.discard_checkpoints:
+            discard_checkpoints(output_root, 0)
 
         for size in sizes:
             status["stage"] = "training"
@@ -156,6 +173,8 @@ def main() -> int:
             )
             if size not in status["completed_sizes"]:
                 status["completed_sizes"].append(size)
+            if args.discard_checkpoints:
+                discard_checkpoints(output_root, size)
             status["current_size"] = None
             status["updated_at_utc"] = utc_now()
             atomic_json(status, status_path)

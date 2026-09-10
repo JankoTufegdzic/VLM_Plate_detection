@@ -1,0 +1,13 @@
+﻿model,pipeline,plate_count_accuracy,fully_readable_plate_count,masked_plate_count,exact_match,mean_cer,readable_plate_recall,known_character_count,matched_known_character_count,known_character_recall,masked_pattern_compatible_count,masked_pattern_compatible_rate,mean_elapsed_seconds
+VLM | qwen3-vl:8b-instruct [one stage],VLM,0.9544,0,491,,,,2458,2359,0.9597,5,0.0102,6.047
+VLM | qwen3.5:latest [one stage],VLM,0.9342,0,491,,,,2458,2310,0.9398,1,0.002,6.199
+VLM | glm-ocr:latest [two stage count conditioned],VLM,0.8709,0,491,,,,2458,2123,0.8637,0,0.0,3.042
+VLM | qwen3-vl:8b-instruct [two stage count conditioned],VLM,0.8608,0,491,,,,2458,2360,0.9601,4,0.0081,6.639
+VLM | qwen3.5:latest [two stage count conditioned],VLM,0.8405,0,491,,,,2458,2309,0.9394,1,0.002,12.203
+VLM | glm-ocr:latest [one stage],VLM,0.8278,0,491,,,,2458,2047,0.8328,0,0.0,2.723
+VLM | gemma3:4b [one stage],VLM,0.7848,0,491,,,,2458,2124,0.8641,15,0.0305,1.817
+VLM | minicpm-v:8b [two stage count conditioned],VLM,0.7848,0,491,,,,2458,1961,0.7978,1,0.002,2.955
+VLM | ministral-3:14b [one stage],VLM,0.719,0,491,,,,2458,1989,0.8092,1,0.002,2.285
+VLM | minicpm-v:8b [one stage],VLM,0.6633,0,491,,,,2458,1916,0.7795,2,0.0041,2.228
+VLM | ministral-3:14b [two stage count conditioned],VLM,0.6228,0,491,,,,2458,1958,0.7966,1,0.002,3.13
+VLM | gemma3:4b [two stage count conditioned],VLM,0.5241,0,491,,,,2458,2157,0.8775,7,0.0143,3.551

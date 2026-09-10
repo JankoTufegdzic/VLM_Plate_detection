@@ -1,0 +1,21 @@
+models_csv: C:\Users\mdodovic\Desktop\CV_Plate_recognition\license_plate_ocr_models.csv
+data:
+  images_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\uc3m_yolo_finetuning\prepared\dataset\images\test
+  ground_truth_manifest: C:\Users\mdodovic\Desktop\CV_Plate_recognition\uc3m_yolo_finetuning\prepared\test_manifest.json
+  filename_delimiter: _
+  yolo_results_json: C:\Users\mdodovic\Desktop\CV_Plate_recognition\uc3m_yolo_finetuning\results_seed13\evaluation\n0050\yolo\morsetechlab_yolo11x\raw_results.json
+  detector_name: MorseTechLab YOLO11x UC3M fine-tuned N=50
+crop:
+  horizontal_padding_ratio: 0.08
+  vertical_padding_ratio: 0.15
+  jpeg_quality: 95
+ocr:
+  minimum_confidence: 0.0
+  fastplateocr_device: auto
+output:
+  results_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\uc3m_yolo_finetuning\results_seed13\evaluation\n0050\yolo_ocr
+  save_annotated_images: false
+  save_crop_contact_sheets: false
+  per_image_table_rows: 40
+  crops_per_contact_sheet: 30
+  model_assets_dir: C:\Users\mdodovic\Desktop\CV_Plate_recognition\yolo_results\morsetechlab_yolo11x\ocr_results\model_assets

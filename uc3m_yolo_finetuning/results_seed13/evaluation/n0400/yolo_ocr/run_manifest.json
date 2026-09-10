@@ -1,0 +1,53 @@
+{
+  "created_at_utc": "2026-09-09T17:52:31.242640+00:00",
+  "python": "3.13.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "config": {
+    "models_csv": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\license_plate_ocr_models.csv",
+    "data": {
+      "images_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\prepared\\dataset\\images\\test",
+      "ground_truth_manifest": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\prepared\\test_manifest.json",
+      "filename_delimiter": "_",
+      "yolo_results_json": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\results_seed13\\evaluation\\n0400\\yolo\\morsetechlab_yolo11x\\raw_results.json",
+      "detector_name": "MorseTechLab YOLO11x UC3M fine-tuned N=400"
+    },
+    "crop": {
+      "horizontal_padding_ratio": 0.08,
+      "vertical_padding_ratio": 0.15,
+      "jpeg_quality": 95
+    },
+    "ocr": {
+      "minimum_confidence": 0.0,
+      "fastplateocr_device": "auto"
+    },
+    "output": {
+      "results_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\results_seed13\\evaluation\\n0400\\yolo_ocr",
+      "save_annotated_images": false,
+      "save_crop_contact_sheets": false,
+      "per_image_table_rows": 40,
+      "crops_per_contact_sheet": 30,
+      "model_assets_dir": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_results\\morsetechlab_yolo11x\\ocr_results\\model_assets"
+    }
+  },
+  "models_csv": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\license_plate_ocr_models.csv",
+  "yolo_results_json": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\results_seed13\\evaluation\\n0400\\yolo\\morsetechlab_yolo11x\\raw_results.json",
+  "images": 395,
+  "crops": 520,
+  "selected_backends": [
+    "fastplateocr_cct_s_v2_global"
+  ],
+  "models": [
+    {
+      "backend_id": "fastplateocr_cct_s_v2_global",
+      "display_name": "FastPlateOCR cct-s-v2-global-model",
+      "library": "fast-plate-ocr",
+      "model": "cct-s-v2-global-model",
+      "device": "auto",
+      "model_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_results\\morsetechlab_yolo11x\\ocr_results\\model_assets\\fastplateocr_cct_s_v2_global\\cct_s_v2_global.onnx",
+      "config_path": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\yolo_results\\morsetechlab_yolo11x\\ocr_results\\model_assets\\fastplateocr_cct_s_v2_global\\cct_s_v2_global_plate_config.yaml",
+      "pipeline_model_name": "MorseTechLab YOLO11x UC3M fine-tuned N=400 + FastPlateOCR cct-s-v2-global-model",
+      "initialization_seconds": 0.292134,
+      "minimum_confidence": 0.0
+    }
+  ]
+}

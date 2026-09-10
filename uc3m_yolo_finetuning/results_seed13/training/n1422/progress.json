@@ -1,0 +1,16 @@
+{
+  "status": "training",
+  "size": 1422,
+  "epoch": 30,
+  "target_epochs": 30,
+  "updated_at_utc": "2026-09-09T19:04:38.097293+00:00",
+  "metrics": {
+    "metrics/precision(B)": 0.97933,
+    "metrics/recall(B)": 0.957,
+    "metrics/mAP50(B)": 0.97828,
+    "metrics/mAP50-95(B)": 0.83686,
+    "val/box_loss": 0.53621,
+    "val/cls_loss": 0.29889,
+    "val/dfl_loss": 0.80542
+  }
+}

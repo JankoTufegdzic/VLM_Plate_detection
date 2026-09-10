@@ -68,6 +68,7 @@ def main() -> int:
             "--device", str(args.device),
             "--epochs", str(args.epochs),
             "--patience", str(args.patience),
+            "--discard-checkpoints",
         ]
         print(f"\n=== seed {seed} -> {output_root.name}")
         print("    " + " ".join(command))

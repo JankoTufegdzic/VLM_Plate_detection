@@ -1,0 +1,9 @@
+{
+  "changed_at_utc": "2026-09-09T14:58:51.839540+00:00",
+  "reason": "User requested no extra checkpoints to limit disk usage",
+  "save_period": -1,
+  "retained": "best.pt for evaluation and last.pt for resume",
+  "resume_checkpoint": "C:\\Users\\mdodovic\\Desktop\\CV_Plate_recognition\\uc3m_yolo_finetuning\\results_seed07\\training\\n0200\\weights\\last.pt",
+  "checkpoint_bytes": 456109337,
+  "existing_periodic_files_preserved": true
+}

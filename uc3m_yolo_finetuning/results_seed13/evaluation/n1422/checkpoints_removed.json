@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "requested_policy": "Keep raw results; retain no checkpoints",
+  "size": 1422,
+  "updated_at_utc": "2026-09-09T21:21:06.328441+00:00",
+  "raw_result_sha256": {
+    "evaluation\\n1422\\yolo\\morsetechlab_yolo11x\\raw_results.json": "dd7c146e0e6262f29339590c6f208db75fc66f7b30e9296756e12ff0f1ae75e3",
+    "evaluation\\n1422\\yolo_ocr\\fastplateocr_cct_s_v2_global\\raw_results.json": "5b45fc0103b2d1064c782fda8fa94e21fdc2872fbc4f30f9f1b2c91183d9d5cb",
+    "evaluation\\n1422\\yolo_ocr\\fastplateocr_cct_s_v2_global\\external_evaluation\\external_validation_summary.json": "dee96b0a7d62a9755ec894d1dd14179e6a1a4d7fd881ec990dbc0601ec3a85d2"
+  },
+  "removed_checkpoints": [
+    {
+      "path": "evaluation\\n1422\\yolo\\morsetechlab_yolo11x\\weights\\license-plate-finetune-v1x.pt",
+      "bytes": 114356313,
+      "sha256": "035d8cde7de1e16fea1b1ca6b8587a0a589711c6bb6016f7498a063d50b46ed2"
+    },
+    {
+      "path": "training\\n1422\\weights\\best.pt",
+      "bytes": 114356313,
+      "sha256": "035d8cde7de1e16fea1b1ca6b8587a0a589711c6bb6016f7498a063d50b46ed2"
+    },
+    {
+      "path": "training\\n1422\\weights\\last.pt",
+      "bytes": 114356313,
+      "sha256": "ffdf274e3f56834088d1f9f9f4cb9d0c2c827396f0f1f5e05927000016e1639e"
+    }
+  ]
+}

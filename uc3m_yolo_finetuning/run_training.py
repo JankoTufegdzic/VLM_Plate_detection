@@ -12,6 +12,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from checkpoint_retention import results_retained
+
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPOSITORY_ROOT = SCRIPT_DIR.parent
@@ -101,6 +103,14 @@ def main() -> int:
         for size in sizes:
             run_dir = output_root / "training" / f"n{size:04d}"
             completion_path = run_dir / "training_complete.json"
+            if completion_path.is_file() and (output_root / "evaluation" / f"n{size:04d}" / "checkpoints_removed.json").is_file():
+                if not results_retained(output_root, size):
+                    raise RuntimeError(f"Raw results changed after checkpoint removal for n={size}")
+                print(f"SKIP n={size}: completed raw results retained; checkpoints discarded", flush=True)
+                overall["completed_sizes"].append(size)
+                overall["updated_at_utc"] = utc_now()
+                atomic_json(overall, status_path)
+                continue
             if completion_path.is_file() and (run_dir / "weights" / "best.pt").is_file():
                 print(f"SKIP n={size}: completed checkpoint exists", flush=True)
                 overall["completed_sizes"].append(size)
@@ -140,7 +150,7 @@ def main() -> int:
 
             model.add_callback("on_train_epoch_end", on_train_epoch_end)
             if is_resume:
-                model.train(resume=True)
+                model.train(resume=True, save_period=-1)
             else:
                 model.train(
                     data=manifest["data_yamls"][str(size)],
@@ -165,7 +175,7 @@ def main() -> int:
                     deterministic=True,
                     close_mosaic=min(10, max(1, args.epochs // 3)),
                     save=True,
-                    save_period=5,
+                    save_period=-1,
                     plots=True,
                     val=True,
                     verbose=True,

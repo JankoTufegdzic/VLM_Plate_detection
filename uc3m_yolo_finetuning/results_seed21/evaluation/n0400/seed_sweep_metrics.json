@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "plate_count_accuracy": 0.881,
+    "mean_plate_count_error": 0.1367,
+    "known_character_recall": 0.954,
+    "masked_pattern_compatible_rate": 0.0061,
+    "localization_precision_iou50": 0.9155,
+    "localization_recall_iou50": 0.9715,
+    "localization_ap50": 0.966,
+    "localization_ap50_95": 0.8139253940363949
+  },
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "ap_by_threshold": [
+    0.96595309290693,
+    0.9638836967467199,
+    0.9638836967467199,
+    0.9638836967467199,
+    0.9517712875329836,
+    0.9326444272195876,
+    0.9044668949722564,
+    0.8263871796250551,
+    0.5755291446422542,
+    0.09085082322472132
+  ],
+  "summary_source": "uc3m_yolo_finetuning\\results_seed21\\evaluation\\n0400\\yolo_ocr\\fastplateocr_cct_s_v2_global\\external_evaluation\\external_validation_summary.json",
+  "detection_source": "uc3m_yolo_finetuning\\results_seed21\\evaluation\\n0400\\yolo\\morsetechlab_yolo11x\\raw_results.json",
+  "note": "Integral precision-envelope AP from retained detections; confidence 0.25, NMS IoU 0.45. One plate class. No new inference."
+}
