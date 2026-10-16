@@ -1,336 +1,173 @@
-# VLM Plate Recognition - Model Comparison
+# YOLO-OCR vs. Vision–Language Models
 
-Compare Ollama vision-language models on Serbian license-plate recognition.
+### Car-plate recognition under limited data availability
 
-## Dataset
+[![Paper](https://img.shields.io/badge/Paper-Electronics%202026-166534)](https://www.mdpi.com/2079-9292/15/18/4242)
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Felectronics15184242-2563eb)](https://doi.org/10.3390/electronics15184242)
+[![License](https://img.shields.io/badge/Code-Apache%202.0-555)](LICENSE)
 
-Only the `dataset/` folder is required. Put one position per visible
-plate in the filename and use `_` to separate positions. Leave a position
-empty when the plate is visible but its registration cannot be read:
+Research code for **YOLO-OCR vs. Vision–Language Models Under Limited Data Availability: A Car-Plate Recognition Case Study**, published in *Electronics*, **15**(18), 4242 (2026).
 
-```text
-dataset/BG123AB.jpg
-dataset/BG123AB_BG777AS.jpg
-dataset/BG1678US__.png
-```
+**Janko Tufegdžić · Matija Dodović · Ana Ivković · Vladimir Jocović · Miloš Cvetanović**
 
-The `.jpg`, `.jpeg`, or `.png` extension is ignored when deriving ground
-truth. Files such as `BG123AB.jpg` and `BG123AB.png` may both exist and both
-mean one readable plate with registration `BG123AB`.
+The project compares a modular license-plate detector and OCR pipeline with locally hosted vision–language models (VLMs). It includes plate counting and transcription, external validation, repeated inference, and analyses of limited-data settings.
 
-These filenames mean:
+[Read the paper](https://www.mdpi.com/2079-9292/15/18/4242) · [Citation](#citation) · [Detailed experiment notes](docs/EXPERIMENTS.md)
 
-```text
-BG123AB                       # one plate
-BG123AB_BG777AS               # two plates
-BG123AB__BG777AS              # three plates; the middle plate is unreadable
-BG1678US__                    # three plates; only the first plate is readable
---1                           # one plate; its registration is unreadable
-NONE                          # no visible license plates
-BG123AB--2                    # duplicate image of the same plate
-BG123AB_BG777AS--2            # duplicate image containing the same two plates
-NONE--2                       # duplicate image with no visible plates
-```
+## What is included
 
-Spaces and hyphens are ignored by the accuracy check, so a model prediction
-such as `BG 123-AB_BG 777-AS` correctly matches
-`BG123AB_BG777AS.jpg`. Plate order is also ignored. A final duplicate suffix
-such as `--2`, `--3`, or `--4` is ignored when deriving ground truth.
-Unreadable positions do not participate in text accuracy or CER, but they do
-participate in plate-count metrics. Use `NONE` only when there are zero visible
-plates. When a filename consists only of a numeric suffix such as `--1`,
-`--2`, or `--15`, it means one unreadable plate. By contrast, `BG123AB--2`
-uses `--2` as a duplicate-image suffix because a plate sequence precedes it.
-For an image such as `--1.jpg`, text match is reported as `N/A`; any text read
-by the model cannot be verified and is not marked correct or incorrect. In a
-mixed filename such as `BG123AB__`, only `BG123AB` participates in text
-metrics, while all three positions participate in count metrics.
+- **Detector–OCR evaluation:** YOLO11x with FastPlateOCR, PaddleOCR, EasyOCR, and Tesseract.
+- **Local VLM evaluation:** Qwen3-VL, Qwen3.5, Ministral 3, Gemma 3, MiniCPM-V, and GLM-OCR through Ollama.
+- **Prompt comparison:** one-stage recognition and two-stage, count-conditioned recognition.
+- **External validation:** native OpenALPR-EU and UC3M-LP annotation adapters.
+- **Reporting:** raw predictions, JSON/CSV summaries, Excel reports, character-level error analysis, and timing measurements.
+- **Repeated experiments:** paper-table workflows, seed sweeps, and incremental evaluation-subset analyses.
 
-The `dataset/labels/` folder is not used and may be removed.
+The repository also contains development experiments. The published article defines the final protocol; the current default configuration additionally enables prompt-ablation runs.
 
-Validate image names before running an experiment:
+## Getting started
+
+### 1. Install dependencies
+
+Use Python 3.10 or newer and a virtual environment:
 
 ```bash
-python validate_dataset_naming.py
+git clone https://github.com/JankoTufegdzic/VLM__Plate_detection.git
+cd VLM__Plate_detection
+python -m venv .venv
 ```
 
-The default directory is `dataset_full`. A different directory can be passed
-as the first argument. The script prints every invalid filename with its
-reason and returns exit code `1` when any naming error is found.
-Uppercase Serbian Latin letters `Č`, `Ć`, `Š`, `Ž`, and `Đ` are valid
-registration characters.
-
-## Project structure
-
-```text
-CV_Plate_recognition/
-|-- config.yaml
-|-- run_detection.py
-|-- run_external_validation.py
-|-- prepare_external_validation.py
-|-- evaluate_external_validation.py
-|-- src/
-|   |-- detector.py
-|   |-- evaluator.py
-|   |-- external_datasets.py
-|   |-- external_evaluator.py
-|   `-- utils.py
-|-- dataset/                         # JPG/JPEG/PNG images
-|-- other_datasets/                  # Native external datasets
-`-- results_vlm_prompt_ablation/     # Created automatically
-```
-
-## Prerequisites
-
-1. Install and run Ollama at `http://localhost:11434`.
-2. Pull the configured models:
-
-   ```bash
-   ollama pull qwen3-vl:8b
-   ollama pull gemma3:4b
-   ollama pull minicpm-v:8b
-   ollama pull llama3.2-vision:11b
-   ```
-
-3. Install Python 3.10+ dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-## Run detection
+Activate it using `.venv/Scripts/Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` on Linux/macOS, then install:
 
 ```bash
-python run_detection.py
+python -m pip install -r requirements.txt
 ```
 
-Use `python run_detection.py --config another_config.yaml` to run a generated
-or alternative configuration.
+GPU execution requires a compatible PyTorch/CUDA installation. Tesseract is a separate system executable: install it if using that backend and set `ocr.tesseract_executable` in `yolo_ocr_config.yaml` to its local path.
 
-The default prompt-ablation run creates
-`results_vlm_prompt_ablation/plate_recognition_report.xlsx` with a model
-summary and detailed per-image results.
+### 2. Prepare models and data
 
-This runs every configured model on each image and writes
-`results_vlm_prompt_ablation/raw_results.json`. The script runs every image
-unless `data.max_images` is configured. When the limit is smaller than the
-dataset, images are selected randomly using `data.random_seed`. Keeping the
-same seed makes model comparisons repeatable. Remove `max_images` (or set it
-to `null`) to process every image.
-Each completed image prints a readable result block containing its expected
-filename label, raw model output, text match, plate count, elapsed time, and
-error details when applicable. Results are saved after every image. Ollama
-thinking mode is explicitly disabled (`think=False`), so models return only
-their final output rather than a reasoning trace.
+For VLM experiments, install and start [Ollama](https://ollama.com/), then pull the models selected in `config.yaml`. For example:
 
-Models return structured JSON rather than filename syntax:
+```bash
+ollama pull qwen3-vl:8b-instruct
+```
+
+The configured endpoint is `http://localhost:11434`. Start with one model and a small image limit suited to your hardware.
+
+Dataset images and YOLO `.pt` weights are excluded by `.gitignore`; obtain the required assets separately. Model identifiers and download locations are recorded in `license_plate_yolo_models.csv` and `license_plate_ocr_models.csv`.
+
+**Set `data.images_dir` before running.** The VLM configuration currently points to `dataset/images`, while the YOLO and OCR configurations point to `dataset_for_yolo`. Use the same image collection for a matched comparison and check the saved-detection path in `yolo_ocr_config.yaml`.
+
+### 3. Run a pilot
+
+For a VLM pilot, copy `config.yaml` to `pilot_config.yaml`, select one model, set `data.max_images: 2`, and choose a separate `output.results_dir`:
+
+```bash
+python validate_dataset_naming.py dataset/images
+python run_detection.py --config pilot_config.yaml
+```
+
+The default configuration enables both `one_stage` and `two_stage_count_conditioned`. Remove one entry from `inference.methods` to evaluate only one method. Results are saved incrementally; the default output directory is `results_vlm_prompt_ablation/`.
+
+For the detector–OCR pipeline, run detection before recognition:
+
+```bash
+python run_yolo_analysis.py --model "MorseTechLab YOLO11x License Plate"
+python run_yolo_ocr_analysis.py --models fastplateocr_cct_s_v2_global
+```
+
+The OCR script consumes the saved detector predictions specified by `data.yolo_results_json` in `yolo_ocr_config.yaml`.
+
+## Dataset annotation format
+
+For the Serbian collection, filenames encode ground truth. Separate visible plates with `_`; an empty position represents a visible but unreadable plate.
+
+| Filename | Annotation |
+|---|---|
+| `BG123AB.jpg` | One readable plate |
+| `BG123AB_BG777AS.jpg` | Two readable plates |
+| `BG123AB__BG777AS.jpg` | Three plates; the middle one is unreadable |
+| `BG1678US__.png` | Three plates; only the first is readable |
+| `--1.jpg` | One unreadable plate |
+| `NONE.jpg` | No visible plates |
+| `BG123AB--2.jpg` | Duplicate suffix; registration remains `BG123AB` |
+
+Plate order, spaces, and hyphens are ignored when comparing registrations. Unreadable plates contribute to count metrics but do not supply text ground truth. See [DATASET_NAMING.txt](DATASET_NAMING.txt) for the full convention.
+
+VLMs return structured JSON:
 
 ```json
-{"plates": ["BG1300UH", null, "BG777AS"]}
+{"plates": ["BG123AB", null, "BG777AS"]}
 ```
 
-Each list item represents one detected plate. A string is a readable
-registration, `null` is an unreadable registration, and an empty list means
-there are no visible plates. The raw JSON is stored in `raw_output`, the list
-is stored in `plates`, and a filename-style value is generated internally only
-for the existing evaluation functions.
+Each item represents one plate; `null` means unreadable and an empty list means no visible plates. Two-stage recognition uses the model's predicted count from the first stage.
 
-## One-stage and count-conditioned two-stage inference
+## External validation and reproducibility
 
-The default configuration evaluates two inference methods for every model:
-
-```yaml
-inference:
-  methods:
-    - one_stage
-    - two_stage_count_conditioned
-```
-
-`one_stage` uses the original prompt to count and read plates in one request.
-`two_stage_count_conditioned` sends the same preprocessed image twice:
-
-1. Stage 1 returns only `{"plate_count": N}`.
-2. The predicted `N` is inserted into the Stage 2 prompt.
-3. Stage 2 is instructed to return exactly `N` readable strings or `null`
-   placeholders.
-
-The Stage 2 count always comes from Stage 1, never from the filename-derived
-ground truth. This preserves a deployable experiment and exposes error
-propagation when Stage 1 overcounts or undercounts.
-
-Every two-stage raw result retains:
-
-- `stage1_raw_output` and `stage1_plate_count`;
-- `stage1_elapsed_seconds` and `stage2_elapsed_seconds`;
-- `elapsed_seconds`, the sum of both VLM requests; and
-- `count_consistent`, indicating whether the final list length equals the
-  predicted Stage 1 count.
-
-Summaries report each model/method pair separately. Two-stage summaries also
-include Stage 1 structured-output success, count accuracy, MAE, bias,
-overcount and undercount rates, final-output count consistency, conditional
-good-output rates, and mean time for each stage. The Excel `Per Image` sheet
-includes both raw stage outputs and both stage timings.
-
-To run only one method, remove the other entry from `inference.methods`. The
-default output directory is deliberately
-`results_vlm_prompt_ablation/`, preserving the previous one-stage files in
-`results/`.
-
-If a model cannot load or Ollama becomes unreachable, the first failure is
-saved as a fatal model error. Remaining images for that model are recorded as
-skipped, and execution continues with the next configured model. Local
-connection attempts time out after five seconds.
-
-The same command performs the entire experiment:
-
-1. Runs every configured model over the selected images.
-2. Prints structured output and metrics for every image.
-3. Prints cumulative metrics after each model.
-4. Prints the final side-by-side comparison of every model.
-5. Saves `raw_results.json` and `evaluation_summary.json` under the
-   configured results directory.
-
-Plate-count metrics include:
-
-- `Good Output Rate`: fraction of images where the model reports the exact
-  expected plate count and finds every readable ground-truth registration.
-  The report also gives the corresponding `Good Outputs` and
-  `Not Good Outputs` counts.
-- `Count Acc`: fraction of images where the detected plate count is exact.
-- `Count MAE`: mean absolute error in the number of detected plates.
-- `Count Bias`: signed average count error; positive means over-detection and
-  negative means under-detection.
-- `GT Plates`: total ground-truth plate count, including unreadable positions.
-- `Detected`: total number of plates reported by the model.
-- `Text Img`: images containing at least one readable ground-truth
-  registration. Text Exact and Mean CER use this count as their denominator.
-
-The Excel `Per Image` sheet identifies every output as `GOOD` or `NOT GOOD`,
-lists the registrations matched correctly and those missed or misread, and
-reports `Readable Plate Success` as:
-
-```text
-exactly matched readable plates / expected readable plates
-```
-
-Unreadable ground-truth registrations are excluded from that percentage
-because their text cannot be verified. They are still included in the expected
-plate count and therefore affect the `GOOD`/`NOT GOOD` classification.
-
-The workbook also contains:
-
-- `Statistics`, with N, mean, sample standard deviation, and `mean ± SD` for
-  per-image readable-plate success, CER, detected plate count, absolute and
-  signed plate-count errors, and inference time;
-- `Plate Errors`, which pairs each readable ground-truth plate with the closest
-  prediction and lists substitutions, deletions, and insertions; and
-- `1-Char Details`, which includes only equal-length GT/prediction plate pairs
-  with exactly one different character; and
-- `1-Char Statistics`, the final sheet, which ranks those character confusions
-  overall and per model with counts and percentages.
-
-After every model finishes, detection prints a cumulative summary with:
-
-- Text exact accuracy and mean Character Error Rate.
-- Readable-plate recall, including matched and expected registration totals.
-- Plate-count accuracy, MAE, bias, and expected/detected totals.
-- Error count and error rate.
-- Total, mean, median, and P95 inference latency.
-- Sequential throughput in images per minute.
-
-The cumulative summaries are also saved after each model/method pair to
-`evaluation_summary.json` under the configured results directory, so
-completed metrics survive an interrupted run.
-
-## External validation: OpenALPR-EU and UC3M-LP
-
-The native external datasets are evaluated without renaming or copying their
-images. Dataset adapters parse the paired OpenALPR-EU TXT files and the
-official UC3M-LP `test.txt` split plus same-stem JPG/JSON pairs. Generated
-manifests provide one fixed image subset and native ground truth to every
-pipeline, so VLM and YOLO+OCR rows remain directly comparable.
-
-First run a two-image smoke test:
+External adapters read OpenALPR-EU TXT annotations and UC3M-LP's official test split with JPG/JSON pairs. Obtain the native datasets and check their paths first:
 
 ```bash
+# Prepare configurations and inspect commands without model inference
+python run_external_validation.py --dataset all --max-images 2 --dry-run
+
+# Execute a two-image pilot
 python run_external_validation.py --dataset all --max-images 2
 ```
 
-Then run both complete external datasets:
+Outputs are written under `external_validation/`. UC3M-LP contains masked registration characters; its evaluation uses known-character recall and masked-pattern compatibility rather than scoring masked strings as complete transcription ground truth.
+
+The repeated paper-table launcher defaults to ten inference repeats. Inspect its planned commands with:
 
 ```bash
-python run_external_validation.py --dataset all
+python run_repeated_paper_tables.py --dry-run
 ```
 
-The default workflow runs the configured VLMs and both prompt methods, frozen
-MorseTechLab YOLO11x detection, every configured OCR backend, the common
-result merger, and the external evaluator. Existing YOLO weights and OCR model
-assets under `yolo_results/` are reused. No training or fine-tuning is
-performed.
+A single invocation of `run_detection.py` is a single evaluation. Reproducing the paper requires the corresponding datasets, checkpoints, configurations, and repeated-run inputs. Some table workflows reference assets outside a fresh clone, including `uc3m_yolo_finetuning/`; inspect script paths before launching full runs. Local result directories ignored by Git are also absent from a fresh clone.
 
-To validate one dataset or reduce a pilot to one VLM/OCR combination:
+Additional guides:
 
-```bash
-python run_external_validation.py --dataset openalpr_eu
+- [Detailed experiment notes](docs/EXPERIMENTS.md) · inference methods, metrics, and reports. Check historical local paths against the current YAML files.
+- [External model sweep](new_datasets_scripts/README.md).
+- [Incremental evaluation-subset simulations](incremental_dataset_simulations/README.md).
 
-python run_external_validation.py --dataset uc3m_lp --max-images 20 \
-  --vlm-model qwen3-vl:8b-instruct --vlm-method one_stage \
-  --ocr-model fastplateocr_cct_s_v2_global
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| `src/` | Model wrappers, dataset adapters, evaluation, and reporting |
+| `config.yaml` | Ollama models, prompts, inference methods, and VLM outputs |
+| `yolo_config.yaml`, `yolo_ocr_config.yaml` | Detector and OCR settings |
+| `run_detection.py` | VLM inference and evaluation |
+| `run_yolo_analysis.py`, `run_yolo_ocr_analysis.py` | Detector–OCR evaluation |
+| `run_external_validation.py` | External-dataset workflow |
+| `run_repeated_paper_tables.py`, `run_table2.py`–`run_table5.py` | Paper-table workflows |
+| `new_datasets_scripts/` | External model-sweep utilities |
+| `incremental_annotation/` | Annotation-budget statistics and figures |
+| `incremental_dataset_simulations/` | Nested evaluation-subset simulations |
+| `results*/`, `repeated_*results/`, `yolo_results/` | Experiment outputs, where available |
+| `v1_major_rev.tex`, `literature.bib` | Revision manuscript source and bibliography |
+
+## Citation
+
+If you use this code or build on this study, please cite the published article:
+
+```bibtex
+@article{tufegdzic2026yoloocr,
+  author  = {Tufegdžić, Janko and Dodović, Matija and Ivković, Ana and Jocović, Vladimir and Cvetanović, Miloš},
+  title   = {{YOLO-OCR} vs. Vision--Language Models Under Limited Data Availability: A Car-Plate Recognition Case Study},
+  journal = {Electronics},
+  year    = {2026},
+  volume  = {15},
+  number  = {18},
+  pages   = {4242},
+  doi     = {10.3390/electronics15184242},
+  url     = {https://www.mdpi.com/2079-9292/15/18/4242}
+}
 ```
 
-On PowerShell, the multiline pilot can instead be entered on one line. Use
-`--steps vlm`, `--steps yolo ocr`, or `--steps compare` to rerun selected
-stages. `--dry-run` validates annotations, writes generated configurations,
-and prints every command without starting model inference.
+`4242` is the article number. [CITATION.cff](CITATION.cff) provides machine-readable metadata for GitHub's **Cite this repository** feature.
 
-Outputs are isolated under:
+## License
 
-```text
-external_validation/
-|-- manifests/
-`-- results/
-    |-- openalpr_eu/
-    |   |-- vlm/
-    |   |-- yolo/
-    |   |-- yolo_ocr/
-    |   `-- comparison/
-    `-- uc3m_lp/
-        `-- ...
-```
-
-The comparison directory contains the common merged workbook/JSON/CSV and:
-
-- `external_validation_report.xlsx`;
-- `external_validation_summary.csv`; and
-- `external_validation_summary.json`.
-
-OpenALPR-EU has complete text labels, so exact-match accuracy and CER are
-reported. UC3M-LP prefixes each `lp_id` with two metadata letters describing
-plate type and lighting; these letters are not part of the registration.
-Every plate in its official test split contains one or more GDPR-masked `*`
-positions, so full-string exact accuracy and CER are correctly reported as
-N/A. For UC3M-LP the external report instead provides known-character recall,
-masked-pattern compatibility, plate-count metrics, and YOLO localization
-precision, recall, F1, AP50, and mean matched IoU at IoU 0.50. VLM
-localization metrics are N/A because the configured VLM schema returns
-count/text rather than coordinates.
-
-## Configuration
-
-`config.yaml` controls model names, the recognition prompt, dataset path,
-filename delimiter, output directory, and Ollama connection. The configured
-8,192-token context accommodates image inputs that exceed Ollama's 4,096-token
-default:
-
-```yaml
-data:
-  images_dir: dataset
-  filename_delimiter: "_"
-  max_images: 10
-  random_seed: 42
-
-ollama:
-  context_size: 8192
-  max_image_dimension: 1920
-```
+Repository code is distributed under the [Apache License 2.0](LICENSE). Third-party datasets, model weights, and dependencies retain their respective licenses and terms.

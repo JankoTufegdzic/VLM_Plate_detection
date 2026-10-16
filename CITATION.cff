@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: If you use this code or build on this study, please cite the published article
+  below.
+type: software
+title: 'YOLO-OCR vs. Vision–Language Models: Car-Plate Recognition'
+repository-code: https://github.com/JankoTufegdzic/VLM__Plate_detection
+license: Apache-2.0
+authors:
+- family-names: Tufegdžić
+  given-names: Janko
+- family-names: Dodović
+  given-names: Matija
+- family-names: Ivković
+  given-names: Ana
+- family-names: Jocović
+  given-names: Vladimir
+- family-names: Cvetanović
+  given-names: Miloš
+preferred-citation:
+  type: article
+  title: 'YOLO-OCR vs. Vision–Language Models Under Limited Data Availability: A Car-Plate
+    Recognition Case Study'
+  authors:
+  - family-names: Tufegdžić
+    given-names: Janko
+  - family-names: Dodović
+    given-names: Matija
+  - family-names: Ivković
+    given-names: Ana
+  - family-names: Jocović
+    given-names: Vladimir
+  - family-names: Cvetanović
+    given-names: Miloš
+  journal: Electronics
+  year: 2026
+  volume: '15'
+  issue: '18'
+  start: '4242'
+  doi: 10.3390/electronics15184242
+  url: https://www.mdpi.com/2079-9292/15/18/4242
