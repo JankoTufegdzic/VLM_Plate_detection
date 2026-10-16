@@ -221,3 +221,5 @@ results, discussion, conclusion) and update all of them in blue.
 * Note: `\textcolor{blue}` markup is **for the review copy only** — it will be stripped for the
   camera-ready version. Keep it easy to strip (uniform `\textcolor{blue}{...}`, no ad-hoc
   `{\color{blue}` unless §2 requires it).
+
+## Imported Claude Cowork project instructions

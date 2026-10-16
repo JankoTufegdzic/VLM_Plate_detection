@@ -1,6 +1,0 @@
-path: C:/Users/mdodovic/Desktop/CV_Plate_recognition/uc3m_yolo_finetuning/prepared/dataset
-train: C:/Users/mdodovic/Desktop/CV_Plate_recognition/uc3m_yolo_finetuning/prepared/subsets/train_0800.txt
-val: C:/Users/mdodovic/Desktop/CV_Plate_recognition/uc3m_yolo_finetuning/prepared/subsets/val.txt
-test: C:/Users/mdodovic/Desktop/CV_Plate_recognition/uc3m_yolo_finetuning/prepared/subsets/test.txt
-names:
-  0: License_Plate
