@@ -4,14 +4,14 @@ Compare Ollama vision-language models on Serbian license-plate recognition.
 
 ## Dataset
 
-Only the `dataset/` folder is required. Put one position per visible
+Only the `data/serbian/` folder is required. Put one position per visible
 plate in the filename and use `_` to separate positions. Leave a position
 empty when the plate is visible but its registration cannot be read:
 
 ```text
-dataset/BG123AB.jpg
-dataset/BG123AB_BG777AS.jpg
-dataset/BG1678US__.png
+data/serbian/BG123AB.jpg
+data/serbian/BG123AB_BG777AS.jpg
+data/serbian/BG1678US__.png
 ```
 
 The `.jpg`, `.jpeg`, or `.png` extension is ignored when deriving ground
@@ -46,15 +46,15 @@ by the model cannot be verified and is not marked correct or incorrect. In a
 mixed filename such as `BG123AB__`, only `BG123AB` participates in text
 metrics, while all three positions participate in count metrics.
 
-The `dataset/labels/` folder is not used and may be removed.
+The `data/serbian/labels/` folder is not used and may be removed.
 
 Validate image names before running an experiment:
 
 ```bash
-python validate_dataset_naming.py
+python scripts/validate_dataset_naming.py
 ```
 
-The default directory is `dataset_full`. A different directory can be passed
+The default directory is `data/serbian/images`. A different directory can be passed
 as the first argument. The script prints every invalid filename with its
 reason and returns exit code `1` when any naming error is found.
 Uppercase Serbian Latin letters `Č`, `Ć`, `Š`, `Ž`, and `Đ` are valid
@@ -64,20 +64,20 @@ registration characters.
 
 ```text
 CV_Plate_recognition/
-|-- config.yaml
-|-- run_detection.py
-|-- run_external_validation.py
-|-- prepare_external_validation.py
-|-- evaluate_external_validation.py
+|-- configs/config.yaml
+|-- scripts/run_detection.py
+|-- scripts/run_external_validation.py
+|-- scripts/prepare_external_validation.py
+|-- scripts/evaluate_external_validation.py
 |-- src/
 |   |-- detector.py
 |   |-- evaluator.py
 |   |-- external_datasets.py
 |   |-- external_evaluator.py
 |   `-- utils.py
-|-- dataset/                         # JPG/JPEG/PNG images
-|-- other_datasets/                  # Native external datasets
-`-- results_vlm_prompt_ablation/     # Created automatically
+|-- data/serbian/                         # JPG/JPEG/PNG images
+|-- data/external/                  # Native external datasets
+`-- results/vlm/prompt_ablation/     # Created automatically
 ```
 
 ## Prerequisites
@@ -101,18 +101,18 @@ CV_Plate_recognition/
 ## Run detection
 
 ```bash
-python run_detection.py
+python scripts/run_detection.py
 ```
 
-Use `python run_detection.py --config another_config.yaml` to run a generated
+Use `python scripts/run_detection.py --config another_config.yaml` to run a generated
 or alternative configuration.
 
 The default prompt-ablation run creates
-`results_vlm_prompt_ablation/plate_recognition_report.xlsx` with a model
-summary and detailed per-image results.
+`results/vlm/prompt_ablation/plate_recognition_report.xlsx` with a model
+summary and detailed per-image results/vlm/baseline.
 
 This runs every configured model on each image and writes
-`results_vlm_prompt_ablation/raw_results.json`. The script runs every image
+`results/vlm/prompt_ablation/raw_results.json`. The script runs every image
 unless `data.max_images` is configured. When the limit is smaller than the
 dataset, images are selected randomly using `data.random_seed`. Keeping the
 same seed makes model comparisons repeatable. Remove `max_images` (or set it
@@ -174,8 +174,8 @@ includes both raw stage outputs and both stage timings.
 
 To run only one method, remove the other entry from `inference.methods`. The
 default output directory is deliberately
-`results_vlm_prompt_ablation/`, preserving the previous one-stage files in
-`results/`.
+`results/vlm/prompt_ablation/`, preserving the previous one-stage files in
+`results/vlm/baseline/`.
 
 If a model cannot load or Ollama becomes unreachable, the first failure is
 saved as a fatal model error. Remaining images for that model are recorded as
@@ -189,7 +189,7 @@ The same command performs the entire experiment:
 3. Prints cumulative metrics after each model.
 4. Prints the final side-by-side comparison of every model.
 5. Saves `raw_results.json` and `evaluation_summary.json` under the
-   configured results directory.
+   configured results/vlm/baseline directory.
 
 Plate-count metrics include:
 
@@ -240,7 +240,7 @@ After every model finishes, detection prints a cumulative summary with:
 - Sequential throughput in images per minute.
 
 The cumulative summaries are also saved after each model/method pair to
-`evaluation_summary.json` under the configured results directory, so
+`evaluation_summary.json` under the configured results/vlm/baseline directory, so
 completed metrics survive an interrupted run.
 
 ## External validation: OpenALPR-EU and UC3M-LP
@@ -254,27 +254,27 @@ pipeline, so VLM and YOLO+OCR rows remain directly comparable.
 First run a two-image smoke test:
 
 ```bash
-python run_external_validation.py --dataset all --max-images 2
+python scripts/run_external_validation.py --dataset all --max-images 2
 ```
 
 Then run both complete external datasets:
 
 ```bash
-python run_external_validation.py --dataset all
+python scripts/run_external_validation.py --dataset all
 ```
 
 The default workflow runs the configured VLMs and both prompt methods, frozen
 MorseTechLab YOLO11x detection, every configured OCR backend, the common
 result merger, and the external evaluator. Existing YOLO weights and OCR model
-assets under `yolo_results/` are reused. No training or fine-tuning is
+assets under `results/yolo/` are reused. No training or fine-tuning is
 performed.
 
-To validate one dataset or reduce a pilot to one VLM/OCR combination:
+To validate one data/serbian or reduce a pilot to one VLM/OCR combination:
 
 ```bash
-python run_external_validation.py --dataset openalpr_eu
+python scripts/run_external_validation.py --dataset openalpr_eu
 
-python run_external_validation.py --dataset uc3m_lp --max-images 20 \
+python scripts/run_external_validation.py --dataset uc3m_lp --max-images 20 \
   --vlm-model qwen3-vl:8b-instruct --vlm-method one_stage \
   --ocr-model fastplateocr_cct_s_v2_global
 ```
@@ -287,9 +287,9 @@ and prints every command without starting model inference.
 Outputs are isolated under:
 
 ```text
-external_validation/
+results/external/validation/
 |-- manifests/
-`-- results/
+`-- results/vlm/baseline/
     |-- openalpr_eu/
     |   |-- vlm/
     |   |-- yolo/
@@ -318,14 +318,14 @@ count/text rather than coordinates.
 
 ## Configuration
 
-`config.yaml` controls model names, the recognition prompt, dataset path,
+`configs/config.yaml` controls model names, the recognition prompt, dataset path,
 filename delimiter, output directory, and Ollama connection. The configured
 8,192-token context accommodates image inputs that exceed Ollama's 4,096-token
 default:
 
 ```yaml
 data:
-  images_dir: dataset
+  images_dir: data/serbian
   filename_delimiter: "_"
   max_images: 10
   random_seed: 42

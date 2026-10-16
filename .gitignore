@@ -252,3 +252,51 @@ table2_resume.pid
 # Downloaded third-party datasets (keep adapters and download metadata).
 other_datasets/OpenALPR-EU/
 other_datasets/UC3M-LP/
+
+# Organized local datasets and generated outputs.
+/data/serbian/
+/data/negatives/*
+!/data/negatives/README.txt
+/data/external/OpenALPR-EU/
+/data/external/UC3M-LP/
+# Preserve the output directories already versioned before reorganization.
+/results/external/validation/
+/results/repeated/paper_tables/
+/results/repeated/table2/
+/results/repeated/table3/
+/results/repeated/table4/
+/results/repeated/table5/
+/results/runtime/*
+!/results/runtime/seed_sweep_status.json
+/results/annotation/.matplotlib/*
+!/results/annotation/.matplotlib/fontlist-v3.11.0.json
+
+# Keep previously versioned result illustrations eligible after relocation.
+!/results/**/annotated_images/
+!/results/yolo/*.png
+!/results/yolo/baseline_yolo11m/annotated_images/*.jpg
+!/results/yolo/baseline_yolo11m/tables/*.png
+!/results/yolo/baseline_yolov5m/annotated_images/*.jpg
+!/results/yolo/baseline_yolov5m/tables/*.png
+!/results/yolo/baseline_yolov8m/annotated_images/*.jpg
+!/results/yolo/baseline_yolov8m/tables/*.png
+!/results/yolo/morsetechlab_yolo11l/tables/*.png
+!/results/yolo/morsetechlab_yolo11n/tables/*.png
+!/results/yolo/morsetechlab_yolo11s/tables/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/crops/*.jpg
+!/results/yolo/morsetechlab_yolo11x/ocr_results/easyocr_english/crop_output_images/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/easyocr_english/tables/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/fastplateocr_cct_s_v2_global/crop_output_images/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/fastplateocr_cct_s_v2_global/tables/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/paddleocr_en_ppocrv5_mobile_rec/crop_output_images/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/paddleocr_en_ppocrv5_mobile_rec/tables/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/tesseract5_lstm_eng_best/crop_output_images/*.png
+!/results/yolo/morsetechlab_yolo11x/ocr_results/tesseract5_lstm_eng_best/tables/*.png
+!/results/yolo/morsetechlab_yolo11x/tables/*.png
+!/results/yolo/plate_specific_yolo11m/annotated_images/*.jpg
+!/results/yolo/plate_specific_yolo11m/tables/*.png
+!/results/yolo/plate_specific_yolov5m/annotated_images/*.jpg
+!/results/yolo/plate_specific_yolov5m/tables/*.png
+!/results/yolo/plate_specific_yolov8m/annotated_images/*.jpg
+!/results/yolo/plate_specific_yolov8m/tables/*.png

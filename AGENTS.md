@@ -1,3 +1,5 @@
+> Repository layout update: manuscript files now live in `paper/`, configurations and model registries in `configs/`, datasets in `data/`, and experimental outputs in `results/`. Run entry points as `python scripts/<name>.py`. See `README.md` and `docs/layout-migration.json` for exact paths. Earlier filenames below refer to those relocated files.
+
 # AGENTS.md — MDPI *Electronics* major-revision workflow
 
 Repository for the manuscript **"YOLO-OCR vs. Vision-Language Models under Limited Data

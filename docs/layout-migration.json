@@ -1,0 +1,281 @@
+{
+  "moves": [
+    {
+      "source": "dataset",
+      "destination": "data/serbian",
+      "files": 1318,
+      "bytes": 465593526
+    },
+    {
+      "source": "other_datasets",
+      "destination": "data/external",
+      "files": 2,
+      "bytes": 4476
+    },
+    {
+      "source": "NONE_PLATES",
+      "destination": "data/negatives",
+      "files": 2,
+      "bytes": 421968
+    },
+    {
+      "source": "new_datasets_scripts",
+      "destination": "scripts/external",
+      "files": 11,
+      "bytes": 75441
+    },
+    {
+      "source": "incremental_dataset_simulations",
+      "destination": "scripts/incremental",
+      "files": 3,
+      "bytes": 55137
+    },
+    {
+      "source": "incremental_annotation",
+      "destination": "results/annotation",
+      "files": 9,
+      "bytes": 898106
+    },
+    {
+      "source": "results",
+      "destination": "results/vlm/baseline",
+      "files": 3,
+      "bytes": 1163591
+    },
+    {
+      "source": "results184",
+      "destination": "results/vlm/subset_184",
+      "files": 3,
+      "bytes": 650537
+    },
+    {
+      "source": "results40",
+      "destination": "results/vlm/subset_40",
+      "files": 4,
+      "bytes": 90758
+    },
+    {
+      "source": "resultsFULL",
+      "destination": "results/vlm/full",
+      "files": 3,
+      "bytes": 1163591
+    },
+    {
+      "source": "results_prompt_two_stage",
+      "destination": "results/vlm/two_stage",
+      "files": 3,
+      "bytes": 1599242
+    },
+    {
+      "source": "results_vlm_prompt_ablation",
+      "destination": "results/vlm/prompt_ablation",
+      "files": 3,
+      "bytes": 3501507
+    },
+    {
+      "source": "external_validation",
+      "destination": "results/external/validation",
+      "files": 110,
+      "bytes": 1434664
+    },
+    {
+      "source": "new_datasets_results_",
+      "destination": "results/external/model_sweep",
+      "files": 720,
+      "bytes": 62245961
+    },
+    {
+      "source": "new_datasets_smoke_results",
+      "destination": "results/external/smoke",
+      "files": 100,
+      "bytes": 988688
+    },
+    {
+      "source": "incremental_dataset_results",
+      "destination": "results/incremental/subsets",
+      "files": 18,
+      "bytes": 14831835
+    },
+    {
+      "source": "incremental_dataset_smoke_results",
+      "destination": "results/incremental/smoke",
+      "files": 17,
+      "bytes": 3578800
+    },
+    {
+      "source": "yolo_results",
+      "destination": "results/yolo",
+      "files": 6673,
+      "bytes": 1932739604
+    },
+    {
+      "source": "Electronics_WIP_CarPlates.pdf",
+      "destination": "paper/Electronics_WIP_CarPlates.pdf",
+      "files": 1,
+      "bytes": 502264
+    },
+    {
+      "source": "v1_major_rev.tex",
+      "destination": "paper/v1_major_rev.tex",
+      "files": 1,
+      "bytes": 92862
+    },
+    {
+      "source": "literature.bib",
+      "destination": "paper/literature.bib",
+      "files": 1,
+      "bytes": 12716
+    },
+    {
+      "source": "repeated_paper_tables_results",
+      "destination": "results/repeated/paper_tables",
+      "files": 680,
+      "bytes": 19866972
+    },
+    {
+      "source": "repeated_table2_results",
+      "destination": "results/repeated/table2",
+      "files": 6769,
+      "bytes": 198697916
+    },
+    {
+      "source": "repeated_table2_results_435",
+      "destination": "results/repeated/table2_435",
+      "files": 6769,
+      "bytes": 205691295
+    },
+    {
+      "source": "repeated_table3_results",
+      "destination": "results/repeated/table3",
+      "files": 7169,
+      "bytes": 552732532
+    },
+    {
+      "source": "repeated_table4_results",
+      "destination": "results/repeated/table4",
+      "files": 4,
+      "bytes": 9691
+    },
+    {
+      "source": "repeated_table5_results",
+      "destination": "results/repeated/table5",
+      "files": 4,
+      "bytes": 10290
+    },
+    {
+      "source": "config.yaml",
+      "destination": "configs/config.yaml",
+      "files": 1,
+      "bytes": 2842
+    },
+    {
+      "source": "config_negatives.yaml",
+      "destination": "configs/config_negatives.yaml",
+      "files": 1,
+      "bytes": 2855
+    },
+    {
+      "source": "config_two_stage.yaml",
+      "destination": "configs/config_two_stage.yaml",
+      "files": 1,
+      "bytes": 2804
+    },
+    {
+      "source": "yolo_config.yaml",
+      "destination": "configs/yolo_config.yaml",
+      "files": 1,
+      "bytes": 504
+    },
+    {
+      "source": "yolo_ocr_config.yaml",
+      "destination": "configs/yolo_ocr_config.yaml",
+      "files": 1,
+      "bytes": 917
+    },
+    {
+      "source": "license_plate_ocr_models.csv",
+      "destination": "configs/license_plate_ocr_models.csv",
+      "files": 1,
+      "bytes": 624
+    },
+    {
+      "source": "license_plate_yolo_models.csv",
+      "destination": "configs/license_plate_yolo_models.csv",
+      "files": 1,
+      "bytes": 1512
+    },
+    {
+      "source": "seed_sweep_status.json",
+      "destination": "results/runtime/seed_sweep_status.json",
+      "files": 1,
+      "bytes": 155
+    },
+    {
+      "source": "separate_table_runs_launcher.stdout.log",
+      "destination": "results/runtime/separate_table_runs_launcher.stdout.log",
+      "files": 1,
+      "bytes": 2499
+    },
+    {
+      "source": "separate_table_runs_status.json",
+      "destination": "results/runtime/separate_table_runs_status.json",
+      "files": 1,
+      "bytes": 556
+    },
+    {
+      "source": "table3_after_table2.stderr.log",
+      "destination": "results/runtime/table3_after_table2.stderr.log",
+      "files": 1,
+      "bytes": 616
+    }
+  ],
+  "path_mapping": {
+    "dataset": "data/serbian",
+    "other_datasets": "data/external",
+    "NONE_PLATES": "data/negatives",
+    "new_datasets_scripts": "scripts/external",
+    "incremental_dataset_simulations": "scripts/incremental",
+    "incremental_annotation": "results/annotation",
+    "results": "results/vlm/baseline",
+    "results184": "results/vlm/subset_184",
+    "results40": "results/vlm/subset_40",
+    "resultsFULL": "results/vlm/full",
+    "results_prompt_two_stage": "results/vlm/two_stage",
+    "results_vlm_prompt_ablation": "results/vlm/prompt_ablation",
+    "external_validation": "results/external/validation",
+    "new_datasets_results_": "results/external/model_sweep",
+    "new_datasets_smoke_results": "results/external/smoke",
+    "incremental_dataset_results": "results/incremental/subsets",
+    "incremental_dataset_smoke_results": "results/incremental/smoke",
+    "yolo_results": "results/yolo",
+    "Electronics_WIP_CarPlates.pdf": "paper/Electronics_WIP_CarPlates.pdf",
+    "v1_major_rev.tex": "paper/v1_major_rev.tex",
+    "literature.bib": "paper/literature.bib",
+    "repeated_paper_tables_results": "results/repeated/paper_tables",
+    "repeated_table2_results": "results/repeated/table2",
+    "repeated_table2_results_435": "results/repeated/table2_435",
+    "repeated_table3_results": "results/repeated/table3",
+    "repeated_table4_results": "results/repeated/table4",
+    "repeated_table5_results": "results/repeated/table5",
+    "config.yaml": "configs/config.yaml",
+    "config_negatives.yaml": "configs/config_negatives.yaml",
+    "config_two_stage.yaml": "configs/config_two_stage.yaml",
+    "yolo_config.yaml": "configs/yolo_config.yaml",
+    "yolo_ocr_config.yaml": "configs/yolo_ocr_config.yaml",
+    "license_plate_ocr_models.csv": "configs/license_plate_ocr_models.csv",
+    "license_plate_yolo_models.csv": "configs/license_plate_yolo_models.csv",
+    "seed_sweep_status.json": "results/runtime/seed_sweep_status.json",
+    "separate_table_runs_launcher.stdout.log": "results/runtime/separate_table_runs_launcher.stdout.log",
+    "separate_table_runs_status.json": "results/runtime/separate_table_runs_status.json",
+    "table3_after_table2.stderr.log": "results/runtime/table3_after_table2.stderr.log",
+    "dataset_for_yolo": "data/serbian/images",
+    "dataset_full": "data/serbian/images",
+    "results_negatives": "results/vlm/negatives",
+    "repeated_paper_tables_smoke_results": "results/repeated/smoke",
+    "seed_sweep_summary.md": "results/runtime/seed_sweep_summary.md"
+  },
+  "code_splits": {
+    "incremental_annotation/*.py": "scripts/annotation/",
+    "other_datasets/download_datasets.py": "scripts/download_datasets.py"
+  }
+}

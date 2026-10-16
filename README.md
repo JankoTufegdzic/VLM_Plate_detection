@@ -43,11 +43,11 @@ Activate it using `.venv/Scripts/Activate.ps1` in Windows PowerShell or `source 
 python -m pip install -r requirements.txt
 ```
 
-GPU execution requires a compatible PyTorch/CUDA installation. Tesseract is a separate system executable: install it if using that backend and set `ocr.tesseract_executable` in `yolo_ocr_config.yaml` to its local path.
+GPU execution requires a compatible PyTorch/CUDA installation. Tesseract is a separate system executable: install it if using that backend and set `ocr.tesseract_executable` in `configs/yolo_ocr_config.yaml` to its local path.
 
 ### 2. Prepare models and data
 
-For VLM experiments, install and start [Ollama](https://ollama.com/), then pull the models selected in `config.yaml`. For example:
+For VLM experiments, install and start [Ollama](https://ollama.com/), then pull the models selected in `configs/config.yaml`. For example:
 
 ```bash
 ollama pull qwen3-vl:8b-instruct
@@ -55,29 +55,29 @@ ollama pull qwen3-vl:8b-instruct
 
 The configured endpoint is `http://localhost:11434`. Start with one model and a small image limit suited to your hardware.
 
-Dataset images and YOLO `.pt` weights are excluded by `.gitignore`; obtain the required assets separately. Model identifiers and download locations are recorded in `license_plate_yolo_models.csv` and `license_plate_ocr_models.csv`.
+Dataset images and YOLO `.pt` weights are excluded by `.gitignore`; obtain the required assets separately. Model identifiers and download locations are recorded in `configs/license_plate_yolo_models.csv` and `configs/license_plate_ocr_models.csv`.
 
-**Set `data.images_dir` before running.** The VLM configuration currently points to `dataset/images`, while the YOLO and OCR configurations point to `dataset_for_yolo`. Use the same image collection for a matched comparison and check the saved-detection path in `yolo_ocr_config.yaml`.
+The VLM, YOLO, and OCR configurations use `data/serbian/images` for matched comparisons. Set `data.images_dir` if using another collection, and check the saved-detection path in `configs/yolo_ocr_config.yaml`.
 
 ### 3. Run a pilot
 
-For a VLM pilot, copy `config.yaml` to `pilot_config.yaml`, select one model, set `data.max_images: 2`, and choose a separate `output.results_dir`:
+For a VLM pilot, copy `configs/config.yaml` to `pilot_config.yaml`, select one model, set `data.max_images: 2`, and choose a separate `output.results_dir`:
 
 ```bash
-python validate_dataset_naming.py dataset/images
-python run_detection.py --config pilot_config.yaml
+python scripts/validate_dataset_naming.py data/serbian/images
+python scripts/run_detection.py --config pilot_config.yaml
 ```
 
-The default configuration enables both `one_stage` and `two_stage_count_conditioned`. Remove one entry from `inference.methods` to evaluate only one method. Results are saved incrementally; the default output directory is `results_vlm_prompt_ablation/`.
+The default configuration enables both `one_stage` and `two_stage_count_conditioned`. Remove one entry from `inference.methods` to evaluate only one method. Results are saved incrementally; the default output directory is `results/vlm/prompt_ablation/`.
 
 For the detector–OCR pipeline, run detection before recognition:
 
 ```bash
-python run_yolo_analysis.py --model "MorseTechLab YOLO11x License Plate"
-python run_yolo_ocr_analysis.py --models fastplateocr_cct_s_v2_global
+python scripts/run_yolo_analysis.py --model "MorseTechLab YOLO11x License Plate"
+python scripts/run_yolo_ocr_analysis.py --models fastplateocr_cct_s_v2_global
 ```
 
-The OCR script consumes the saved detector predictions specified by `data.yolo_results_json` in `yolo_ocr_config.yaml`.
+The OCR script consumes the saved detector predictions specified by `data.yolo_results_json` in `configs/yolo_ocr_config.yaml`.
 
 ## Dataset annotation format
 
@@ -93,7 +93,7 @@ For the Serbian collection, filenames encode ground truth. Separate visible plat
 | `NONE.jpg` | No visible plates |
 | `BG123AB--2.jpg` | Duplicate suffix; registration remains `BG123AB` |
 
-Plate order, spaces, and hyphens are ignored when comparing registrations. Unreadable plates contribute to count metrics but do not supply text ground truth. See [DATASET_NAMING.txt](DATASET_NAMING.txt) for the full convention.
+Plate order, spaces, and hyphens are ignored when comparing registrations. Unreadable plates contribute to count metrics but do not supply text ground truth. See [DATASET_NAMING.txt](docs/DATASET_NAMING.txt) for the full convention.
 
 VLMs return structured JSON:
 
@@ -109,44 +109,57 @@ External adapters read OpenALPR-EU TXT annotations and UC3M-LP's official test s
 
 ```bash
 # Prepare configurations and inspect commands without model inference
-python run_external_validation.py --dataset all --max-images 2 --dry-run
+python scripts/run_external_validation.py --dataset all --max-images 2 --dry-run
 
 # Execute a two-image pilot
-python run_external_validation.py --dataset all --max-images 2
+python scripts/run_external_validation.py --dataset all --max-images 2
 ```
 
-Outputs are written under `external_validation/`. UC3M-LP contains masked registration characters; its evaluation uses known-character recall and masked-pattern compatibility rather than scoring masked strings as complete transcription ground truth.
+Outputs are written under `results/external/validation/`. UC3M-LP contains masked registration characters; its evaluation uses known-character recall and masked-pattern compatibility rather than scoring masked strings as complete transcription ground truth.
 
 The repeated paper-table launcher defaults to ten inference repeats. Inspect its planned commands with:
 
 ```bash
-python run_repeated_paper_tables.py --dry-run
+python scripts/run_repeated_paper_tables.py --dry-run
 ```
 
-A single invocation of `run_detection.py` is a single evaluation. Reproducing the paper requires the corresponding datasets, checkpoints, configurations, and repeated-run inputs. Some table workflows reference assets outside a fresh clone, including `uc3m_yolo_finetuning/`; inspect script paths before launching full runs. Local result directories ignored by Git are also absent from a fresh clone.
+A single invocation of `scripts/run_detection.py` is a single evaluation. Reproducing the paper requires the corresponding datasets, checkpoints, configurations, and repeated-run inputs. Some table workflows reference assets outside a fresh clone, including `uc3m_yolo_finetuning/`; inspect script paths before launching full runs. Local result directories ignored by Git are also absent from a fresh clone.
 
 Additional guides:
 
 - [Detailed experiment notes](docs/EXPERIMENTS.md) · inference methods, metrics, and reports. Check historical local paths against the current YAML files.
-- [External model sweep](new_datasets_scripts/README.md).
-- [Incremental evaluation-subset simulations](incremental_dataset_simulations/README.md).
+- [External model sweep](scripts/external/README.md).
+- [Incremental evaluation-subset simulations](scripts/incremental/README.md).
 
 ## Repository map
 
-| Path | Purpose |
-|---|---|
-| `src/` | Model wrappers, dataset adapters, evaluation, and reporting |
-| `config.yaml` | Ollama models, prompts, inference methods, and VLM outputs |
-| `yolo_config.yaml`, `yolo_ocr_config.yaml` | Detector and OCR settings |
-| `run_detection.py` | VLM inference and evaluation |
-| `run_yolo_analysis.py`, `run_yolo_ocr_analysis.py` | Detector–OCR evaluation |
-| `run_external_validation.py` | External-dataset workflow |
-| `run_repeated_paper_tables.py`, `run_table2.py`–`run_table5.py` | Paper-table workflows |
-| `new_datasets_scripts/` | External model-sweep utilities |
-| `incremental_annotation/` | Annotation-budget statistics and figures |
-| `incremental_dataset_simulations/` | Nested evaluation-subset simulations |
-| `results*/`, `repeated_*results/`, `yolo_results/` | Experiment outputs, where available |
-| `v1_major_rev.tex`, `literature.bib` | Revision manuscript source and bibliography |
+Run commands from the repository root: `python scripts/<script>.py`. Configuration values use paths relative to the repository root.
+
+```text
+.
+|-- configs/                  # YAML settings and model registries
+|-- data/                     # Local datasets (images are not distributed)
+|   |-- serbian/
+|   |-- external/
+|   `-- negatives/
+|-- docs/                     # Guides, dataset naming, and research notes
+|-- paper/                    # Manuscript, bibliography, and working PDF
+|-- results/
+|   |-- vlm/                  # Baseline, subsets, prompt ablation, two-stage runs
+|   |-- yolo/                 # Detection, OCR reports, and cached model assets
+|   |-- repeated/             # Repeated paper-table experiments
+|   |-- external/             # External validation, model sweep, and smoke tests
+|   |-- incremental/          # Evaluation-subset simulations
+|   |-- annotation/           # Annotation-budget figures and statistics
+|   `-- runtime/              # Launcher logs and status records
+|-- scripts/                  # Command-line entry points
+|   |-- external/             # External model-sweep workflow
+|   |-- incremental/          # Evaluation-subset simulation workflow
+|   `-- annotation/           # Annotation-budget figures and statistics
+`-- src/                      # Shared model, evaluation, and reporting code
+```
+
+The [layout migration record](docs/layout-migration.json) maps previous paths to their new locations. Existing raw predictions, reports, and historical manifests were moved without rewriting their contents; embedded historical paths may therefore refer to the former layout. For new runs, use the updated scripts and configurations rather than replaying archived generated commands directly.
 
 ## Citation
 

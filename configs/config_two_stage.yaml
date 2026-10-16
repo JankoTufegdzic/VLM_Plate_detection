@@ -1,0 +1,56 @@
+models:
+  #- llama3.2-vision:latest
+  - gemma3:4b
+  - minicpm-v:8b
+  - qwen3-vl:8b-instruct
+  - qwen3.5:latest
+  - ministral-3:14b
+
+prompt: |
+  You are a license plate recognition system. Detect every visible license plate and read every registration that is legible.
+  If a plate has text in multiple rows, read rows from top to bottom and characters within each row from left to right. Concatenate all rows into one registration without adding a separator.
+  Return a JSON object with one "plates" list. Put each detected plate in visual reading order.
+  Use the registration string for a readable plate and null for a visible plate whose registration is unreadable.
+  Example: {"plates": ["BG1300UH", null, "BG777AS"]} means three visible plates and the middle registration is unreadable.
+  Return {"plates": []} when no license plates are visible.
+  Use uppercase letters and digits without spaces or hyphens. Do not include explanations or additional fields.
+
+inference:
+  methods:
+    - two_stage_count_conditioned
+
+two_stage:
+  count_prompt: |
+    You are a license plate counting system.
+    Examine the complete image and count every visible physical license plate.
+    Count a plate even when its registration is blurred, occluded, too small, or otherwise unreadable.
+    Do not read or transcribe registration text.
+    Do not count road signs, advertisements, vehicle logos, or text printed on vehicles.
+    Return only a JSON object with one non-negative integer field named "plate_count".
+    Example: {"plate_count": 2}
+    Use 0 when no license plates are visible. Do not include explanations or additional fields.
+
+  recognition_prompt: |
+    You are a license plate detection and recognition system.
+    A previous visual counting stage determined that this image contains {plate_count} visible license plate(s).
+    Re-examine the complete image and identify exactly {plate_count} physical license plate(s). Read every registration that is legible.
+    If a plate has text in multiple rows, read rows from top to bottom and characters within each row from left to right. Concatenate all rows into one registration without adding a separator.
+    Return a JSON object with one "plates" list containing exactly {plate_count} items in visual reading order.
+    Use the registration string for a readable plate and null for a visible plate whose registration is unreadable.
+    Return {"plates": []} when {plate_count} is 0.
+    Use uppercase letters and digits without spaces or hyphens. Do not include explanations or additional fields.
+
+data:
+  images_dir: data/serbian/images
+  filename_delimiter: "_"
+  #max_images: 5
+  random_seed: 42
+
+output:
+  results_dir: results/vlm/two_stage
+
+ollama:
+  host: http://localhost:11434
+  timeout: 120
+  context_size: 8192
+  max_image_dimension: 1920

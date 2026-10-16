@@ -247,7 +247,7 @@ def build_external_manifest(
     """Parse one downloaded dataset into the common validation manifest."""
     repository_root = Path(repository_root).resolve()
     if dataset == OPENALPR_NAME:
-        images_dir = repository_root / "other_datasets" / "OpenALPR-EU"
+        images_dir = repository_root / "data/external" / "OpenALPR-EU"
         records = _openalpr_records(images_dir)
         source = {
             "name": "OpenALPR European benchmark",
@@ -260,7 +260,7 @@ def build_external_manifest(
         adapter_notes: list[str] = []
     elif dataset == UC3M_NAME:
         dataset_root = (
-            repository_root / "other_datasets" / "UC3M-LP" / "UC3M-LP"
+            repository_root / "data/external" / "UC3M-LP" / "UC3M-LP"
         )
         images_dir = dataset_root / uc3m_split
         records, mismatch_count = _uc3m_records(
